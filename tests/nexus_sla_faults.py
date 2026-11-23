@@ -17,13 +17,16 @@ async def server():
  async def osa(request):
   calls['osa']+=1
   if request.path.endswith('slow'):await asyncio.sleep(10)
+  if request.path.endswith('reset'):
+   request.transport.abort()
+   return web.Response(status=503)
   return web.Response(status=503)
  for port,handler in ((8080,nexus),(8081,osa)):
   app=web.Application();app.router.add_route('*','/{path:.*}',handler);runner=web.AppRunner(app);await runner.setup();await web.TCPSite(runner,'0.0.0.0',port).start()
  print('READY',flush=True);await asyncio.Event().wait()
 def client():
  results=[]
- for path in ('/baseline','/strict/fail','/strict/slow','/strict/down','/direct/fail','/direct/slow','/direct/down'):
+ for path in ('/baseline','/strict/fail','/strict/slow','/strict/down','/strict/reset','/direct/fail','/direct/slow','/direct/down','/direct/reset'):
   start=time.monotonic()
   try:
    with urllib.request.urlopen('http://127.0.0.1:8088'+path,timeout=3) as response:status=response.status;body=response.read()
@@ -54,9 +57,9 @@ def client():
  print(json.dumps({'pass':True,'results':results,**extra,'scope':'Synthetic Nexus fixture + actual Nginx; real Nexus/cold-cache/token flow not covered'}))
 def host():
  available='--availability-template' in sys.argv
- out=ROOT/'test-results'/('nexus-sla-availability-a' if available else 'nexus-sla-fault-a');out.mkdir(parents=True,exist_ok=False)
+ out=ROOT/'test-results'/(('nexus-sla-availability-' if available else 'nexus-sla-fault-')+time.strftime('%Y%m%d-%H%M%S')+'-'+uuid.uuid4().hex[:8]);out.mkdir(parents=True,exist_ok=False)
  locations=['location /baseline { proxy_pass http://127.0.0.1:8080; }','location /direct/ { add_header X-OSA-Mode availability-direct; proxy_pass http://127.0.0.1:8080; }']
- for mode in ('fail','slow','down'):
+ for mode in ('fail','slow','down','reset'):
   locations.append('location /strict/'+mode+' { auth_request /register_'+mode+'; proxy_pass http://127.0.0.1:8080; }')
   port=8099 if mode=='down' else 8081
   locations.append('location = /register_'+mode+' { internal; proxy_pass http://127.0.0.1:'+str(port)+'/osa/'+mode+'; proxy_connect_timeout 200ms; proxy_read_timeout 200ms; }')
