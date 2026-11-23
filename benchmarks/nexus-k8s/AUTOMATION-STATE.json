@@ -5,7 +5,7 @@
   "pending": null,
   "deployment_changed": false,
   "evidence": "ingress-runs/jvm-restart-regression-20261123-a/REPORT-RU.md",
-  "last_improvement": "Availability alternative streams upload bodies: proxy_request_buffering off. Both entrances receive headers after64KiB of2MiB upload, before remaining bytes; complete201 exact body. Full fixture regression passed. Not deployed; chunked/real Nexus/P0.4 still open. CIeaf20ab passed.",
+  "last_improvement": "Executed chunked PUT2MiB without Content-Length on both availability entrances: upstream starts before remaining body, final201 exact bytes. Content-Length POST and full existing fixture regression pass. Not real Docker/Nexus. CI4e4fa60 passed; next prioritize real cold upstream isolation rather than more HTTP fixtures.",
   "next_priority": "Prioritize docs/NEXUS-SLA-CHECKLIST.md P0: actual test Nexus warm/cold OSA outage/network/PG/feed fault matrix, availability-first async observation and independent remote upstream path. Preserve corporate Nexus. Commit/push only after relevant gates pass; user authorized repo prince174/osa.",
   "known_issues": [
     {

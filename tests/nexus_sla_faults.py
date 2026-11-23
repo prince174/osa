@@ -11,7 +11,7 @@ async def server():
   if request.path.endswith('/forbidden'):return web.Response(status=403)
   if request.path.endswith('/query'):return web.Response(body=request.query_string.encode())
   if request.path.endswith('/authorization'):return web.Response(body=request.headers.get('Authorization','').encode())
-  if request.method=='POST':
+  if request.method in ('POST','PUT'):
    calls['post']+=1
    body=await request.read()
    if request.path.endswith('/upload-reset'):
@@ -70,21 +70,24 @@ def client():
    assert request('/large-upload',port,method='POST',data=large)[:2]==(201,large)
   # The upstream must receive upload headers before the full body arrives.
   import http.client
-  for port in (8089,8090):
+  for port,chunked in ((8089,False),(8090,False),(8089,True),(8090,True)):
    prior=json.loads(request('/__stats')[1])['post']
    connection=http.client.HTTPConnection('127.0.0.1',port,timeout=3)
    try:
-    connection.putrequest('POST','/stream-upload')
-    connection.putheader('Content-Length',str(len(large)))
+    connection.putrequest('PUT' if chunked else 'POST','/stream-upload')
+    connection.putheader('Transfer-Encoding','chunked') if chunked else connection.putheader('Content-Length',str(len(large)))
     connection.endheaders()
-    connection.send(large[:65536])
+    def send_piece(piece):
+     connection.send((format(len(piece),'x').encode()+b'\r\n'+piece+b'\r\n') if chunked else piece)
+    send_piece(large[:65536])
     started=False
     for _ in range(20):
      if json.loads(request('/__stats')[1])['post']==prior+1:
       started=True;break
      time.sleep(.05)
     assert started,'Ingress buffered upload before contacting upstream'
-    connection.send(large[65536:])
+    send_piece(large[65536:])
+    if chunked:connection.send(b'0\r\n\r\n')
     response=connection.getresponse()
     assert response.status==201 and response.read()==large
    finally:connection.close()
@@ -95,8 +98,8 @@ def client():
   try:request('/truncated')
   except http.client.IncompleteRead:truncated_rejected=True
   assert truncated_rejected,'Partial artifact was accepted as complete'
-  after=json.loads(request('/__stats')[1]);assert after['osa']==before and after['post']==6
-  extra={'actual_availability_template':True,'auth_401_403_preserved':True,'query_authorization_range_head_preserved':True,'post_forwarded_once':True,'additional_osa_calls':0,'upload_streaming_both_entrances':True,'large_upload_both_entrances':True,'failed_post_not_replayed':True,'truncated_artifact_rejected':True}
+  after=json.loads(request('/__stats')[1]);assert after['osa']==before and after['post']==8
+  extra={'actual_availability_template':True,'auth_401_403_preserved':True,'query_authorization_range_head_preserved':True,'post_forwarded_once':True,'additional_osa_calls':0,'chunked_put_streaming_both_entrances':True,'upload_streaming_both_entrances':True,'large_upload_both_entrances':True,'failed_post_not_replayed':True,'truncated_artifact_rejected':True}
  print(json.dumps({'pass':True,'results':results,**extra,'scope':'Synthetic Nexus fixture + actual Nginx; real Nexus/cold-cache/token flow not covered'}))
 def host():
  available='--availability-template' in sys.argv
