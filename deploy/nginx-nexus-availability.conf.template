@@ -5,6 +5,8 @@ upstream nexus_available_packages { server ${NEXUS_PACKAGES_UPSTREAM}; keepalive
 upstream nexus_available_docker { server ${NEXUS_DOCKER_UPSTREAM}; keepalive 64; }
 server {
     listen 80;
+    # Delegate artifact size limits to Nexus; Nginx defaults to 1 MiB.
+    client_max_body_size 0;
     access_log /var/log/nginx/osa-observation.jsonl osa_availability buffer=64k flush=1s;
     location / {
         proxy_pass http://nexus_available_packages;
@@ -22,6 +24,7 @@ server {
 }
 server {
     listen 5501;
+    client_max_body_size 0;
     access_log /var/log/nginx/osa-observation.jsonl osa_availability buffer=64k flush=1s;
     location / {
         proxy_pass http://nexus_available_docker;

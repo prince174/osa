@@ -34,7 +34,7 @@ async def server():
    return web.Response(status=503)
   return web.Response(status=503)
  for port,handler in ((8080,nexus),(8081,osa)):
-  app=web.Application();app.router.add_route('*','/{path:.*}',handler);runner=web.AppRunner(app);await runner.setup();await web.TCPSite(runner,'0.0.0.0',port).start()
+  app=web.Application(client_max_size=8*1024*1024);app.router.add_route('*','/{path:.*}',handler);runner=web.AppRunner(app);await runner.setup();await web.TCPSite(runner,'0.0.0.0',port).start()
  print('READY',flush=True);await asyncio.Event().wait()
 def client():
  results=[]
@@ -64,6 +64,10 @@ def client():
   status,body,headers=request('/range',headers={'Range':'bytes=0-6'});assert status==206 and body==b'fixture' and headers['Content-Range']=='bytes 0-6/16'
   status,body,headers=request('/artifact',method='HEAD');assert status==200 and not body and headers['Content-Length']=='16'
   assert request('/upload',method='POST',data=b'upload-once')[:2]==(201,b'upload-once')
+  # Ordinary artifacts exceed Nginx's default 1 MiB request limit.
+  large=b'x'*(2*1024*1024)
+  for port in (8089,8090):
+   assert request('/large-upload',port,method='POST',data=large)[:2]==(201,large)
   # Lost upload response must not cause a second upstream execution.
   assert request('/upload-reset',method='POST',data=b'upload-never-replay')[0]==502
   import http.client
@@ -71,8 +75,8 @@ def client():
   try:request('/truncated')
   except http.client.IncompleteRead:truncated_rejected=True
   assert truncated_rejected,'Partial artifact was accepted as complete'
-  after=json.loads(request('/__stats')[1]);assert after['osa']==before and after['post']==2
-  extra={'actual_availability_template':True,'auth_401_403_preserved':True,'query_authorization_range_head_preserved':True,'post_forwarded_once':True,'additional_osa_calls':0,'failed_post_not_replayed':True,'truncated_artifact_rejected':True}
+  after=json.loads(request('/__stats')[1]);assert after['osa']==before and after['post']==4
+  extra={'actual_availability_template':True,'auth_401_403_preserved':True,'query_authorization_range_head_preserved':True,'post_forwarded_once':True,'additional_osa_calls':0,'large_upload_both_entrances':True,'failed_post_not_replayed':True,'truncated_artifact_rejected':True}
  print(json.dumps({'pass':True,'results':results,**extra,'scope':'Synthetic Nexus fixture + actual Nginx; real Nexus/cold-cache/token flow not covered'}))
 def host():
  available='--availability-template' in sys.argv

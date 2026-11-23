@@ -5,7 +5,7 @@
   "pending": null,
   "deployment_changed": false,
   "evidence": "ingress-runs/jvm-restart-regression-20261123-a/REPORT-RU.md",
-  "last_improvement": "Executed failed POST response reset (502, one upstream execution) and truncated body rejection (IncompleteRead); prior availability fixture regression passes. Real Nexus/client matrix and P0.4 remain open. CI1f319ef passed.",
+  "last_improvement": "Availability alternative removes implicit Nginx1MiB upload limit (delegates to Nexus/outer ingress); both entrances pass2MiB POST exact bytes and all existing fault regression. Not deployed; actual Nexus/P0.4 remains open. CIc88b408 passed.",
   "next_priority": "Prioritize docs/NEXUS-SLA-CHECKLIST.md P0: actual test Nexus warm/cold OSA outage/network/PG/feed fault matrix, availability-first async observation and independent remote upstream path. Preserve corporate Nexus. Commit/push only after relevant gates pass; user authorized repo prince174/osa.",
   "known_issues": [
     {
