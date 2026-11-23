@@ -22,3 +22,5 @@ Browser/Nexus, реальные публичные фиды, SIGKILL/restart, п
 ## История и публикация
 
 До этого запуска локальная папка не была Git checkout, удалённый репозиторий был пуст. Первые коммиты фиксируют импорт текущего состояния логическими блоками, а не вымышленную историю всех прежних правок. Полные тяжёлые raw client receipts .gz остаются локально; отчёты, JSON-доказательства и скриншоты публикуются отдельно от секретов. .env, ключи, SQLite и локальные test-results исключены.
+
+Дополнительно: `python tests/static_checks.py`, `python tests/run_pure.py`, `python tests/nexus_sla_faults.py --availability-template`. Последний тест использует настоящий Nginx и synthetic Nexus fixture; он не заменяет real Nexus warm/cold/TLS/cluster outage matrix. CI запускает все три уровня.

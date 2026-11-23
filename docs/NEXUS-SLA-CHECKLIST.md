@@ -54,3 +54,5 @@ P0.5/P0.6 частично выполнены на fixture. P0.4 остаётс�
 Рекомендованный целевой режим для критичного Nexus: существующий HA ingress/балансировщик и Nexus остаются data plane; OSA получает наблюдения асинхронно. Remote upstream Nexus также должен иметь независимый путь, иначе cold miss зависит от OSA. Bypass не должен выключать аутентификацию Nexus, ACL и TLS. При пропуске анализа результат unknown, не «безопасно».
 
 Commit/push не выполнен: условие «всё ок» пока не достигнуто по SLA. Рабочая конфигурация не подменялась. Следующие шаги — реальный test Nexus warm/cold fault matrix, PG/network/feed faults, согласованные SLO/error budget, затем отдельный проверенный commit набора availability changes.
+
+23.11.2026 — по явному указанию пользователя текущая версия с открытыми рисками зафиксирована и отправлена: 34c111f (initial import). Это отменяет предыдущую отметку «push не выполнен», но не означает прохождение SLA-gates. Добавляется отдельный CI gate для availability-first fixture, static и parser/process checks.

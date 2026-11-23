@@ -1,5 +1,9 @@
 # Changelog OSA Proxy
 
+## 2026-11-23 — test: gate availability isolation and parser checks in CI
+
+Добавлены воспроизводимый no-network runner и CI steps static/parser/PostgreSQL/Nginx-fault. Сохранён открытый SLA-блокер strict auth_request и upstream cold-miss; main production config не заменён.
+
 ## 2026-11-23 — первоначальная фиксация текущей версии
 
 Импорт OSA Proxy v32 и экспериментального JVM-пути, схем, исторических доказательств, 21 PG + 4 изолированных проверок и CI runner. SLA-аудит выявил fail-closed зависимость auth_request; добавлены отдельный availability-first draft, fault tests и открытый чек-лист. Это фиксация состояния, не утверждение готовности к production.
