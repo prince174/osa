@@ -1,0 +1,27 @@
+{
+  "source": "Observed collector stdout samples; not continuous queue maxima",
+  "samples": [
+    {
+      "seconds": 12.54,
+      "completed": 10000,
+      "http_successes": 10000,
+      "http_failures": 0,
+      "registered": 3090,
+      "analyzed": 1042,
+      "reused": 1042,
+      "processing": 0,
+      "queued": 2048
+    },
+    {
+      "seconds": 22.548,
+      "completed": 10000,
+      "http_successes": 10000,
+      "http_failures": 0,
+      "registered": 7186,
+      "analyzed": 7186,
+      "reused": 7186,
+      "processing": 0,
+      "queued": 0
+    }
+  ]
+}

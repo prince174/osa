@@ -1,0 +1,9 @@
+{
+  "matched_outage_events": 3,
+  "matched_outage_logs": 6,
+  "missing": 0,
+  "duplicates": 0,
+  "independent_successful_trivy_scans": 3,
+  "proxy_pod_force_replaced": true,
+  "postgres_stopped_and_restored": true
+}

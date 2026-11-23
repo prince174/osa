@@ -1,0 +1,44 @@
+{
+  "pass": true,
+  "status": {
+    "name": "osv-image-purls",
+    "state": "idle",
+    "started_at": "2026-11-20 08:55:19.34223+00",
+    "finished_at": "2026-11-20 08:55:19.345634+00",
+    "last_success_at": "2026-11-20 06:25:19.00516+00",
+    "next_at": "2026-11-20 09:00:19.345634+00",
+    "detail": "Нет активных просроченных PURL"
+  },
+  "cache": [
+    {
+      "ecosystem": "Maven",
+      "total": 182,
+      "fresh": 182,
+      "expired": 0,
+      "backoff": 0,
+      "eligible": 0,
+      "oldest_expired_at": null,
+      "retry_at": null
+    },
+    {
+      "ecosystem": "PURL",
+      "total": 107,
+      "fresh": 107,
+      "expired": 0,
+      "backoff": 0,
+      "eligible": 0,
+      "oldest_expired_at": null,
+      "retry_at": null
+    },
+    {
+      "ecosystem": "npm",
+      "total": 6,
+      "fresh": 6,
+      "expired": 0,
+      "backoff": 0,
+      "eligible": 0,
+      "oldest_expired_at": null,
+      "retry_at": null
+    }
+  ]
+}

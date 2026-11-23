@@ -1,0 +1,40 @@
+{
+  "pass": true,
+  "retention_form_saved": true,
+  "original_restored": true,
+  "registration_panel": true,
+  "image_days": 30,
+  "reports_verified": [
+    {
+      "id": 3485,
+      "subject": "library/almalinux",
+      "findings": 19,
+      "counts": {
+        "finding_records": 19,
+        "unique_component_advisories": 19,
+        "distinct_advisory_ids": 19,
+        "inventory_records": 102,
+        "unique_components": 102,
+        "findings_without_target": 0,
+        "inventory_without_target": 0
+      },
+      "image_malware_eligibility": {
+        "enabled": true,
+        "eligible_records": 0,
+        "eligible_unique_purls": 0,
+        "unsupported_records": 102,
+        "without_purl_records": 0,
+        "supported_purl_types": [
+          "cargo",
+          "composer",
+          "gem",
+          "golang",
+          "maven",
+          "npm",
+          "nuget",
+          "pypi"
+        ]
+      }
+    }
+  ]
+}

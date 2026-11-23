@@ -1,0 +1,13 @@
+{
+  "run": "million-20261119-b",
+  "state": "complete",
+  "pass": true,
+  "avoid_deployment_until_terminal": false,
+  "evidence": "ingress-runs/million-20261119-b",
+  "release": "ingress-digest-v10",
+  "last_control": {
+    "run": "go-purl-20261120-a",
+    "pass": true,
+    "evidence": "ingress-runs/go-purl-20261120-a"
+  }
+}

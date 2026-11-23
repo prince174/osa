@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "auth_before_arguments": true,
+  "page_bound": 100,
+  "205_tied_records_no_duplicates_or_gaps": true,
+  "insert_and_deleted_cursor_boundary": true,
+  "ack_unknown_confirmed_visible": true,
+  "raw_payload_secret_not_exposed": true,
+  "small_evidence_verified": true,
+  "large_evidence_explicitly_unchecked": true,
+  "corruption_409": true,
+  "read_only_405": true,
+  "scope": "Own PG/TestServer, synthetic records/secret; no raw review API, redrive, deletion or live routes"
+}

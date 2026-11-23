@@ -1,0 +1,1 @@
+{"finding_records": 954, "unique_component_advisories": 118, "distinct_ids": 83, "components": [["stdlib", 880], ["libcrypto3", 32], ["libssl3", 32], ["zlib", 4], ["musl", 3]]}

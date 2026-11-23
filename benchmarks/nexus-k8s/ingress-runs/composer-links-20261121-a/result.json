@@ -1,0 +1,161 @@
+{
+  "pass": true,
+  "network": "none",
+  "synthetic_metadata_only": true,
+  "archive_downloads": 0,
+  "no_nexus_or_database_writes": true,
+  "invalid_dependency_maps_rejected": 28,
+  "cases": {
+    "provide": {
+      "code": 0,
+      "log": "Composer could not detect the root package (osa/solver-acceptance) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version\nLoading composer repositories with package information\nWarning: Accessing 127.0.0.1 over http which is an insecure protocol.\nUpdating dependencies\nLock file operations: 2 installs, 0 updates, 0 removals\n  - Locking osa-fixture/provider (1.0.0)\n  - Locking osa-fixture/root (1.0.0)\nWriting lock file\n",
+      "lock": {
+        "_readme": [
+          "This file locks the dependencies of your project to a known state",
+          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+          "This file is @generated automatically"
+        ],
+        "content-hash": "74f1e75887836adf2bd860e4f3b9d52c",
+        "packages": [
+          {
+            "name": "osa-fixture/provider",
+            "version": "1.0.0",
+            "dist": {
+              "type": "zip",
+              "url": "https://nexus.test/repository/dist/osa-fixture/provider/legacy.zip/42692812931bf779a2afb09c28446afd99375c63",
+              "reference": "42692812931bf779a2afb09c28446afd99375c63"
+            },
+            "provide": {
+              "osa-fixture/virtual": "1.0.0"
+            },
+            "type": "library"
+          },
+          {
+            "name": "osa-fixture/root",
+            "version": "1.0.0",
+            "dist": {
+              "type": "zip",
+              "url": "https://nexus.test/repository/dist/osa-fixture/root/legacy.zip/99cfb6d0fbd899e2b84bb8d9d785da4bf082e32a",
+              "reference": "99cfb6d0fbd899e2b84bb8d9d785da4bf082e32a"
+            },
+            "require": {
+              "osa-fixture/virtual": "^1.0"
+            },
+            "type": "library"
+          }
+        ],
+        "packages-dev": [],
+        "aliases": [],
+        "minimum-stability": "stable",
+        "stability-flags": [],
+        "prefer-stable": false,
+        "prefer-lowest": false,
+        "platform": [],
+        "platform-dev": [],
+        "plugin-api-version": "2.6.0"
+      }
+    },
+    "replace": {
+      "code": 0,
+      "log": "Composer could not detect the root package (osa/solver-acceptance) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version\nLoading composer repositories with package information\nWarning: Accessing 127.0.0.1 over http which is an insecure protocol.\nUpdating dependencies\nLock file operations: 2 installs, 0 updates, 0 removals\n  - Locking osa-fixture/replacer (1.0.0)\n  - Locking osa-fixture/root (1.0.0)\nWriting lock file\n",
+      "lock": {
+        "_readme": [
+          "This file locks the dependencies of your project to a known state",
+          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+          "This file is @generated automatically"
+        ],
+        "content-hash": "ba82b8292d73b72095f5e5a18edd6d55",
+        "packages": [
+          {
+            "name": "osa-fixture/replacer",
+            "version": "1.0.0",
+            "dist": {
+              "type": "zip",
+              "url": "https://nexus.test/repository/dist/osa-fixture/replacer/legacy.zip/64fd77f48b54eacf26a4bb1bed92501f14963a8b",
+              "reference": "64fd77f48b54eacf26a4bb1bed92501f14963a8b"
+            },
+            "replace": {
+              "osa-fixture/original": "self.version"
+            },
+            "type": "library"
+          },
+          {
+            "name": "osa-fixture/root",
+            "version": "1.0.0",
+            "dist": {
+              "type": "zip",
+              "url": "https://nexus.test/repository/dist/osa-fixture/root/legacy.zip/99cfb6d0fbd899e2b84bb8d9d785da4bf082e32a",
+              "reference": "99cfb6d0fbd899e2b84bb8d9d785da4bf082e32a"
+            },
+            "require": {
+              "osa-fixture/original": "^1.0"
+            },
+            "type": "library"
+          }
+        ],
+        "packages-dev": [],
+        "aliases": [],
+        "minimum-stability": "stable",
+        "stability-flags": [],
+        "prefer-stable": false,
+        "prefer-lowest": false,
+        "platform": [],
+        "platform-dev": [],
+        "plugin-api-version": "2.6.0"
+      }
+    },
+    "conflict": {
+      "code": 2,
+      "log": "Composer could not detect the root package (osa/solver-acceptance) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version\nLoading composer repositories with package information\nWarning: Accessing 127.0.0.1 over http which is an insecure protocol.\nUpdating dependencies\nYour requirements could not be resolved to an installable set of packages.\n\n  Problem 1\n    - Root composer.json requires osa-fixture/dep 1.0.0 -> satisfiable by osa-fixture/dep[1.0.0].\n    - Root composer.json requires osa-fixture/root 1.0.0 -> satisfiable by osa-fixture/root[1.0.0].\n    - osa-fixture/root 1.0.0 conflicts with osa-fixture/dep 1.0.0.\n\n",
+      "lock": null
+    },
+    "control": {
+      "code": 0,
+      "log": "Composer could not detect the root package (osa/solver-acceptance) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version\nLoading composer repositories with package information\nWarning: Accessing 127.0.0.1 over http which is an insecure protocol.\nUpdating dependencies\nLock file operations: 2 installs, 0 updates, 0 removals\n  - Locking osa-fixture/dep (1.0.0)\n  - Locking osa-fixture/root (1.0.0)\nWriting lock file\n",
+      "lock": {
+        "_readme": [
+          "This file locks the dependencies of your project to a known state",
+          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+          "This file is @generated automatically"
+        ],
+        "content-hash": "9b9a45947f3a7dde946e198db52b7c51",
+        "packages": [
+          {
+            "name": "osa-fixture/dep",
+            "version": "1.0.0",
+            "dist": {
+              "type": "zip",
+              "url": "https://nexus.test/repository/dist/osa-fixture/dep/legacy.zip/d2cca7ba48212df3e37fcc3639f7d1af767a3c6c",
+              "reference": "d2cca7ba48212df3e37fcc3639f7d1af767a3c6c"
+            },
+            "type": "library"
+          },
+          {
+            "name": "osa-fixture/root",
+            "version": "1.0.0",
+            "dist": {
+              "type": "zip",
+              "url": "https://nexus.test/repository/dist/osa-fixture/root/legacy.zip/99cfb6d0fbd899e2b84bb8d9d785da4bf082e32a",
+              "reference": "99cfb6d0fbd899e2b84bb8d9d785da4bf082e32a"
+            },
+            "require": {
+              "osa-fixture/dep": "^1.0 || ^2.0"
+            },
+            "type": "library"
+          }
+        ],
+        "packages-dev": [],
+        "aliases": [],
+        "minimum-stability": "stable",
+        "stability-flags": [],
+        "prefer-stable": false,
+        "prefer-lowest": false,
+        "platform": [],
+        "platform-dev": [],
+        "plugin-api-version": "2.6.0"
+      }
+    }
+  },
+  "image": "composer@sha256:ec31187cf6de8fbb71d2c493ec704f5b76955a3090b3295adf39f0fd5d1eb479",
+  "image_preexisting": false
+}

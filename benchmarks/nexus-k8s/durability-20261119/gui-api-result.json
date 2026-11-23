@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "scan_id": 195,
+  "state": "done",
+  "packages": 14,
+  "findings": 60,
+  "policy_history": 7
+}

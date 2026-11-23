@@ -1,0 +1,366 @@
+{
+  "pass": true,
+  "runs": [
+    {
+      "file": "navigation-1795153932970.json",
+      "outcome": "pass",
+      "max_api_ms": 556,
+      "responses": [
+        {
+          "path": "/api/feeds",
+          "status": 200,
+          "ms": 8
+        },
+        {
+          "path": "/api/events",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/dashboard",
+          "status": 200,
+          "ms": 15
+        },
+        {
+          "path": "/api/policy",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/feeds",
+          "status": 200,
+          "ms": 9
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 13
+        },
+        {
+          "path": "/api/image-results",
+          "status": 200,
+          "ms": 44
+        },
+        {
+          "path": "/api/downloads",
+          "status": 200,
+          "ms": 440
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 5
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 5
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 19
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 10
+        },
+        {
+          "path": "/api/policy",
+          "status": 200,
+          "ms": 10
+        },
+        {
+          "path": "/api/feeds",
+          "status": 200,
+          "ms": 10
+        },
+        {
+          "path": "/api/image-results",
+          "status": 200,
+          "ms": 70
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 6
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 20
+        },
+        {
+          "path": "/api/feeds",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/policy",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/image-results",
+          "status": 200,
+          "ms": 8
+        },
+        {
+          "path": "/api/downloads",
+          "status": 200,
+          "ms": 387
+        },
+        {
+          "path": "/api/downloads",
+          "status": 200,
+          "ms": 556
+        },
+        {
+          "path": "/api/reports/3",
+          "status": 200,
+          "ms": 13
+        },
+        {
+          "path": "/api/reports/3",
+          "status": 200,
+          "ms": 8
+        },
+        {
+          "path": "/api/reports/2",
+          "status": 200,
+          "ms": 9
+        },
+        {
+          "path": "/api/reports/2",
+          "status": 200,
+          "ms": 8
+        },
+        {
+          "path": "/api/reports/1",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/reports/1",
+          "status": 200,
+          "ms": 8
+        },
+        {
+          "path": "/api/schedulers",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/feeds/cache",
+          "status": 200,
+          "ms": 10
+        },
+        {
+          "path": "/api/feeds/cache",
+          "status": 200,
+          "ms": 6
+        },
+        {
+          "path": "/api/schedulers",
+          "status": 200,
+          "ms": 6
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 13
+        }
+      ]
+    },
+    {
+      "file": "navigation-1795154001104.json",
+      "outcome": "pass",
+      "max_api_ms": 478,
+      "responses": [
+        {
+          "path": "/api/feeds",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/events",
+          "status": 200,
+          "ms": 16
+        },
+        {
+          "path": "/api/dashboard",
+          "status": 200,
+          "ms": 23
+        },
+        {
+          "path": "/api/policy",
+          "status": 200,
+          "ms": 8
+        },
+        {
+          "path": "/api/feeds",
+          "status": 200,
+          "ms": 9
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 15
+        },
+        {
+          "path": "/api/image-results",
+          "status": 200,
+          "ms": 19
+        },
+        {
+          "path": "/api/downloads",
+          "status": 200,
+          "ms": 399
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 5
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 8
+        },
+        {
+          "path": "/api/policy",
+          "status": 200,
+          "ms": 6
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/feeds",
+          "status": 200,
+          "ms": 8
+        },
+        {
+          "path": "/api/image-results",
+          "status": 200,
+          "ms": 15
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 6
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/feeds",
+          "status": 200,
+          "ms": 6
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 6
+        },
+        {
+          "path": "/api/policy",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/image-results",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/downloads",
+          "status": 200,
+          "ms": 319
+        },
+        {
+          "path": "/api/downloads",
+          "status": 200,
+          "ms": 478
+        },
+        {
+          "path": "/api/reports/3",
+          "status": 200,
+          "ms": 12
+        },
+        {
+          "path": "/api/reports/3",
+          "status": 200,
+          "ms": 6
+        },
+        {
+          "path": "/api/reports/2",
+          "status": 200,
+          "ms": 6
+        },
+        {
+          "path": "/api/reports/2",
+          "status": 200,
+          "ms": 6
+        },
+        {
+          "path": "/api/reports/1",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/reports/1",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/schedulers",
+          "status": 200,
+          "ms": 5
+        },
+        {
+          "path": "/api/feeds/cache",
+          "status": 200,
+          "ms": 7
+        },
+        {
+          "path": "/api/feeds/cache",
+          "status": 200,
+          "ms": 4
+        },
+        {
+          "path": "/api/schedulers",
+          "status": 200,
+          "ms": 5
+        },
+        {
+          "path": "/api/retention",
+          "status": 200,
+          "ms": 8
+        }
+      ]
+    }
+  ],
+  "scope": [
+    "Existing v10 before restart",
+    "Existing v10 after proxy restart, existing browser, new local port-forward origin"
+  ],
+  "timeout_reproduced": false,
+  "cause_established": false,
+  "browser_restart_attempt": "Automatic approval rejected combined browser restart/forward command; browser restart was not performed. Existing browser used with a new local forward."
+}

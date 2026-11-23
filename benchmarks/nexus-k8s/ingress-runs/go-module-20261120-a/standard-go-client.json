@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "image": "golang@sha256:1ae0735f00daffa3aaf1363a5184c0d2dc55c78e3db4ec70241cdac97bf84b59",
+  "goproxy": "http://127.0.0.1:31550/repository/osa-cross-go",
+  "gosumdb": "sum.golang.org",
+  "client_receipt": {
+    "Path": "golang.org/x/text",
+    "Version": "v0.3.7",
+    "Info": "/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.3.7.info",
+    "GoMod": "/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.3.7.mod",
+    "Zip": "/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.3.7.zip",
+    "Dir": "/go/pkg/mod/golang.org/x/text@v0.3.7",
+    "Sum": "h1:olpwvP2KacW1ZWvsR7uQhoyTYvKAupfQrRGBFM352Gk=",
+    "GoModSum": "h1:u+2+/6zg+i71rQMx5EYifcz6MCKuco9NR6JIITiCfzQ="
+  },
+  "database_rows": [
+    {
+      "id": "34237f29-388f-b7a2-419a-6c5957bc59d6",
+      "kind": "go",
+      "subject": "golang.org/x/text",
+      "version": "v0.3.7",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3390,
+      "state": "done"
+    }
+  ],
+  "module_code_executed": false
+}

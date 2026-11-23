@@ -1,0 +1,100 @@
+{
+  "pass": true,
+  "subject": "library/golang",
+  "digest": "sha256:78c9e40f10516d7070156948a1747347cc5093022f06deeff3c9decd5faa3af7",
+  "scan_id": 2865,
+  "purl_type": "golang",
+  "inventory_count": 26,
+  "ecosystem_packages": [
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.25.14",
+      "type": "gobinary",
+      "target": "usr/local/go/bin/go",
+      "version": "v1.25.14"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.25.14",
+      "type": "gobinary",
+      "target": "usr/local/go/bin/gofmt",
+      "version": "v1.25.14"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.25.14",
+      "type": "gobinary",
+      "target": "usr/local/go/pkg/tool/linux_amd64/asm",
+      "version": "v1.25.14"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.25.14",
+      "type": "gobinary",
+      "target": "usr/local/go/pkg/tool/linux_amd64/cgo",
+      "version": "v1.25.14"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.25.14",
+      "type": "gobinary",
+      "target": "usr/local/go/pkg/tool/linux_amd64/compile",
+      "version": "v1.25.14"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.25.14",
+      "type": "gobinary",
+      "target": "usr/local/go/pkg/tool/linux_amd64/cover",
+      "version": "v1.25.14"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.25.14",
+      "type": "gobinary",
+      "target": "usr/local/go/pkg/tool/linux_amd64/link",
+      "version": "v1.25.14"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.25.14",
+      "type": "gobinary",
+      "target": "usr/local/go/pkg/tool/linux_amd64/preprofile",
+      "version": "v1.25.14"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.25.14",
+      "type": "gobinary",
+      "target": "usr/local/go/pkg/tool/linux_amd64/vet",
+      "version": "v1.25.14"
+    }
+  ],
+  "ecosystem_package_occurrences": 9,
+  "unique_ecosystem_purls": 1,
+  "distinct_ecosystem_targets": 9,
+  "report_counts": {
+    "finding_records": 169,
+    "unique_component_advisories": 49,
+    "distinct_advisory_ids": 33,
+    "inventory_records": 26,
+    "unique_components": 18,
+    "findings_without_target": 0,
+    "inventory_without_target": 0
+  },
+  "osv_purl_cache": [
+    {
+      "package": "pkg:golang/stdlib@v1.25.14",
+      "advisories": 15,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 14:26:00.572732+00"
+    }
+  ],
+  "public_osv_batch": true,
+  "physical_scans": 1,
+  "findings": 169,
+  "distinct_advisory_ids": 33,
+  "unique_component_advisories": 49,
+  "malware_findings": 0
+}

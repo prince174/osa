@@ -1,0 +1,12 @@
+{
+  "pass": true,
+  "release_epoch_arch_preserved": true,
+  "zero_epoch_implicit_and_explicit": true,
+  "special_version_characters": true,
+  "different_releases_distinguished": true,
+  "exact_software_policy": true,
+  "non_rpm_unchanged": true,
+  "missing_metadata_not_invented": true,
+  "postgres_report_digest_reuse": true,
+  "fixture_only": true
+}

@@ -1,0 +1,21 @@
+{
+  "annotations": {
+    "com.docker.official-images.bashbrew.arch": "amd64",
+    "org.opencontainers.image.base.digest": "sha256:1c4eef651f65e2f7daee7ee785882ac164b02b78fb74503052a26dc061c90474",
+    "org.opencontainers.image.base.name": "alpine:3.21",
+    "org.opencontainers.image.created": "2025-03-13T17:07:58Z",
+    "org.opencontainers.image.revision": "e028becede0527249b105c22a3881412641b6d45",
+    "org.opencontainers.image.source": "https://github.com/nodejs/docker-node.git#e028becede0527249b105c22a3881412641b6d45:20/alpine3.21",
+    "org.opencontainers.image.url": "https://hub.docker.com/_/node",
+    "org.opencontainers.image.version": "20-alpine"
+  },
+  "digest": "sha256:37a5a350292926f98d48de9af160b0a3f7fcb141566117ee452742739500a5bd",
+  "mediaType": "application/vnd.oci.image.manifest.v1+json",
+  "platform": {
+    "architecture": "amd64",
+    "os": "linux"
+  },
+  "size": 1720,
+  "repository": "library/node",
+  "tag": "20.19.0-alpine"
+}

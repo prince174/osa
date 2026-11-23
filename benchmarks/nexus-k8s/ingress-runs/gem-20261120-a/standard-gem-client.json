@@ -1,0 +1,26 @@
+{
+  "pass": true,
+  "image": "ruby@sha256:a9ec8f8f22bdcfff3747e9080fedce2b86f487bdec856ca56464ec63603e49c9",
+  "image_preexisting": true,
+  "client_memory_limit_mib": 1024,
+  "source": "http://127.0.0.1:31550/repository/osa-cross-gem",
+  "client_receipt": {
+    "name": "rack",
+    "version": "2.2.3",
+    "sha256": "2638e7eb6689a5725c7e16f30cc4aa4e31694dc3ca30d790952526781bd0bb44"
+  },
+  "database_rows": [
+    {
+      "id": "896919e7-ebc5-72b2-a2a8-ab797a966beb",
+      "kind": "gem",
+      "subject": "rack",
+      "version": "2.2.3",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3399,
+      "state": "done"
+    }
+  ],
+  "gem_code_executed": false
+}

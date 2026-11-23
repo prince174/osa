@@ -1,0 +1,6 @@
+{
+  "image": "osa-proxy:ingress-digest-v27",
+  "expected_failure_observed": true,
+  "assertion": "RPM release/epoch lost",
+  "exit_code": 1
+}

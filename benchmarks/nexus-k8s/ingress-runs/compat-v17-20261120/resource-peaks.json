@@ -1,0 +1,34 @@
+{
+  "osa/osa-maven-worker-5bf64f6b84-5v2fh": {
+    "cpu_mcores": 151.8,
+    "ram_mib": 39.22
+  },
+  "osa/osa-postgres-0": {
+    "cpu_mcores": 34.02,
+    "ram_mib": 496.96
+  },
+  "osa/osa-image-worker-79c544b59f-vtgqf": {
+    "cpu_mcores": 146.67,
+    "ram_mib": 37.42
+  },
+  "osa/cross-osa-nginx-5b9d86764-75n6q": {
+    "cpu_mcores": 0.27,
+    "ram_mib": 17.4
+  },
+  "osa/osa-proxy-7b7d7bb9b6-8mh2j": {
+    "cpu_mcores": 460.42,
+    "ram_mib": 56.22
+  },
+  "osa/osa-trivy-updater-698d8bdc7f-rvpc7": {
+    "cpu_mcores": 122.56,
+    "ram_mib": 36.76
+  },
+  "nexus/osa-ingress-nginx-79c48bddd-dgn9d": {
+    "cpu_mcores": 1.94,
+    "ram_mib": 31.88
+  },
+  "nexus/benchmark-nexus-b4ffd89dc-frdmh": {
+    "cpu_mcores": 5.15,
+    "ram_mib": 2633.84
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pass": true,
+  "remotes": [
+    {
+      "repository": "osa-cross-maven",
+      "previous": "https://172.28.0.3:32443/maven/",
+      "remote": "https://172.28.0.4:32443/maven/",
+      "truststore": true
+    },
+    {
+      "repository": "osa-cross-npm",
+      "previous": "https://172.28.0.3:32443/npm/",
+      "remote": "https://172.28.0.4:32443/npm/",
+      "truststore": true
+    },
+    {
+      "repository": "osa-cross-docker",
+      "previous": "https://172.28.0.3:32443/",
+      "remote": "https://172.28.0.4:32443/",
+      "truststore": true
+    }
+  ],
+  "cold_checks": []
+}

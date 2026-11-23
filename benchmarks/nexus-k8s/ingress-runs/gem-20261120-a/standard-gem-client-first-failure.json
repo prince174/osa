@@ -1,0 +1,8 @@
+{
+  "pass": false,
+  "timeout_seconds": 240,
+  "phase": "gem fetch metadata specs.4.8.gz",
+  "nginx_observed_status": 504,
+  "nexus_observed_error": "Broken pipe",
+  "container_later_exited_and_auto_removed": true
+}

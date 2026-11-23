@@ -1,0 +1,271 @@
+{
+  "pass": true,
+  "routes": [
+    {
+      "type": ".NET",
+      "subtype": "NuGet · .nupkg",
+      "kind": "nuget",
+      "name": "osa-cross-nuget",
+      "upstream": "https://api.nuget.org",
+      "downloads": 5,
+      "last": "2026-11-20T16:33:02.772722+00:00",
+      "paths": [
+        "/repository/osa-cross-nuget/"
+      ],
+      "origins": [
+        "observed"
+      ],
+      "path": "/repository/osa-cross-nuget/"
+    },
+    {
+      "type": ".NET",
+      "subtype": "NuGet · .nupkg",
+      "kind": "nuget",
+      "name": "osa-cross-nuget-v2",
+      "upstream": "https://www.nuget.org",
+      "downloads": 3,
+      "last": "2026-11-20T16:30:36.068432+00:00",
+      "paths": [
+        "/repository/osa-cross-nuget-v2/"
+      ],
+      "origins": [
+        "observed"
+      ],
+      "path": "/repository/osa-cross-nuget-v2/"
+    },
+    {
+      "type": "Go",
+      "subtype": "Go modules · входной Nginx/Nexus",
+      "kind": "go",
+      "name": "osa-cross-go",
+      "upstream": "https://proxy.golang.org",
+      "downloads": 8,
+      "last": "2026-11-20T15:07:05.119741+00:00",
+      "paths": [
+        "/repository/osa-cross-go/"
+      ],
+      "origins": [
+        "observed"
+      ],
+      "path": "/repository/osa-cross-go/"
+    },
+    {
+      "type": "Java",
+      "subtype": "Maven / Gradle",
+      "kind": "maven",
+      "name": "maven-central",
+      "upstream": "https://repo.maven.apache.org",
+      "downloads": 187,
+      "last": "2026-11-20T04:53:01.883896+00:00",
+      "paths": [
+        "/maven/"
+      ],
+      "origins": [
+        "observed",
+        "proxy"
+      ],
+      "path": "/maven/"
+    },
+    {
+      "type": "Java",
+      "subtype": "Maven / Gradle",
+      "kind": "maven",
+      "name": "osa-cross-maven",
+      "upstream": "https://repo.maven.apache.org",
+      "downloads": 59,
+      "last": "2026-11-20T21:27:21.603257+00:00",
+      "paths": [
+        "/repository/osa-cross-maven/"
+      ],
+      "origins": [
+        "observed"
+      ],
+      "path": "/repository/osa-cross-maven/"
+    },
+    {
+      "type": "JavaScript",
+      "subtype": "npm",
+      "kind": "npm",
+      "name": "npm-registry",
+      "upstream": "https://registry.npmjs.org",
+      "downloads": 12,
+      "last": "2026-11-20T04:53:04.458466+00:00",
+      "paths": [
+        "/npm/"
+      ],
+      "origins": [
+        "observed",
+        "proxy"
+      ],
+      "path": "/npm/"
+    },
+    {
+      "type": "JavaScript",
+      "subtype": "npm",
+      "kind": "npm",
+      "name": "osa-cross-npm",
+      "upstream": "https://registry.npmjs.org",
+      "downloads": 104,
+      "last": "2026-11-20T21:27:21.667410+00:00",
+      "paths": [
+        "/repository/osa-cross-npm/"
+      ],
+      "origins": [
+        "observed"
+      ],
+      "path": "/repository/osa-cross-npm/"
+    },
+    {
+      "type": "PHP",
+      "subtype": "Composer · approved GitHub dist",
+      "kind": "composer",
+      "name": "osa-cross-composer",
+      "upstream": "https://codeload.github.com",
+      "downloads": 3,
+      "last": "2026-11-20T22:07:22.749469+00:00",
+      "paths": [
+        "/repository/osa-cross-composer/"
+      ],
+      "origins": [
+        "observed"
+      ],
+      "path": "/repository/osa-cross-composer/"
+    },
+    {
+      "type": "Python",
+      "subtype": "PyPI · входной Nginx/Nexus",
+      "kind": "pypi",
+      "name": "osa-cross-pypi",
+      "upstream": "https://pypi.org",
+      "downloads": 15,
+      "last": "2026-11-20T15:06:47.932851+00:00",
+      "paths": [
+        "/repository/osa-cross-pypi/"
+      ],
+      "origins": [
+        "configured",
+        "observed"
+      ],
+      "path": "/repository/osa-cross-pypi/"
+    },
+    {
+      "type": "Ruby",
+      "subtype": "RubyGems · universal .gem",
+      "kind": "gem",
+      "name": "osa-cross-gem",
+      "upstream": "https://rubygems.org",
+      "downloads": 6,
+      "last": "2026-11-20T14:24:14.904987+00:00",
+      "paths": [
+        "/repository/osa-cross-gem/"
+      ],
+      "origins": [
+        "observed"
+      ],
+      "path": "/repository/osa-cross-gem/"
+    },
+    {
+      "type": "Rust",
+      "subtype": "Cargo .crate · raw proxy",
+      "kind": "cargo",
+      "name": "osa-cross-cargo",
+      "upstream": "https://static.crates.io",
+      "downloads": 6,
+      "last": "2026-11-20T17:54:51.915020+00:00",
+      "paths": [
+        "/repository/osa-cross-cargo/"
+      ],
+      "origins": [
+        "observed"
+      ],
+      "path": "/repository/osa-cross-cargo/"
+    },
+    {
+      "type": "Контейнеры",
+      "subtype": "Docker / OCI",
+      "kind": "image",
+      "name": "docker-hub",
+      "upstream": "https://docker.io",
+      "downloads": 87,
+      "last": "2026-11-20T21:27:28.413310+00:00",
+      "paths": [
+        "/v2/"
+      ],
+      "origins": [
+        "observed",
+        "proxy"
+      ],
+      "path": "/v2/"
+    },
+    {
+      "type": "Контейнеры",
+      "subtype": "Docker / OCI",
+      "kind": "image",
+      "name": "osa-cross-docker",
+      "upstream": "https://docker.io",
+      "downloads": 2965510,
+      "last": "2026-11-20T21:27:36.123118+00:00",
+      "paths": [
+        "/v2/"
+      ],
+      "origins": [
+        "observed"
+      ],
+      "path": "/v2/"
+    }
+  ],
+  "images": [
+    {
+      "subject": "library/almalinux",
+      "downloads": 6,
+      "last": "2026-11-20T21:27:36.123118+00:00"
+    },
+    {
+      "subject": "library/ubuntu",
+      "downloads": 3,
+      "last": "2026-11-20T20:27:12.224351+00:00"
+    },
+    {
+      "subject": "library/hello-world",
+      "downloads": 2965541,
+      "last": "2026-11-20T19:54:54.502397+00:00"
+    },
+    {
+      "subject": "library/maven",
+      "downloads": 6,
+      "last": "2026-11-20T19:25:42.071424+00:00"
+    },
+    {
+      "subject": "library/drupal",
+      "downloads": 3,
+      "last": "2026-11-20T18:23:14.290674+00:00"
+    },
+    {
+      "subject": "library/node",
+      "downloads": 3,
+      "last": "2026-11-20T12:53:04.016096+00:00"
+    },
+    {
+      "subject": "library/golang",
+      "downloads": 6,
+      "last": "2026-11-20T08:26:03.858831+00:00"
+    },
+    {
+      "subject": "library/ruby",
+      "downloads": 3,
+      "last": "2026-11-20T07:22:50.862787+00:00"
+    },
+    {
+      "subject": "library/python",
+      "downloads": 3,
+      "last": "2026-11-20T06:23:04.989970+00:00"
+    },
+    {
+      "subject": "library/alpine",
+      "downloads": 23,
+      "last": "2026-11-19T12:47:38.292045+00:00"
+    }
+  ],
+  "counts_as_of": "2026-11-20T22:08:39.948316+00:00",
+  "cache_ttl_seconds": 30
+}

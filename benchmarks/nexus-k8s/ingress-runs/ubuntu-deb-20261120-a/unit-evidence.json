@@ -1,0 +1,11 @@
+{
+  "pass": true,
+  "unsupported_os_only_skips_osv": true,
+  "no_false_openssf_health_increment": true,
+  "trivy_vulnerability_path_preserved": true,
+  "malformed_purls_ignored": true,
+  "occurrences_and_unique_purls_separated": true,
+  "enabled_disabled_unknown_snapshot": true,
+  "postgres_api_inventory_unchanged": true,
+  "fixture_only": true
+}

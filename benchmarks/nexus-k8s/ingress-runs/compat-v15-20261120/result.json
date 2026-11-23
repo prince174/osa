@@ -1,0 +1,139 @@
+{
+  "run": "compat-v15-20261120",
+  "started_utc": "2026-11-20T12:26:36.183195+00:00",
+  "count": 2,
+  "concurrency": 2,
+  "peak_in_flight": 2,
+  "full_oci_pulls": true,
+  "image": "library/hello-world@sha256:d1a8d0a4eeb63aff09f5f34d4d80505e0ba81905f36158cc3970d8e07179e59e",
+  "outcomes": {
+    "200": 2
+  },
+  "errors": [],
+  "download_seconds": 0.035,
+  "total_seconds": 5.055,
+  "http_requests": 6,
+  "verified_bytes": 8030,
+  "latency_ms": {
+    "p50": 30.735,
+    "p95": 30.735,
+    "p99": 30.735,
+    "max": 30.735
+  },
+  "reconciliation": {
+    "missing": 0,
+    "missing_successful": 0,
+    "mismatched_ids": 0,
+    "duplicates": 0,
+    "pending": 0,
+    "wrong_digest": 0,
+    "missing_states": 0
+  },
+  "feeds_before": [
+    {
+      "feed": "osv_pypi",
+      "checks": 6
+    },
+    {
+      "feed": "trivy_vuln",
+      "checks": 32
+    },
+    {
+      "feed": "osv_vuln",
+      "checks": 217
+    },
+    {
+      "feed": "osv_npm",
+      "checks": 64
+    },
+    {
+      "feed": "openssf",
+      "checks": 309
+    }
+  ],
+  "feeds_after": [
+    {
+      "feed": "osv_pypi",
+      "checks": 6
+    },
+    {
+      "feed": "trivy_vuln",
+      "checks": 32
+    },
+    {
+      "feed": "osv_vuln",
+      "checks": 217
+    },
+    {
+      "feed": "osv_npm",
+      "checks": 64
+    },
+    {
+      "feed": "openssf",
+      "checks": 309
+    }
+  ],
+  "timeline": [
+    {
+      "seconds": 0.045,
+      "completed": 2,
+      "http_successes": 2,
+      "http_failures": 0,
+      "in_flight": 0,
+      "registered": 0,
+      "analyzed": 0,
+      "reused": 0,
+      "failed": 0,
+      "processing": 0,
+      "queued": 0
+    },
+    {
+      "seconds": 5.051,
+      "completed": 2,
+      "http_successes": 2,
+      "http_failures": 0,
+      "in_flight": 0,
+      "registered": 2,
+      "analyzed": 2,
+      "reused": 2,
+      "failed": 0,
+      "processing": 0,
+      "queued": 0
+    }
+  ],
+  "pass": true,
+  "resource_peaks": {
+    "osa/osa-image-worker-69786f465c-4mbbx": {
+      "cpu_mcores": 108.95,
+      "ram_mib": 36.44
+    },
+    "osa/cross-osa-nginx-6b5454d5c6-7txjf": {
+      "cpu_mcores": 0.32,
+      "ram_mib": 11.0
+    },
+    "osa/osa-trivy-updater-66ccdcfbdf-hjxqw": {
+      "cpu_mcores": 109.43,
+      "ram_mib": 36.44
+    },
+    "osa/osa-maven-worker-5d985d7d8b-4jmjw": {
+      "cpu_mcores": 105.34,
+      "ram_mib": 36.73
+    },
+    "osa/osa-postgres-0": {
+      "cpu_mcores": 33.07,
+      "ram_mib": 734.29
+    },
+    "osa/osa-proxy-7c96d969f6-7fcld": {
+      "cpu_mcores": 359.23,
+      "ram_mib": 42.91
+    },
+    "nexus/osa-ingress-nginx-5c594cd448-mpc5w": {
+      "cpu_mcores": 2.34,
+      "ram_mib": 21.96
+    },
+    "nexus/benchmark-nexus-b4ffd89dc-frdmh": {
+      "cpu_mcores": 7.47,
+      "ram_mib": 2056.3
+    }
+  }
+}

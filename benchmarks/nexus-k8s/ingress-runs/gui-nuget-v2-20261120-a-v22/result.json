@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "retention_form_saved": true,
+  "original_restored": true,
+  "registration_panel": true,
+  "image_days": 30,
+  "reports_verified": [
+    {
+      "id": 3437,
+      "subject": "newtonsoft.json",
+      "findings": 1,
+      "counts": {
+        "finding_records": 1,
+        "unique_component_advisories": 1,
+        "distinct_advisory_ids": 1,
+        "inventory_records": 1,
+        "unique_components": 1,
+        "findings_without_target": 1,
+        "inventory_without_target": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,636 @@
+{
+  "pass": true,
+  "public_url": "https://repo.maven.apache.org/maven2/org/apache/wicket/wicket-examples/9.18.0/wicket-examples-9.18.0.war",
+  "sha256": "74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35",
+  "bytes": 32322443,
+  "result": {
+    "status": "metadata_only",
+    "components": [
+      {
+        "purl": "pkg:maven/com.github.cage/cage@1.0",
+        "group": "com.github.cage",
+        "artifact": "cage",
+        "version": "1.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/cage-1.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/cage-1.0.jar!/META-INF/maven/com.github.cage/cage/pom.properties",
+        "archive_sha256": "12c519726715d6b507acf84a69bdc611bc07a7ff4f028994c40b2b9ca5a96f18"
+      },
+      {
+        "purl": "pkg:maven/cglib/cglib@3.3.0",
+        "group": "cglib",
+        "artifact": "cglib",
+        "version": "3.3.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/cglib-3.3.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/cglib-3.3.0.jar!/META-INF/maven/cglib/cglib/pom.properties",
+        "archive_sha256": "9fe0c26d7464140ccdfe019ac687be1fb906122b508ab54beb810db0f09a9212"
+      },
+      {
+        "purl": "pkg:maven/com.fasterxml/classmate@1.5.1",
+        "group": "com.fasterxml",
+        "artifact": "classmate",
+        "version": "1.5.1",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/classmate-1.5.1.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/classmate-1.5.1.jar!/META-INF/maven/com.fasterxml/classmate/pom.properties",
+        "archive_sha256": "aab4de3006808c09d25dd4ff4a3611cfb63c95463cfd99e73d2e1680d229a33b"
+      },
+      {
+        "purl": "pkg:maven/org.apache.commons/commons-collections4@4.4",
+        "group": "org.apache.commons",
+        "artifact": "commons-collections4",
+        "version": "4.4",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/commons-collections4-4.4.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/commons-collections4-4.4.jar!/META-INF/maven/org.apache.commons/commons-collections4/pom.properties",
+        "archive_sha256": "1df8b9430b5c8ed143d7815e403e33ef5371b2400aadbe9bda0883762e0846d1"
+      },
+      {
+        "purl": "pkg:maven/commons-fileupload/commons-fileupload@1.5",
+        "group": "commons-fileupload",
+        "artifact": "commons-fileupload",
+        "version": "1.5",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/commons-fileupload-1.5.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/commons-fileupload-1.5.jar!/META-INF/maven/commons-fileupload/commons-fileupload/pom.properties",
+        "archive_sha256": "51f7b3dcb4e50c7662994da2f47231519ff99707a5c7fb7b05f4c4d3a1728c14"
+      },
+      {
+        "purl": "pkg:maven/commons-io/commons-io@2.15.1",
+        "group": "commons-io",
+        "artifact": "commons-io",
+        "version": "2.15.1",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/commons-io-2.15.1.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/commons-io-2.15.1.jar!/META-INF/maven/commons-io/commons-io/pom.properties",
+        "archive_sha256": "a58af12ee1b68cfd2ebb0c27caef164f084381a00ec81a48cc275fd7ea54e154"
+      },
+      {
+        "purl": "pkg:maven/org.apache.commons/commons-lang3@3.14.0",
+        "group": "org.apache.commons",
+        "artifact": "commons-lang3",
+        "version": "3.14.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/commons-lang3-3.14.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/commons-lang3-3.14.0.jar!/META-INF/maven/org.apache.commons/commons-lang3/pom.properties",
+        "archive_sha256": "7b96bf3ee68949abb5bc465559ac270e0551596fa34523fddf890ec418dde13c"
+      },
+      {
+        "purl": "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4",
+        "group": "com.google.errorprone",
+        "artifact": "error_prone_annotations",
+        "version": "2.3.4",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/error_prone_annotations-2.3.4.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/error_prone_annotations-2.3.4.jar!/META-INF/maven/com.google.errorprone/error_prone_annotations/pom.properties",
+        "archive_sha256": "baf7d6ea97ce606c53e11b6854ba5f2ce7ef5c24dddf0afa18d1260bd25b002c"
+      },
+      {
+        "purl": "pkg:maven/com.google.guava/failureaccess@1.0.1",
+        "group": "com.google.guava",
+        "artifact": "failureaccess",
+        "version": "1.0.1",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/failureaccess-1.0.1.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/failureaccess-1.0.1.jar!/META-INF/maven/com.google.guava/failureaccess/pom.properties",
+        "archive_sha256": "a171ee4c734dd2da837e4b16be9df4661afab72a41adaf31eb84dfdaf936ca26"
+      },
+      {
+        "purl": "pkg:maven/com.jhlabs/filters@2.0.235",
+        "group": "com.jhlabs",
+        "artifact": "filters",
+        "version": "2.0.235",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/filters-2.0.235.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/filters-2.0.235.jar!/META-INF/maven/com.jhlabs/filters/pom.properties",
+        "archive_sha256": "be6a1d54ebb043495e31e25e72b440f69156a5624cdd7e1c55c47e30d4fae308"
+      },
+      {
+        "purl": "pkg:maven/com.google.guava/guava@30.1-jre",
+        "group": "com.google.guava",
+        "artifact": "guava",
+        "version": "30.1-jre",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/guava-30.1-jre.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/guava-30.1-jre.jar!/META-INF/maven/com.google.guava/guava/pom.properties",
+        "archive_sha256": "e6dd072f9d3fe02a4600688380bd422bdac184caf6fe2418cfdd0934f09432aa"
+      },
+      {
+        "purl": "pkg:maven/org.hibernate.validator/hibernate-validator@6.2.5.Final",
+        "group": "org.hibernate.validator",
+        "artifact": "hibernate-validator",
+        "version": "6.2.5.Final",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/hibernate-validator-6.2.5.Final.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/hibernate-validator-6.2.5.Final.jar!/META-INF/maven/org.hibernate.validator/hibernate-validator/pom.properties",
+        "archive_sha256": "8d6d89c3204b30a01dc248352f43dba196140bf4adc5f437f63e2ad62a3d2144"
+      },
+      {
+        "purl": "pkg:maven/com.google.j2objc/j2objc-annotations@1.3",
+        "group": "com.google.j2objc",
+        "artifact": "j2objc-annotations",
+        "version": "1.3",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/j2objc-annotations-1.3.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/j2objc-annotations-1.3.jar!/META-INF/maven/com.google.j2objc/j2objc-annotations/pom.properties",
+        "archive_sha256": "21af30c92267bd6122c0e0b4d20cccb6641a37eaf956c6540ec471d584e64a7b"
+      },
+      {
+        "purl": "pkg:maven/jakarta.ejb/jakarta.ejb-api@3.2.6",
+        "group": "jakarta.ejb",
+        "artifact": "jakarta.ejb-api",
+        "version": "3.2.6",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jakarta.ejb-api-3.2.6.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jakarta.ejb-api-3.2.6.jar!/META-INF/maven/jakarta.ejb/jakarta.ejb-api/pom.properties",
+        "archive_sha256": "47bf067a03e2f4d57e37ff8acacfa57caefbf89d77167dc6f5c36896aaf8b1c3"
+      },
+      {
+        "purl": "pkg:maven/jakarta.enterprise/jakarta.enterprise.cdi-api@2.0.2",
+        "group": "jakarta.enterprise",
+        "artifact": "jakarta.enterprise.cdi-api",
+        "version": "2.0.2",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jakarta.enterprise.cdi-api-2.0.2.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jakarta.enterprise.cdi-api-2.0.2.jar!/META-INF/maven/jakarta.enterprise/jakarta.enterprise.cdi-api/pom.properties",
+        "archive_sha256": "e71bbe0e4cacfce5b7d609021344d883531aa3e19321db17390f849fdb04a509"
+      },
+      {
+        "purl": "pkg:maven/jakarta.inject/jakarta.inject-api@1.0",
+        "group": "jakarta.inject",
+        "artifact": "jakarta.inject-api",
+        "version": "1.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jakarta.inject-api-1.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jakarta.inject-api-1.0.jar!/META-INF/maven/jakarta.inject/jakarta.inject-api/pom.properties",
+        "archive_sha256": "3655ffdcdc058816632666a8bcbcf4bfd09751c6a77dedf70619f37294abb01f"
+      },
+      {
+        "purl": "pkg:maven/jakarta.interceptor/jakarta.interceptor-api@1.2.5",
+        "group": "jakarta.interceptor",
+        "artifact": "jakarta.interceptor-api",
+        "version": "1.2.5",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jakarta.interceptor-api-1.2.5.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jakarta.interceptor-api-1.2.5.jar!/META-INF/maven/jakarta.interceptor/jakarta.interceptor-api/pom.properties",
+        "archive_sha256": "210c4f0a5a8f387457d58afa3982b9abdd28f0a891e6289b329a6d8cf2210299"
+      },
+      {
+        "purl": "pkg:maven/jakarta.transaction/jakarta.transaction-api@1.3.2",
+        "group": "jakarta.transaction",
+        "artifact": "jakarta.transaction-api",
+        "version": "1.3.2",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jakarta.transaction-api-1.3.2.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jakarta.transaction-api-1.3.2.jar!/META-INF/maven/jakarta.transaction/jakarta.transaction-api/pom.properties",
+        "archive_sha256": "0dda6ab4160077a5f18d5b24994a44e24576058db9b3da65dfbf14e9e750ce2c"
+      },
+      {
+        "purl": "pkg:maven/jakarta.validation/jakarta.validation-api@2.0.2",
+        "group": "jakarta.validation",
+        "artifact": "jakarta.validation-api",
+        "version": "2.0.2",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jakarta.validation-api-2.0.2.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jakarta.validation-api-2.0.2.jar!/META-INF/maven/jakarta.validation/jakarta.validation-api/pom.properties",
+        "archive_sha256": "b42d42428f3d922c892a909fa043287d577c0c5b165ad9b7d568cebf87fc9ea4"
+      },
+      {
+        "purl": "pkg:maven/org.jboss.spec.javax.annotation/jboss-annotations-api_1.3_spec@2.0.1.Final",
+        "group": "org.jboss.spec.javax.annotation",
+        "artifact": "jboss-annotations-api_1.3_spec",
+        "version": "2.0.1.Final",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jboss-annotations-api_1.3_spec-2.0.1.Final.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jboss-annotations-api_1.3_spec-2.0.1.Final.jar!/META-INF/maven/org.jboss.spec.javax.annotation/jboss-annotations-api_1.3_spec/pom.properties",
+        "archive_sha256": "afc4e3b8701119c9a2ceb8cebe3fd1869a269de768d7d56e7b5051827a132368"
+      },
+      {
+        "purl": "pkg:maven/org.jboss.classfilewriter/jboss-classfilewriter@1.2.5.Final",
+        "group": "org.jboss.classfilewriter",
+        "artifact": "jboss-classfilewriter",
+        "version": "1.2.5.Final",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jboss-classfilewriter-1.2.5.Final.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jboss-classfilewriter-1.2.5.Final.jar!/META-INF/maven/org.jboss.classfilewriter/jboss-classfilewriter/pom.properties",
+        "archive_sha256": "4070b7da5f78365ce6bfdaacc603d8be7514f0d038a3c859b51ef5585b12348f"
+      },
+      {
+        "purl": "pkg:maven/org.jboss.spec.javax.el/jboss-el-api_3.0_spec@2.0.0.Final",
+        "group": "org.jboss.spec.javax.el",
+        "artifact": "jboss-el-api_3.0_spec",
+        "version": "2.0.0.Final",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jboss-el-api_3.0_spec-2.0.0.Final.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jboss-el-api_3.0_spec-2.0.0.Final.jar!/META-INF/maven/org.jboss.spec.javax.el/jboss-el-api_3.0_spec/pom.properties",
+        "archive_sha256": "c8be07f5acee39515cd9e0f91be801c1037445ff42d25743e509916d3b09b514"
+      },
+      {
+        "purl": "pkg:maven/org.jboss.spec.javax.interceptor/jboss-interceptors-api_1.2_spec@2.0.0.Final",
+        "group": "org.jboss.spec.javax.interceptor",
+        "artifact": "jboss-interceptors-api_1.2_spec",
+        "version": "2.0.0.Final",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jboss-interceptors-api_1.2_spec-2.0.0.Final.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jboss-interceptors-api_1.2_spec-2.0.0.Final.jar!/META-INF/maven/org.jboss.spec.javax.interceptor/jboss-interceptors-api_1.2_spec/pom.properties",
+        "archive_sha256": "ec116cb768d1751bc549389223346dbc0c8238c9137894ec800d64534cfca623"
+      },
+      {
+        "purl": "pkg:maven/org.jboss.logging/jboss-logging@3.4.1.Final",
+        "group": "org.jboss.logging",
+        "artifact": "jboss-logging",
+        "version": "3.4.1.Final",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jboss-logging-3.4.1.Final.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jboss-logging-3.4.1.Final.jar!/META-INF/maven/org.jboss.logging/jboss-logging/pom.properties",
+        "archive_sha256": "8efe877d93e5e1057a1388b2950503b88b0c28447364fde08adbec61e524eeb8"
+      },
+      {
+        "purl": "pkg:maven/org.slf4j/jcl-over-slf4j@2.0.12",
+        "group": "org.slf4j",
+        "artifact": "jcl-over-slf4j",
+        "version": "2.0.12",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jcl-over-slf4j-2.0.12.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jcl-over-slf4j-2.0.12.jar!/META-INF/maven/org.slf4j/jcl-over-slf4j/pom.properties",
+        "archive_sha256": "3377f1bd98ef33e52bc29b4d6cca960715cffbf1a398a3824ae86486db04342f"
+      },
+      {
+        "purl": "pkg:maven/org.danekja/jdk-serializable-functional@1.9.0",
+        "group": "org.danekja",
+        "artifact": "jdk-serializable-functional",
+        "version": "1.9.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jdk-serializable-functional-1.9.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jdk-serializable-functional-1.9.0.jar!/META-INF/maven/org.danekja/jdk-serializable-functional/pom.properties",
+        "archive_sha256": "742eff21e2ff94c278447adae9f69b8316a8b96cbf4cc16ebb17974ddaf382ea"
+      },
+      {
+        "purl": "pkg:maven/org.eclipse.jetty/jetty-http@9.4.54.v20240208",
+        "group": "org.eclipse.jetty",
+        "artifact": "jetty-http",
+        "version": "9.4.54.v20240208",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-http-9.4.54.v20240208.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-http-9.4.54.v20240208.jar!/META-INF/maven/org.eclipse.jetty/jetty-http/pom.properties",
+        "archive_sha256": "90e44ea0dba911fe23b7cc4554ea8761e92dfd803401e3888fe6eb10a07944e7"
+      },
+      {
+        "purl": "pkg:maven/org.eclipse.jetty/jetty-io@9.4.54.v20240208",
+        "group": "org.eclipse.jetty",
+        "artifact": "jetty-io",
+        "version": "9.4.54.v20240208",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-io-9.4.54.v20240208.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-io-9.4.54.v20240208.jar!/META-INF/maven/org.eclipse.jetty/jetty-io/pom.properties",
+        "archive_sha256": "fd2b9b44fc4da25b6b15017f686d4c50e2cb4d68beca9602194ad9cefb97f777"
+      },
+      {
+        "purl": "pkg:maven/org.eclipse.jetty/jetty-security@9.4.54.v20240208",
+        "group": "org.eclipse.jetty",
+        "artifact": "jetty-security",
+        "version": "9.4.54.v20240208",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-security-9.4.54.v20240208.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-security-9.4.54.v20240208.jar!/META-INF/maven/org.eclipse.jetty/jetty-security/pom.properties",
+        "archive_sha256": "7d17ec768603c33746f9f6f98849d7c9f8bc439a53d9e247702e19cea6c75ec8"
+      },
+      {
+        "purl": "pkg:maven/org.eclipse.jetty/jetty-server@9.4.54.v20240208",
+        "group": "org.eclipse.jetty",
+        "artifact": "jetty-server",
+        "version": "9.4.54.v20240208",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-server-9.4.54.v20240208.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-server-9.4.54.v20240208.jar!/META-INF/maven/org.eclipse.jetty/jetty-server/pom.properties",
+        "archive_sha256": "96a3e929207cab7612aef2ed9e80a2d1514bd5cfba118f6d040677ae483398f3"
+      },
+      {
+        "purl": "pkg:maven/org.eclipse.jetty/jetty-servlet@9.4.54.v20240208",
+        "group": "org.eclipse.jetty",
+        "artifact": "jetty-servlet",
+        "version": "9.4.54.v20240208",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-servlet-9.4.54.v20240208.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-servlet-9.4.54.v20240208.jar!/META-INF/maven/org.eclipse.jetty/jetty-servlet/pom.properties",
+        "archive_sha256": "8c2ffd1cc57f618faf8b212eb78405bb2d7f0b814ba3a3acaf784be702be7766"
+      },
+      {
+        "purl": "pkg:maven/org.eclipse.jetty/jetty-util@9.4.54.v20240208",
+        "group": "org.eclipse.jetty",
+        "artifact": "jetty-util",
+        "version": "9.4.54.v20240208",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-util-9.4.54.v20240208.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-util-9.4.54.v20240208.jar!/META-INF/maven/org.eclipse.jetty/jetty-util/pom.properties",
+        "archive_sha256": "0025f8470828d60dc93e6b5c33c015630b6b05a23afa8173ee7e60b928a4521e"
+      },
+      {
+        "purl": "pkg:maven/org.eclipse.jetty/jetty-util-ajax@9.4.54.v20240208",
+        "group": "org.eclipse.jetty",
+        "artifact": "jetty-util-ajax",
+        "version": "9.4.54.v20240208",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-util-ajax-9.4.54.v20240208.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-util-ajax-9.4.54.v20240208.jar!/META-INF/maven/org.eclipse.jetty/jetty-util-ajax/pom.properties",
+        "archive_sha256": "50779cfe87f5487e437c98bb67eae87051b4f801013fc9115d5c11a89016440d"
+      },
+      {
+        "purl": "pkg:maven/org.eclipse.jetty/jetty-webapp@9.4.54.v20240208",
+        "group": "org.eclipse.jetty",
+        "artifact": "jetty-webapp",
+        "version": "9.4.54.v20240208",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-webapp-9.4.54.v20240208.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-webapp-9.4.54.v20240208.jar!/META-INF/maven/org.eclipse.jetty/jetty-webapp/pom.properties",
+        "archive_sha256": "46e934cafe13ad32163e762a20b568646c84c617dd969cc067e1f7eb6ff1bd98"
+      },
+      {
+        "purl": "pkg:maven/org.eclipse.jetty/jetty-xml@9.4.54.v20240208",
+        "group": "org.eclipse.jetty",
+        "artifact": "jetty-xml",
+        "version": "9.4.54.v20240208",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-xml-9.4.54.v20240208.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jetty-xml-9.4.54.v20240208.jar!/META-INF/maven/org.eclipse.jetty/jetty-xml/pom.properties",
+        "archive_sha256": "42b67d0d40ba0cfd9d047aae81a79a98ec759d872d1f8cfe0f6b9933dc1ea066"
+      },
+      {
+        "purl": "pkg:maven/org.codelibs/jhighlight@1.0.3",
+        "group": "org.codelibs",
+        "artifact": "jhighlight",
+        "version": "1.0.3",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jhighlight-1.0.3.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/jhighlight-1.0.3.jar!/META-INF/maven/org.codelibs/jhighlight/pom.properties",
+        "archive_sha256": "34405394e068b5d8c40ed45928ce077f8b5140bf33851a55b9cb53116ded43e5"
+      },
+      {
+        "purl": "pkg:maven/com.github.axet/kaptcha@0.0.9",
+        "group": "com.github.axet",
+        "artifact": "kaptcha",
+        "version": "0.0.9",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/kaptcha-0.0.9.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/kaptcha-0.0.9.jar!/META-INF/maven/com.github.axet/kaptcha/pom.properties",
+        "archive_sha256": "8b417843e69d0a180f9a5e6c5e6a6691c639b42600466bd6777fed10b5ec0fe8"
+      },
+      {
+        "purl": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava",
+        "group": "com.google.guava",
+        "artifact": "listenablefuture",
+        "version": "9999.0-empty-to-avoid-conflict-with-guava",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar!/META-INF/maven/com.google.guava/listenablefuture/pom.properties",
+        "archive_sha256": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99"
+      },
+      {
+        "purl": "pkg:maven/com.github.openjson/openjson@1.0.13",
+        "group": "com.github.openjson",
+        "artifact": "openjson",
+        "version": "1.0.13",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/openjson-1.0.13.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/openjson-1.0.13.jar!/META-INF/maven/com.github.openjson/openjson/pom.properties",
+        "archive_sha256": "7d4184cf891f359ee72095a4ce1cb9cd8f3c676676dfe716ea89fab4d0e6e953"
+      },
+      {
+        "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.12",
+        "group": "org.slf4j",
+        "artifact": "slf4j-api",
+        "version": "2.0.12",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/slf4j-api-2.0.12.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/slf4j-api-2.0.12.jar!/META-INF/maven/org.slf4j/slf4j-api/pom.properties",
+        "archive_sha256": "a79502b8abdfbd722846a27691226a4088682d6d35654f9b80e2a9ccacf7ed47"
+      },
+      {
+        "purl": "pkg:maven/org.slf4j/slf4j-simple@2.0.12",
+        "group": "org.slf4j",
+        "artifact": "slf4j-simple",
+        "version": "2.0.12",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/slf4j-simple-2.0.12.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/slf4j-simple-2.0.12.jar!/META-INF/maven/org.slf4j/slf4j-simple/pom.properties",
+        "archive_sha256": "4cd8f3d6236044600e7054da7c124c6d2e9f45eb43c77d4e9b093fe1095edc85"
+      },
+      {
+        "purl": "pkg:maven/org.apache.velocity/velocity-engine-core@2.3",
+        "group": "org.apache.velocity",
+        "artifact": "velocity-engine-core",
+        "version": "2.3",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/velocity-engine-core-2.3.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/velocity-engine-core-2.3.jar!/META-INF/maven/org.apache.velocity/velocity-engine-core/pom.properties",
+        "archive_sha256": "b086cee8fd8183e240b4afcf54fe38ec33dd8eb0da414636e5bf7aa4d9856629"
+      },
+      {
+        "purl": "pkg:maven/commons-io/commons-io@2.8.0",
+        "group": "commons-io",
+        "artifact": "commons-io",
+        "version": "2.8.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/velocity-engine-core-2.3.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/velocity-engine-core-2.3.jar!/META-INF/maven/commons-io/commons-io/pom.properties",
+        "archive_sha256": "b086cee8fd8183e240b4afcf54fe38ec33dd8eb0da414636e5bf7aa4d9856629"
+      },
+      {
+        "purl": "pkg:maven/org.jboss.weld/weld-api@3.1.SP4",
+        "group": "org.jboss.weld",
+        "artifact": "weld-api",
+        "version": "3.1.SP4",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-api-3.1.SP4.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-api-3.1.SP4.jar!/META-INF/maven/org.jboss.weld/weld-api/pom.properties",
+        "archive_sha256": "838222746b8885c95f3eeb8961baceefdc3695cf40b1f5005c76161680266ce4"
+      },
+      {
+        "purl": "pkg:maven/org.jboss.weld/weld-core-impl@3.1.9.Final",
+        "group": "org.jboss.weld",
+        "artifact": "weld-core-impl",
+        "version": "3.1.9.Final",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-core-impl-3.1.9.Final.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-core-impl-3.1.9.Final.jar!/META-INF/maven/org.jboss.weld/weld-core-impl/pom.properties",
+        "archive_sha256": "f3ed2988676f35acb4ef0740b61f525597ac04c2214fe9630587343cb4d9f23d"
+      },
+      {
+        "purl": "pkg:maven/org.jboss.weld.environment/weld-environment-common@3.1.9.Final",
+        "group": "org.jboss.weld.environment",
+        "artifact": "weld-environment-common",
+        "version": "3.1.9.Final",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-environment-common-3.1.9.Final.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-environment-common-3.1.9.Final.jar!/META-INF/maven/org.jboss.weld.environment/weld-environment-common/pom.properties",
+        "archive_sha256": "2ed926af9fac1448be41f6976bab3cbe0d769983973e8f35f739cc8d93b97b1e"
+      },
+      {
+        "purl": "pkg:maven/org.jboss.weld.module/weld-jsf@3.1.9.Final",
+        "group": "org.jboss.weld.module",
+        "artifact": "weld-jsf",
+        "version": "3.1.9.Final",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-jsf-3.1.9.Final.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-jsf-3.1.9.Final.jar!/META-INF/maven/org.jboss.weld.module/weld-jsf/pom.properties",
+        "archive_sha256": "16ea2a4c5c216d6cd78ed53f52435831032bc4d2c2d12dfc373b904a956223c5"
+      },
+      {
+        "purl": "pkg:maven/org.jboss.weld.probe/weld-probe-core@3.1.9.Final",
+        "group": "org.jboss.weld.probe",
+        "artifact": "weld-probe-core",
+        "version": "3.1.9.Final",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-probe-core-3.1.9.Final.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-probe-core-3.1.9.Final.jar!/META-INF/maven/org.jboss.weld.probe/weld-probe-core/pom.properties",
+        "archive_sha256": "311e1cbbc0a6bf4fc6ecbcff585b0b73b6a0bf36acfd5f81da70faac8eeefb34"
+      },
+      {
+        "purl": "pkg:maven/org.jboss.weld.servlet/weld-servlet-core@3.1.9.Final",
+        "group": "org.jboss.weld.servlet",
+        "artifact": "weld-servlet-core",
+        "version": "3.1.9.Final",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-servlet-core-3.1.9.Final.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-servlet-core-3.1.9.Final.jar!/META-INF/maven/org.jboss.weld.servlet/weld-servlet-core/pom.properties",
+        "archive_sha256": "d27f67d471a1a7822aa79565bdd18b1a2a188c35a2e0ff9b15e4bf03f7de8e7d"
+      },
+      {
+        "purl": "pkg:maven/org.jboss.weld/weld-spi@3.1.SP4",
+        "group": "org.jboss.weld",
+        "artifact": "weld-spi",
+        "version": "3.1.SP4",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-spi-3.1.SP4.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-spi-3.1.SP4.jar!/META-INF/maven/org.jboss.weld/weld-spi/pom.properties",
+        "archive_sha256": "e76dba0d5213c43d18557460992ee2fb8355e2b640212ba42da1a10d17b48cd6"
+      },
+      {
+        "purl": "pkg:maven/org.jboss.weld.module/weld-web@3.1.9.Final",
+        "group": "org.jboss.weld.module",
+        "artifact": "weld-web",
+        "version": "3.1.9.Final",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-web-3.1.9.Final.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/weld-web-3.1.9.Final.jar!/META-INF/maven/org.jboss.weld.module/weld-web/pom.properties",
+        "archive_sha256": "fc84afb3f9f26e19feb804759a02bb2604ff1e92785826edff5c55745a3ff89f"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-auth-roles@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-auth-roles",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-auth-roles-9.18.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-auth-roles-9.18.0.jar!/META-INF/maven/org.apache.wicket/wicket-auth-roles/pom.properties",
+        "archive_sha256": "42dca483675e53ac8b5b30e7687f7cdd768ee9c46f79a71e9561d18439d88f58"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-bean-validation@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-bean-validation",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-bean-validation-9.18.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-bean-validation-9.18.0.jar!/META-INF/maven/org.apache.wicket/wicket-bean-validation/pom.properties",
+        "archive_sha256": "d4e658c2444c12aab89c14471f8b45eb1538ca5a68622c0877f82d814d6c7f61"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-cdi@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-cdi",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-cdi-9.18.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-cdi-9.18.0.jar!/META-INF/maven/org.apache.wicket/wicket-cdi/pom.properties",
+        "archive_sha256": "8e93aa8481e5439e1910880e6f53df3063de9ecd70f5efbf859fde1c65f349e6"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-core@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-core",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-core-9.18.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-core-9.18.0.jar!/META-INF/maven/org.apache.wicket/wicket-core/pom.properties",
+        "archive_sha256": "64ab9a988fa5bc0a89da9c5e53013fe535699138363cc8f4b496b722f10c60a0"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-devutils@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-devutils",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-devutils-9.18.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-devutils-9.18.0.jar!/META-INF/maven/org.apache.wicket/wicket-devutils/pom.properties",
+        "archive_sha256": "f804a26ab2e9e70ba8051037b76883286eeec378b986bd07fab57c54c89890e9"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-extensions@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-extensions",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-extensions-9.18.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-extensions-9.18.0.jar!/META-INF/maven/org.apache.wicket/wicket-extensions/pom.properties",
+        "archive_sha256": "375295efceeb0afe1f1e0293b63c07fceef72370a2b46f56c04853cde476845a"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-guice@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-guice",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-guice-9.18.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-guice-9.18.0.jar!/META-INF/maven/org.apache.wicket/wicket-guice/pom.properties",
+        "archive_sha256": "32a5f94a4a5cf425d9ffcbeb31687e9a72ad8fcb4ad04222e6b37fd19ec2b7d6"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-ioc@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-ioc",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-ioc-9.18.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-ioc-9.18.0.jar!/META-INF/maven/org.apache.wicket/wicket-ioc/pom.properties",
+        "archive_sha256": "8d0f2b27194223215e15582937a766619e3407b15cf337de1521fc3307eb3a0a"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-jmx@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-jmx",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-jmx-9.18.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-jmx-9.18.0.jar!/META-INF/maven/org.apache.wicket/wicket-jmx/pom.properties",
+        "archive_sha256": "6f409d4ab9000b8e8e8fb01b3bbbe3889825d70a0717853e47498f4673f3dfec"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-native-websocket-core@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-native-websocket-core",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-native-websocket-core-9.18.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-native-websocket-core-9.18.0.jar!/META-INF/maven/org.apache.wicket/wicket-native-websocket-core/pom.properties",
+        "archive_sha256": "d9fc0f4f7abfab1e06499d5401efda5c9caa64d44fe1d9602135b5f25850621a"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-native-websocket-javax@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-native-websocket-javax",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-native-websocket-javax-9.18.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-native-websocket-javax-9.18.0.jar!/META-INF/maven/org.apache.wicket/wicket-native-websocket-javax/pom.properties",
+        "archive_sha256": "1dc519613cd99e89a0f3d773991bc294a645c93574f8bcf95e4e7a5f55e87304"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-request@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-request",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-request-9.18.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-request-9.18.0.jar!/META-INF/maven/org.apache.wicket/wicket-request/pom.properties",
+        "archive_sha256": "de8223a48ef3ec796d3686a99ae7365ccba612a7828e51b8f8601a0349df4481"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-spring@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-spring",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-spring-9.18.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-spring-9.18.0.jar!/META-INF/maven/org.apache.wicket/wicket-spring/pom.properties",
+        "archive_sha256": "ea27b812a625bf947f364ee1c42d5f81765cce2fa23952ba8c31929efb86fbd9"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-util@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-util",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-util-9.18.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-util-9.18.0.jar!/META-INF/maven/org.apache.wicket/wicket-util/pom.properties",
+        "archive_sha256": "77f9dc37de68e78738b50eaee44b0e3dba97a655f01eb4f0e548831539d7d161"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-velocity@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-velocity",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-velocity-9.18.0.jar",
+        "metadata_path": "wicket-examples-9.18.0.war!/WEB-INF/lib/wicket-velocity-9.18.0.jar!/META-INF/maven/org.apache.wicket/wicket-velocity/pom.properties",
+        "archive_sha256": "2dcd91db809e3941d41c226b22afb3bc66b5f60b945136ac35be8515597eac5b"
+      },
+      {
+        "purl": "pkg:maven/org.apache.wicket/wicket-examples@9.18.0",
+        "group": "org.apache.wicket",
+        "artifact": "wicket-examples",
+        "version": "9.18.0",
+        "archive_path": "wicket-examples-9.18.0.war",
+        "metadata_path": "wicket-examples-9.18.0.war!/META-INF/maven/org.apache.wicket/wicket-examples/pom.properties",
+        "archive_sha256": "74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35"
+      }
+    ],
+    "issues": [],
+    "archives_without_coordinates": [
+      "wicket-examples-9.18.0.war!/WEB-INF/lib/aopalliance-1.0.jar",
+      "wicket-examples-9.18.0.war!/WEB-INF/lib/asm-9.6.jar",
+      "wicket-examples-9.18.0.war!/WEB-INF/lib/checker-qual-3.5.0.jar",
+      "wicket-examples-9.18.0.war!/WEB-INF/lib/guice-5.1.0.jar",
+      "wicket-examples-9.18.0.war!/WEB-INF/lib/javax.inject-1.jar",
+      "wicket-examples-9.18.0.war!/WEB-INF/lib/spring-aop-5.3.32.jar",
+      "wicket-examples-9.18.0.war!/WEB-INF/lib/spring-beans-5.3.32.jar",
+      "wicket-examples-9.18.0.war!/WEB-INF/lib/spring-context-5.3.32.jar",
+      "wicket-examples-9.18.0.war!/WEB-INF/lib/spring-core-5.3.32.jar",
+      "wicket-examples-9.18.0.war!/WEB-INF/lib/spring-expression-5.3.32.jar",
+      "wicket-examples-9.18.0.war!/WEB-INF/lib/spring-jcl-5.3.32.jar",
+      "wicket-examples-9.18.0.war!/WEB-INF/lib/spring-web-5.3.32.jar"
+    ],
+    "counters": {
+      "archives": 78,
+      "entries": 19770,
+      "read_bytes": 25535083
+    },
+    "dependency_completeness": "unknown",
+    "feeds_checked": false
+  }
+}

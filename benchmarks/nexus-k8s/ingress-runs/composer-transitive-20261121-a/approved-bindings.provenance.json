@@ -1,0 +1,26 @@
+{
+  "source": "https://packagist.org/packages/psr/log.json",
+  "fetched_at": "2026-11-21T02:59:01.484412+00:00",
+  "metadata_sha256": "90dc22036f669087c0680f65deeb2f0b3f72c4a1bc67b14902a70f9bd35bb69d",
+  "base_sha256": "030531a72bee8c4ba43d0257568387fd925702e272a4cc5a3cdf9c54e0d6f5b8",
+  "binding": {
+    "path": "php-fig/log/legacy.zip/d49695b909c3b7628b6289db5479a1c204601f11",
+    "package": "psr/log",
+    "version": "1.1.4"
+  },
+  "selected_metadata": {
+    "name": "psr/log",
+    "version": "1.1.4",
+    "version_normalized": "1.1.4.0",
+    "dist": {
+      "url": "https://api.github.com/repos/php-fig/log/zipball/d49695b909c3b7628b6289db5479a1c204601f11",
+      "type": "zip",
+      "shasum": "",
+      "reference": "d49695b909c3b7628b6289db5479a1c204601f11"
+    },
+    "require": {
+      "php": ">=5.3.0"
+    }
+  },
+  "scope": "Coordinate snapshot only; no archive integrity verification, deployment or security approval"
+}

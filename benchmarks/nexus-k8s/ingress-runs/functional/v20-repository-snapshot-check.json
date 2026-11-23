@@ -1,0 +1,1 @@
+{"pass": true, "empty_snapshot": true, "single_flight_8_requests": true, "expiry_refresh": true, "same_subject_multiple_scans": true, "readonly_and_auth": true, "expired_snapshot_not_silently_served_on_failure": true, "recovery": true}

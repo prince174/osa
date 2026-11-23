@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "old_root_preserved": true,
+  "snapshot_replay_no_write": true,
+  "reads": [
+    {
+      "url": "http://127.0.0.1:31550/repository/osa-composer-index-pilot/packages.json",
+      "sha256": "7eee371c2fdcf69269cb9af796d645db9cd0163123eb784e07f7f5e029c6f320",
+      "bytes": 707,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:31550/repository/osa-composer-index-pilot/d98098cbe31e70c09f9b6ac543ec3eb31df45a6c78bc16ae682db39ab75fc058/packages.json",
+      "sha256": "d98098cbe31e70c09f9b6ac543ec3eb31df45a6c78bc16ae682db39ab75fc058",
+      "bytes": 672,
+      "status": 200
+    }
+  ]
+}

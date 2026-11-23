@@ -1,0 +1,147 @@
+{
+  "pass": true,
+  "subject": "library/golang",
+  "digest": "sha256:757779acac4af1b349a20f357c7296097b4a0b89da4ad0e370b339060077282a",
+  "scan_id": 2862,
+  "purl_type": "golang",
+  "inventory_count": 37,
+  "ecosystem_packages": [
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    },
+    {
+      "name": "stdlib",
+      "purl": "pkg:golang/stdlib@v1.24.13",
+      "type": "gobinary",
+      "version": "v1.24.13"
+    }
+  ],
+  "ecosystem_package_occurrences": 20,
+  "unique_ecosystem_purls": 1,
+  "osv_purl_cache": [
+    {
+      "package": "pkg:golang/stdlib@v1.24.13",
+      "advisories": 44,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:52:26.163073+00"
+    }
+  ],
+  "public_osv_batch": true,
+  "physical_scans": 1,
+  "findings": 954,
+  "distinct_advisory_ids": 83,
+  "unique_component_advisories": 118,
+  "malware_findings": 0
+}

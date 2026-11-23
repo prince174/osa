@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OSA · JVM-отчёт — прототип</title><link rel="stylesheet" href="/viewer.css"><script src="/viewer.js" defer></script></head>
+<body><main><header><p class="tag">OSA · Режим наблюдения · Локальный прототип</p><h1>Исторический JVM-отчёт</h1>
+<p>Просмотр сохранённого снимка. Открытие отчёта не запускает сканирование и не проверяет свежесть фидов.</p></header>
+<form id="lookup"><label>UUID запроса<input id="request-id" type="text" required autocomplete="off" spellcheck="false"></label>
+<label>Токен просмотра<input id="token" type="password" required autocomplete="off"></label><button id="open">Открыть отчёт</button></form>
+<p id="error" role="alert" hidden></p><section id="report" aria-live="polite"></section></main></body></html>

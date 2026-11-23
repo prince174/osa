@@ -1,0 +1,16 @@
+{
+  "pass": true,
+  "digest": "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35",
+  "confirmed_purls": 67,
+  "unknown_archives": 12,
+  "single_key_rows": 1,
+  "rollback": true,
+  "parallel_insert_once": true,
+  "replay": true,
+  "immutable": true,
+  "parser_revision_isolated": true,
+  "partial_preserved": true,
+  "invalid_digests_refused": true,
+  "tamper_detected": true,
+  "scope": "Disposable PG only; no real application events, feeds or GUI"
+}

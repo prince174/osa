@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "prototype_only": true,
+  "rows_per_case": 20000,
+  "summary": {
+    "insert": {
+      "baseline_mean_seconds": 0.8665235,
+      "projection_mean_seconds": 1.3549245,
+      "elapsed_change_percent": 56.36,
+      "baseline_mean_wal_bytes": 14726984,
+      "projection_mean_wal_bytes": 19100900,
+      "wal_change_percent": 29.7
+    },
+    "phase": {
+      "baseline_mean_seconds": 0.40538399999999997,
+      "projection_mean_seconds": 0.442838,
+      "elapsed_change_percent": 9.24,
+      "baseline_mean_wal_bytes": 17702736,
+      "projection_mean_wal_bytes": 17702736,
+      "wal_change_percent": 0.0
+    }
+  }
+}

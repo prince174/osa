@@ -1,0 +1,90 @@
+name: osa-observe
+x-osa: &osa
+  build: .
+  environment:
+    DATABASE_URL: postgresql://osa:osa-local-only@db:5432/osa
+    MAVEN_UPSTREAM: ${MAVEN_UPSTREAM:-https://repo.maven.apache.org/maven2}
+    OSA_MAVEN_REPOSITORIES: ${OSA_MAVEN_REPOSITORIES:-}
+    OSA_INGRESS_REPOSITORIES: ${OSA_INGRESS_REPOSITORIES:-}
+    OSA_COMPOSER_DIST_BINDINGS: ${OSA_COMPOSER_DIST_BINDINGS:-}
+    OSV_ENDPOINT: ${OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+    OSV_BATCH_ENDPOINT: ${OSV_BATCH_ENDPOINT:-}
+    NPM_OSV_ENDPOINT: ${NPM_OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+    PYPI_OSV_ENDPOINT: ${PYPI_OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+    GO_OSV_ENDPOINT: ${GO_OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+    GEM_OSV_ENDPOINT: ${GEM_OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+    NUGET_OSV_ENDPOINT: ${NUGET_OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+    CARGO_OSV_ENDPOINT: ${CARGO_OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+    COMPOSER_OSV_ENDPOINT: ${COMPOSER_OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+    TRIVY_CACHE_DIR: /home/osa/.cache/trivy
+  depends_on:
+    db:
+      condition: service_healthy
+  restart: unless-stopped
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: osa
+      POSTGRES_PASSWORD: osa-local-only
+      POSTGRES_DB: osa
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U osa -d osa"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  proxy:
+    <<: *osa
+    command: [proxy]
+    environment:
+      DATABASE_URL: postgresql://osa:osa-local-only@db:5432/osa
+      MAVEN_UPSTREAM: ${MAVEN_UPSTREAM:-https://repo.maven.apache.org/maven2}
+      NPM_UPSTREAM: ${NPM_UPSTREAM:-https://registry.npmjs.org}
+      NPM_PROXY_URL: ${NPM_PROXY_URL:-}
+      OSV_ENDPOINT: ${OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+      NPM_OSV_ENDPOINT: ${NPM_OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+      PYPI_OSV_ENDPOINT: ${PYPI_OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+      GO_OSV_ENDPOINT: ${GO_OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+      GEM_OSV_ENDPOINT: ${GEM_OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+      NUGET_OSV_ENDPOINT: ${NUGET_OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+      CARGO_OSV_ENDPOINT: ${CARGO_OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+      COMPOSER_OSV_ENDPOINT: ${COMPOSER_OSV_ENDPOINT:-https://api.osv.dev/v1/query}
+      OSA_MAVEN_REPOSITORIES: ${OSA_MAVEN_REPOSITORIES:-}
+      OSA_INGRESS_REPOSITORIES: ${OSA_INGRESS_REPOSITORIES:-}
+      OSA_COMPOSER_DIST_BINDINGS: ${OSA_COMPOSER_DIST_BINDINGS:-}
+      OSA_ADMIN_TOKEN: ${OSA_ADMIN_TOKEN:?Set OSA_ADMIN_TOKEN in .env}
+      OSA_INGRESS_TOKEN: ${OSA_INGRESS_TOKEN:-}
+    volumes:
+      - spool_data:/var/lib/osa-spool
+    ports:
+      - "127.0.0.1:18080:8080"
+      - "127.0.0.1:18081:8081"
+  worker:
+    <<: *osa
+    command: [worker]
+    volumes:
+      - spool_data:/var/lib/osa-spool
+      - trivy_db:/trivy-db:ro
+  db-updater:
+    <<: *osa
+    command: [db-updater]
+    environment:
+      DATABASE_URL: postgresql://osa:osa-local-only@db:5432/osa
+      TRIVY_LEGACY_DB: /legacy
+    volumes:
+      - spool_data:/var/lib/osa-spool
+      - trivy_db:/trivy-db
+      - trivy_cache:/legacy:ro
+volumes:
+  spool_data:
+  postgres_data:
+  trivy_cache:
+  trivy_db:
+
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: ${OSA_SUBNET:-10.239.107.0/24}

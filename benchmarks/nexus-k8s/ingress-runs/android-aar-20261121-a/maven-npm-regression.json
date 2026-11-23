@@ -1,0 +1,89 @@
+{
+  "pass": true,
+  "run": "package-regression-afec85e2b1b745fb",
+  "downloads": 6,
+  "missing": 0,
+  "duplicates": 0,
+  "receipts": [
+    {
+      "id": "b4f2a2c1-9e09-97c3-8af4-a796e2e99186",
+      "kind": "maven",
+      "repository": "osa-cross-maven",
+      "subject": "org.apache.commons:commons-lang3",
+      "version": "3.14.0",
+      "wave": 0,
+      "bytes": 657952,
+      "sha1": "1ed471194b02f2c6cb734a0cd6f6f107c673afae",
+      "scan_id": 1,
+      "findings": 1,
+      "gui_link": "/#report-1"
+    },
+    {
+      "id": "f5b0199d-caee-837d-8bf1-b2ec4a9a0201",
+      "kind": "npm",
+      "repository": "osa-cross-npm",
+      "subject": "lodash",
+      "version": "4.17.20",
+      "wave": 0,
+      "bytes": 316680,
+      "sha1": "b44a9b6297bcb698f1c51a3545a2b3b368d59c52",
+      "scan_id": 2,
+      "findings": 4,
+      "gui_link": "/#report-2"
+    },
+    {
+      "id": "a7a38e9f-84d6-98ad-0a84-4d2684150e3b",
+      "kind": "npm",
+      "repository": "osa-cross-npm",
+      "subject": "@types/semver",
+      "version": "7.5.8",
+      "wave": 0,
+      "bytes": 6418,
+      "sha1": "8268a8c57a3e4abd25c165ecd36237db7948a55e",
+      "scan_id": 3,
+      "findings": 0,
+      "gui_link": "/#report-3"
+    },
+    {
+      "id": "96881ea2-66a7-9088-522e-b715e36f8262",
+      "kind": "maven",
+      "repository": "osa-cross-maven",
+      "subject": "org.apache.commons:commons-lang3",
+      "version": "3.14.0",
+      "wave": 1,
+      "bytes": 657952,
+      "sha1": "1ed471194b02f2c6cb734a0cd6f6f107c673afae",
+      "scan_id": 1,
+      "findings": 1,
+      "gui_link": "/#report-1"
+    },
+    {
+      "id": "18ede853-0a8a-2ea1-458e-162b16740d0c",
+      "kind": "npm",
+      "repository": "osa-cross-npm",
+      "subject": "lodash",
+      "version": "4.17.20",
+      "wave": 1,
+      "bytes": 316680,
+      "sha1": "b44a9b6297bcb698f1c51a3545a2b3b368d59c52",
+      "scan_id": 2,
+      "findings": 4,
+      "gui_link": "/#report-2"
+    },
+    {
+      "id": "c8a484be-625a-befc-72f5-1acf786c7f95",
+      "kind": "npm",
+      "repository": "osa-cross-npm",
+      "subject": "@types/semver",
+      "version": "7.5.8",
+      "wave": 1,
+      "bytes": 6418,
+      "sha1": "8268a8c57a3e4abd25c165ecd36237db7948a55e",
+      "scan_id": 3,
+      "findings": 0,
+      "gui_link": "/#report-3"
+    }
+  ],
+  "aar": null,
+  "scope": "Two real downloads each; known test Nexus artifacts; GUI report API, no browser in this check"
+}

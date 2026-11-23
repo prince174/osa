@@ -1,0 +1,55 @@
+{
+  "pass": true,
+  "scan_id": 3465,
+  "java_components_by_target": {
+    "Java": 49
+  },
+  "java_finding_records": 2,
+  "java_distinct_ids": 2,
+  "java_findings_by_target": {
+    "Java": 2
+  },
+  "java_sample_findings": [
+    {
+      "id": "CVE-2026-102554",
+      "url": "https://avd.aquasec.com/nvd/cve-2026-102554",
+      "type": "vulnerability",
+      "fixed": "33.7.2",
+      "title": "com.google.guava/guava: Google Guava: Denial of Service via unthrottled memory allocation during deserialization",
+      "source": "Trivy",
+      "target": "Java",
+      "version": "33.2.1-jre",
+      "severity": "HIGH",
+      "component": "com.google.guava:guava"
+    },
+    {
+      "id": "CVE-2025-67030",
+      "url": "https://avd.aquasec.com/nvd/cve-2025-67030",
+      "type": "vulnerability",
+      "fixed": "4.0.3, 3.6.1",
+      "title": "org.codehaus.plexus:plexus-utils: Plexus-utils: Directory Traversal in extractFile method",
+      "source": "Trivy",
+      "target": "Java",
+      "version": "3.5.1",
+      "severity": "HIGH",
+      "component": "org.codehaus.plexus:plexus-utils"
+    }
+  ],
+  "trivy_db_metadata": {
+    "db": {
+      "Version": 2,
+      "NextUpdate": "2026-11-21T01:04:07.386165093Z",
+      "UpdatedAt": "2026-11-20T01:04:07.386165244Z",
+      "DownloadedAt": "2026-11-20T07:09:23.820311013Z"
+    },
+    "java-db": {
+      "Version": 1,
+      "NextUpdate": "2026-11-21T00:58:01.574412875Z",
+      "UpdatedAt": "2026-11-18T00:58:01.574413416Z",
+      "DownloadedAt": "2026-11-18T18:03:00.669903616Z"
+    }
+  },
+  "runtime_release": "ingress-digest-v24",
+  "runtime_matches_workspace": true,
+  "trivy_db_metadata_source": "osa-image-worker shared PVC"
+}

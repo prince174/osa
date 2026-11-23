@@ -1,0 +1,15 @@
+{
+  "pass": true,
+  "raw_mal_occurrences": 4,
+  "unique_component_advisories": 2,
+  "unique_feed_queries": 2,
+  "duplicate_occurrences_preserved": true,
+  "target_file_path_preserved": true,
+  "legacy_paths_not_invented": true,
+  "unsupported_purls_ignored": true,
+  "non_mal_filtered": true,
+  "fresh_offline_cache": true,
+  "expired_offline_rejected": true,
+  "postgres_report_and_digest_reuse": true,
+  "fixture_only": true
+}

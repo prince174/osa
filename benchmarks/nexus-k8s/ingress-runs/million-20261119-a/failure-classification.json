@@ -1,0 +1,8 @@
+{
+  "successful": 938451,
+  "failed": 61549,
+  "failed_without_manifest_receipt": 61549,
+  "failed_after_manifest_receipt": 0,
+  "missing_successful": 0,
+  "root_cause": "Nginx upstream TCP ephemeral-port exhaustion; missing keepalive pool"
+}

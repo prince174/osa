@@ -1,0 +1,12 @@
+{
+  "pass": true,
+  "invalid_enqueue_refused": true,
+  "checksum_schema_identity_endpoint_quarantined": true,
+  "concurrent_good_claim_once": true,
+  "forensic_payload_preserved": true,
+  "quarantine_bound_per_claim": 32,
+  "later_valid_jobs_claimed_and_completed": true,
+  "dead_jobs": 44,
+  "queue_done_jobs": 2,
+  "scope": "Own PG queue-only synthetic jobs; direct completion, no scans/snapshots/HTTP/live jobs"
+}

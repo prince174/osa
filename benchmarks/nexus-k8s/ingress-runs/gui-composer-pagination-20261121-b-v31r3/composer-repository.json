@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "repository": {
+    "type": "PHP",
+    "subtype": "Composer · approved GitHub dist",
+    "kind": "composer",
+    "name": "osa-cross-composer",
+    "upstream": "https://codeload.github.com",
+    "downloads": 9,
+    "last": "2026-11-21T00:04:07.670580+00:00",
+    "paths": [
+      "/repository/osa-cross-composer/"
+    ],
+    "origins": [
+      "observed"
+    ],
+    "path": "/repository/osa-cross-composer/"
+  }
+}

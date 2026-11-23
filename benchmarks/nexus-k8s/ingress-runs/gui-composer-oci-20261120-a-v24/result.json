@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "retention_form_saved": true,
+  "original_restored": true,
+  "registration_panel": true,
+  "image_days": 30,
+  "reports_verified": [
+    {
+      "id": 3462,
+      "subject": "library/drupal",
+      "findings": 399,
+      "counts": {
+        "finding_records": 399,
+        "unique_component_advisories": 399,
+        "distinct_advisory_ids": 271,
+        "inventory_records": 115,
+        "unique_components": 115,
+        "findings_without_target": 0,
+        "inventory_without_target": 0
+      }
+    }
+  ]
+}

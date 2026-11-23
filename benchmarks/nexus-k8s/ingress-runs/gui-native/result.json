@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "retention_form_saved": true,
+  "original_restored": true,
+  "registration_panel": true,
+  "image_days": 30,
+  "reports_verified": [
+    {
+      "id": 2826,
+      "subject": "com.google.protobuf:protoc",
+      "findings": 0
+    },
+    {
+      "id": 2826,
+      "subject": "com.google.protobuf:protoc",
+      "findings": 0
+    }
+  ]
+}

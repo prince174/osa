@@ -1,0 +1,38 @@
+{
+  "pass": true,
+  "run": "package-regression-dd7799def69a4645",
+  "downloads": 2,
+  "missing": 0,
+  "duplicates": 0,
+  "receipts": [
+    {
+      "id": "2135ab06-bca5-0ce8-8d46-6885d68035c1",
+      "kind": "maven",
+      "repository": "osa-cross-maven",
+      "subject": "com.google.protobuf:protoc",
+      "version": "3.25.5",
+      "wave": 0,
+      "bytes": 8852624,
+      "sha1": "601137f5367caaf202a28e3844dd6dbbc77b19af",
+      "format": "ELF (Maven .exe classifier artifact)",
+      "scan_id": 2826,
+      "findings": 0,
+      "gui_link": "/#report-2826"
+    },
+    {
+      "id": "d6c8d02c-4ce2-f88d-c4de-3552ef5b5e3a",
+      "kind": "maven",
+      "repository": "osa-cross-maven",
+      "subject": "com.google.protobuf:protoc",
+      "version": "3.25.5",
+      "wave": 1,
+      "bytes": 8852624,
+      "sha1": "601137f5367caaf202a28e3844dd6dbbc77b19af",
+      "format": "ELF (Maven .exe classifier artifact)",
+      "scan_id": 2826,
+      "findings": 0,
+      "gui_link": "/#report-2826"
+    }
+  ],
+  "scope": "Two real downloads each; SHA-1 and GUI report API verified. Native mode analyzes Maven coordinates; binary is never executed or content-scanned."
+}

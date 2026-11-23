@@ -1,0 +1,56 @@
+{
+  "pass": true,
+  "ecosystems": [
+    {
+      "kind": "maven",
+      "fresh_cache_no_network": true,
+      "background_update_applied": true,
+      "expired_outage_not_clean": true,
+      "error_backoff_preserved": true
+    },
+    {
+      "kind": "npm",
+      "fresh_cache_no_network": true,
+      "background_update_applied": true,
+      "expired_outage_not_clean": true,
+      "error_backoff_preserved": true
+    },
+    {
+      "kind": "pypi",
+      "fresh_cache_no_network": true,
+      "background_update_applied": true,
+      "expired_outage_not_clean": true,
+      "error_backoff_preserved": true
+    },
+    {
+      "kind": "go",
+      "fresh_cache_no_network": true,
+      "background_update_applied": true,
+      "expired_outage_not_clean": true,
+      "error_backoff_preserved": true
+    },
+    {
+      "kind": "gem",
+      "fresh_cache_no_network": true,
+      "background_update_applied": true,
+      "expired_outage_not_clean": true,
+      "error_backoff_preserved": true
+    },
+    {
+      "kind": "nuget",
+      "fresh_cache_no_network": true,
+      "background_update_applied": true,
+      "expired_outage_not_clean": true,
+      "error_backoff_preserved": true
+    },
+    {
+      "kind": "cargo",
+      "fresh_cache_no_network": true,
+      "background_update_applied": true,
+      "expired_outage_not_clean": true,
+      "error_backoff_preserved": true
+    }
+  ],
+  "disabled_sources_reuse_preserved": true,
+  "fixture_only": true
+}

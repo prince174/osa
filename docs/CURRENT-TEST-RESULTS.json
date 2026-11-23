@@ -1,0 +1,107 @@
+{
+  "current_image": "osa-proxy:autotest-current",
+  "checks": [
+    {
+      "check": "ingress-digest-check",
+      "pass": true
+    },
+    {
+      "check": "cargo-package-check",
+      "pass": true
+    },
+    {
+      "check": "composer-package-check",
+      "pass": true
+    },
+    {
+      "check": "composer-pagination-check",
+      "pass": true
+    },
+    {
+      "check": "composer-unmapped-check",
+      "pass": true
+    },
+    {
+      "check": "gem-package-check",
+      "pass": true
+    },
+    {
+      "check": "go-module-check",
+      "pass": true
+    },
+    {
+      "check": "nuget-package-check",
+      "pass": true
+    },
+    {
+      "check": "pypi-check",
+      "pass": true
+    },
+    {
+      "check": "repository-inventory-check",
+      "pass": true
+    },
+    {
+      "check": "jvm-api-check",
+      "pass": true
+    },
+    {
+      "check": "jvm-lease-check",
+      "pass": true
+    },
+    {
+      "check": "jvm-link-check",
+      "pass": true
+    },
+    {
+      "check": "jvm-poison-check",
+      "pass": true
+    },
+    {
+      "check": "jvm-retention-check",
+      "pass": true
+    },
+    {
+      "check": "jvm-snapshots-check",
+      "pass": true
+    },
+    {
+      "check": "jvm-wal-check",
+      "pass": true
+    },
+    {
+      "check": "jvm-wal-quarantine-check",
+      "pass": true
+    },
+    {
+      "check": "jvm-quarantine-ack-check",
+      "pass": true
+    },
+    {
+      "check": "jvm-quarantine-review-check",
+      "pass": true
+    },
+    {
+      "check": "jvm-quarantine-purge-check",
+      "pass": true
+    },
+    {
+      "check": "jvm-inventory-check",
+      "pass": true
+    },
+    {
+      "check": "jvm-target-check",
+      "pass": true
+    },
+    {
+      "check": "jvm-worker-config-check",
+      "pass": true
+    },
+    {
+      "check": "jvm-process-check",
+      "pass": true
+    }
+  ],
+  "sla_approved": false,
+  "sla_checklist": "NEXUS-SLA-CHECKLIST.md"
+}

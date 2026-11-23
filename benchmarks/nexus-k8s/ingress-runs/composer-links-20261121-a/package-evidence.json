@@ -1,0 +1,51 @@
+{
+  "pass": true,
+  "index_receipt": {
+    "url": "http://127.0.0.1:31550/repository/osa-composer-index-pilot/583b41181fb7607b6ec7bad060410aed5ee91f7a9ff18ea20d0f7a3d0b610cf9/packages.json",
+    "content_addressed": true,
+    "snapshot_digest": "583b41181fb7607b6ec7bad060410aed5ee91f7a9ff18ea20d0f7a3d0b610cf9",
+    "created": true,
+    "id": "db67cbb8-27f2-0071-bf66-2bdce6f1afc8",
+    "status": 200,
+    "sha256": "583b41181fb7607b6ec7bad060410aed5ee91f7a9ff18ea20d0f7a3d0b610cf9",
+    "bytes": 1268,
+    "versions": 4
+  },
+  "unknown": null,
+  "kind": "composer",
+  "subject": "monolog/monolog",
+  "version": "1.27.1",
+  "repository": "osa-cross-composer",
+  "repository_created": false,
+  "scan_id": 3553,
+  "findings": 0,
+  "inventory_count": 1,
+  "ecosystem_packages": [
+    {
+      "name": "monolog/monolog",
+      "purl": "pkg:composer/monolog/monolog@1.27.1",
+      "type": "composer",
+      "version": "1.27.1"
+    }
+  ],
+  "purl_type": "composer",
+  "registrations": 2,
+  "receipts": [
+    {
+      "id": "b7a40b8d-7cb8-72c7-f53c-3e583389cb04",
+      "bytes": 149408,
+      "sha256": "52120ca3fb637ed1a493daa23685d56e545bcdc47d97d0dd6a6615325b69d29d"
+    },
+    {
+      "id": "f6cedc6c-f7ed-85e8-3b5c-c2a9bdca79a8",
+      "bytes": 149408,
+      "sha256": "52120ca3fb637ed1a493daa23685d56e545bcdc47d97d0dd6a6615325b69d29d"
+    }
+  ],
+  "osv_cache": {
+    "fresh": true,
+    "advisories": 0
+  },
+  "standard_composer_client": false,
+  "protocol": "Approved Packagist metadata to GitHub codeload commit path; Nexus raw proxy; no PHP library code executed"
+}

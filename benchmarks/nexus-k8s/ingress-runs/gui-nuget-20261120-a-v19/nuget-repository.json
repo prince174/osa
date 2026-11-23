@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "repository": {
+    "type": ".NET",
+    "subtype": "NuGet V3 · .nupkg",
+    "kind": "nuget",
+    "name": "osa-cross-nuget",
+    "upstream": "https://api.nuget.org",
+    "downloads": 2,
+    "last": "2026-11-20T14:59:31.782763+00:00",
+    "paths": [
+      "/repository/osa-cross-nuget/"
+    ],
+    "origins": [
+      "observed"
+    ],
+    "path": "/repository/osa-cross-nuget/"
+  }
+}

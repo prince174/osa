@@ -1,0 +1,39 @@
+{
+  "pass": true,
+  "kind": "composer",
+  "subject": "symfony/process",
+  "version": "4.4.0",
+  "repository": "osa-cross-composer",
+  "repository_created": true,
+  "scan_id": 3496,
+  "findings": 2,
+  "inventory_count": 1,
+  "ecosystem_packages": [
+    {
+      "name": "symfony/process",
+      "purl": "pkg:composer/symfony/process@4.4.0",
+      "type": "composer",
+      "version": "4.4.0"
+    }
+  ],
+  "purl_type": "composer",
+  "registrations": 2,
+  "receipts": [
+    {
+      "id": "d5717e2a-c839-4a67-8eab-5648b9c72c0b",
+      "bytes": 30788,
+      "sha256": "797e3454383e4ab2b14dd8fee36bf248735505f77722bca3c2d516ed962b8528"
+    },
+    {
+      "id": "0dcc2ad1-19c2-5b13-0042-ed400517c64b",
+      "bytes": 30788,
+      "sha256": "797e3454383e4ab2b14dd8fee36bf248735505f77722bca3c2d516ed962b8528"
+    }
+  ],
+  "osv_cache": {
+    "fresh": true,
+    "advisories": 2
+  },
+  "standard_composer_client": false,
+  "protocol": "Approved Packagist metadata to GitHub codeload commit path; Nexus raw proxy; no PHP library code executed"
+}

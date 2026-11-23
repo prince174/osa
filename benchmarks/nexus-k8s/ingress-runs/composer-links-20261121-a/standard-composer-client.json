@@ -1,0 +1,109 @@
+{
+  "pass": true,
+  "standard_composer_client": true,
+  "repository_type": "composer",
+  "project": {
+    "name": "osa/composer-acceptance",
+    "require": {
+      "monolog/monolog": "1.27.1",
+      "psr/log-implementation": "1.0.0"
+    },
+    "repositories": [
+      {
+        "type": "composer",
+        "url": "http://127.0.0.1:31550/repository/osa-composer-index-pilot/583b41181fb7607b6ec7bad060410aed5ee91f7a9ff18ea20d0f7a3d0b610cf9/"
+      },
+      {
+        "packagist.org": false
+      }
+    ],
+    "config": {
+      "secure-http": false,
+      "allow-plugins": false
+    }
+  },
+  "image": "composer@sha256:ec31187cf6de8fbb71d2c493ec704f5b76955a3090b3295adf39f0fd5d1eb479",
+  "receipt": {
+    "lock": {
+      "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+      ],
+      "content-hash": "e6e5204f522ec99869e67f1cea303308",
+      "packages": [
+        {
+          "name": "monolog/monolog",
+          "version": "1.27.1",
+          "dist": {
+            "type": "zip",
+            "url": "http://127.0.0.1:31550/repository/osa-cross-composer/Seldaek/monolog/legacy.zip/904713c5929655dc9b97288b69cfeedad610c9a1",
+            "reference": "904713c5929655dc9b97288b69cfeedad610c9a1"
+          },
+          "require": {
+            "php": ">=5.3.0",
+            "psr/log": "~1.0"
+          },
+          "provide": {
+            "psr/log-implementation": "1.0.0"
+          },
+          "type": "library"
+        },
+        {
+          "name": "psr/log",
+          "version": "1.1.4",
+          "dist": {
+            "type": "zip",
+            "url": "http://127.0.0.1:31550/repository/osa-cross-composer/php-fig/log/legacy.zip/d49695b909c3b7628b6289db5479a1c204601f11",
+            "reference": "d49695b909c3b7628b6289db5479a1c204601f11"
+          },
+          "require": {
+            "php": ">=5.3.0"
+          },
+          "type": "library"
+        }
+      ],
+      "packages-dev": [],
+      "aliases": [],
+      "minimum-stability": "stable",
+      "stability-flags": [],
+      "prefer-stable": false,
+      "prefer-lowest": false,
+      "platform": [],
+      "platform-dev": [],
+      "plugin-api-version": "2.6.0"
+    },
+    "archives": {
+      "monolog/monolog": "52120ca3fb637ed1a493daa23685d56e545bcdc47d97d0dd6a6615325b69d29d",
+      "psr/log": "965685486b2439218c456e8ad399957891e508ec836f6cf56bbfee0606ae6069"
+    },
+    "archive_count": 2,
+    "archive_sha256": null
+  },
+  "database_rows": [
+    {
+      "id": "edf804ac-5faa-0fbf-7cf5-ee9e9063f4c0",
+      "kind": "composer",
+      "subject": "psr/log",
+      "version": "1.1.4",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3555,
+      "state": "done"
+    },
+    {
+      "id": "f6b536e4-e487-d60e-d731-169fd3bee7e6",
+      "kind": "composer",
+      "subject": "monolog/monolog",
+      "version": "1.27.1",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3553,
+      "state": "done"
+    }
+  ],
+  "stderr": "Unable to find image 'composer@sha256:ec31187cf6de8fbb71d2c493ec704f5b76955a3090b3295adf39f0fd5d1eb479' locally\ndocker.io/library/composer@sha256:ec31187cf6de8fbb71d2c493ec704f5b76955a3090b3295adf39f0fd5d1eb479: Pulling from library/composer\n67885e2977d3: Pulling fs layer\n18d5f8d392c5: Pulling fs layer\nf18232174bc9: Pulling fs layer\n50ec51de1f97: Pulling fs layer\n69f347299a47: Pulling fs layer\na33c8191db14: Pulling fs layer\n7c8a48837489: Pulling fs layer\n242d92ffbbee: Pulling fs layer\n3f35e65c467d: Pulling fs layer\n6d69de2e680c: Pulling fs layer\ne0d926e2db98: Pulling fs layer\n2fa5aa8beb42: Pulling fs layer\n07970fc96919: Pulling fs layer\nf98df5a35c2f: Pulling fs layer\n67885e2977d3: Download complete\nf18232174bc9: Download complete\nf18232174bc9: Pull complete\n242d92ffbbee: Download complete\n69f347299a47: Download complete\n50ec51de1f97: Download complete\n69f347299a47: Pull complete\n50ec51de1f97: Pull complete\na33c8191db14: Download complete\na33c8191db14: Pull complete\n18d5f8d392c5: Download complete\ne0d926e2db98: Download complete\n7c8a48837489: Download complete\n7c8a48837489: Pull complete\n242d92ffbbee: Pull complete\n6d69de2e680c: Download complete\n07970fc96919: Download complete\n18d5f8d392c5: Pull complete\ne0d926e2db98: Pull complete\n6d69de2e680c: Pull complete\n2fa5aa8beb42: Download complete\n3f35e65c467d: Download complete\nf98df5a35c2f: Download complete\n07970fc96919: Pull complete\n3f35e65c467d: Pull complete\n67885e2977d3: Pull complete\n2fa5aa8beb42: Pull complete\n67885e2977d3: Pull complete\n2fa5aa8beb42: Pull complete\nf98df5a35c2f: Pull complete\nDigest: sha256:ec31187cf6de8fbb71d2c493ec704f5b76955a3090b3295adf39f0fd5d1eb479\nStatus: Downloaded newer image for composer@sha256:ec31187cf6de8fbb71d2c493ec704f5b76955a3090b3295adf39f0fd5d1eb479\nComposer version 2.8.8 2025-04-04 16:56:46\nPHP version 8.4.7 (/usr/local/bin/php)\nRun the \"diagnose\" command to get more detailed diagnostics output.\nComposer could not detect the root package (osa/composer-acceptance) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version\nLoading composer repositories with package information\nWarning: Accessing 127.0.0.1 over http which is an insecure protocol.\nUpdating dependencies\nLock file operations: 2 installs, 0 updates, 0 removals\n  - Locking monolog/monolog (1.27.1)\n  - Locking psr/log (1.1.4)\nWriting lock file\nInstalling dependencies from lock file (including require-dev)\nPackage operations: 2 installs, 0 updates, 0 removals\n  - Downloading psr/log (1.1.4)\n  - Downloading monolog/monolog (1.27.1)\n  - Installing psr/log (1.1.4): Extracting archive\n  - Installing monolog/monolog (1.27.1): Extracting archive\n",
+  "scope": "One approved package metadata snapshot, Packagist disabled, temporary container project/cache, platform requirements ignored for download-only test, no scripts/plugins/autoload/library execution"
+}

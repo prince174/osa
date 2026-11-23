@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "default_disabled_and_busy": true,
+  "unknown_fresh_active_preserved": true,
+  "corrupt_and_overbudget_preserved": true,
+  "tombstone_and_delete_rollback_atomic": true,
+  "concurrent_old_wal_does_not_resurrect_payload": true,
+  "expired_identity_conflict_refused": true,
+  "expired_review_410": true,
+  "expired_wal_consumer_ack_without_resurrection": true,
+  "batch_purges": [
+    2,
+    1
+  ],
+  "payloads_purged": 4,
+  "metadata_tombstones": 4,
+  "payloads_preserved": 4,
+  "scope": "Own PG/synthetic forensic bytes only; explicit test-enabled purge, no live cleanup or scheduler"
+}

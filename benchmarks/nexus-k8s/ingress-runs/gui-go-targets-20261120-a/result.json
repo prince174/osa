@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "retention_form_saved": true,
+  "original_restored": true,
+  "registration_panel": true,
+  "image_days": 30,
+  "reports_verified": [
+    {
+      "id": 2865,
+      "subject": "library/golang",
+      "findings": 169,
+      "counts": {
+        "finding_records": 169,
+        "unique_component_advisories": 49,
+        "distinct_advisory_ids": 33,
+        "inventory_records": 26,
+        "unique_components": 18,
+        "findings_without_target": 0,
+        "inventory_without_target": 0
+      }
+    }
+  ]
+}

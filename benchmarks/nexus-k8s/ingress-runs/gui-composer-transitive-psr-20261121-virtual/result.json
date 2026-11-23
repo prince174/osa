@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "retention_form_saved": true,
+  "original_restored": true,
+  "registration_panel": true,
+  "image_days": 30,
+  "reports_verified": [
+    {
+      "id": 3555,
+      "subject": "psr/log",
+      "findings": 0,
+      "counts": {
+        "finding_records": 0,
+        "unique_component_advisories": 0,
+        "distinct_advisory_ids": 0,
+        "inventory_records": 1,
+        "unique_components": 1,
+        "findings_without_target": 0,
+        "inventory_without_target": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,1134 @@
+{
+  "pass": true,
+  "subject": "library/ruby",
+  "digest": "sha256:3b0927580e2d2ec4587172965b2f274f018b7188ea2a8c7a90611aa601bc4fcd",
+  "scan_id": 2859,
+  "purl_type": "gem",
+  "inventory_count": 107,
+  "ecosystem_packages": [
+    {
+      "name": "abbrev",
+      "purl": "pkg:gem/abbrev@0.1.2",
+      "type": "gemspec",
+      "version": "0.1.2"
+    },
+    {
+      "name": "base64",
+      "purl": "pkg:gem/base64@0.2.0",
+      "type": "gemspec",
+      "version": "0.2.0"
+    },
+    {
+      "name": "benchmark",
+      "purl": "pkg:gem/benchmark@0.3.0",
+      "type": "gemspec",
+      "version": "0.3.0"
+    },
+    {
+      "name": "bigdecimal",
+      "purl": "pkg:gem/bigdecimal@3.1.5",
+      "type": "gemspec",
+      "version": "3.1.5"
+    },
+    {
+      "name": "bundler",
+      "purl": "pkg:gem/bundler@2.5.22",
+      "type": "gemspec",
+      "version": "2.5.22"
+    },
+    {
+      "name": "cgi",
+      "purl": "pkg:gem/cgi@0.4.2",
+      "type": "gemspec",
+      "version": "0.4.2"
+    },
+    {
+      "name": "csv",
+      "purl": "pkg:gem/csv@3.2.8",
+      "type": "gemspec",
+      "version": "3.2.8"
+    },
+    {
+      "name": "date",
+      "purl": "pkg:gem/date@3.3.4",
+      "type": "gemspec",
+      "version": "3.3.4"
+    },
+    {
+      "name": "debug",
+      "purl": "pkg:gem/debug@1.9.2",
+      "type": "gemspec",
+      "version": "1.9.2"
+    },
+    {
+      "name": "delegate",
+      "purl": "pkg:gem/delegate@0.3.1",
+      "type": "gemspec",
+      "version": "0.3.1"
+    },
+    {
+      "name": "did_you_mean",
+      "purl": "pkg:gem/did_you_mean@1.6.3",
+      "type": "gemspec",
+      "version": "1.6.3"
+    },
+    {
+      "name": "digest",
+      "purl": "pkg:gem/digest@3.1.1",
+      "type": "gemspec",
+      "version": "3.1.1"
+    },
+    {
+      "name": "drb",
+      "purl": "pkg:gem/drb@2.2.0",
+      "type": "gemspec",
+      "version": "2.2.0"
+    },
+    {
+      "name": "english",
+      "purl": "pkg:gem/english@0.8.0",
+      "type": "gemspec",
+      "version": "0.8.0"
+    },
+    {
+      "name": "erb",
+      "purl": "pkg:gem/erb@4.0.3.1",
+      "type": "gemspec",
+      "version": "4.0.3.1"
+    },
+    {
+      "name": "error_highlight",
+      "purl": "pkg:gem/error_highlight@0.6.0",
+      "type": "gemspec",
+      "version": "0.6.0"
+    },
+    {
+      "name": "etc",
+      "purl": "pkg:gem/etc@1.4.3",
+      "type": "gemspec",
+      "version": "1.4.3"
+    },
+    {
+      "name": "fcntl",
+      "purl": "pkg:gem/fcntl@1.1.0",
+      "type": "gemspec",
+      "version": "1.1.0"
+    },
+    {
+      "name": "fiddle",
+      "purl": "pkg:gem/fiddle@1.1.2",
+      "type": "gemspec",
+      "version": "1.1.2"
+    },
+    {
+      "name": "fileutils",
+      "purl": "pkg:gem/fileutils@1.7.2",
+      "type": "gemspec",
+      "version": "1.7.2"
+    },
+    {
+      "name": "find",
+      "purl": "pkg:gem/find@0.2.0",
+      "type": "gemspec",
+      "version": "0.2.0"
+    },
+    {
+      "name": "forwardable",
+      "purl": "pkg:gem/forwardable@1.3.3",
+      "type": "gemspec",
+      "version": "1.3.3"
+    },
+    {
+      "name": "getoptlong",
+      "purl": "pkg:gem/getoptlong@0.2.1",
+      "type": "gemspec",
+      "version": "0.2.1"
+    },
+    {
+      "name": "io-console",
+      "purl": "pkg:gem/io-console@0.7.1",
+      "type": "gemspec",
+      "version": "0.7.1"
+    },
+    {
+      "name": "io-nonblock",
+      "purl": "pkg:gem/io-nonblock@0.3.0",
+      "type": "gemspec",
+      "version": "0.3.0"
+    },
+    {
+      "name": "io-wait",
+      "purl": "pkg:gem/io-wait@0.3.1",
+      "type": "gemspec",
+      "version": "0.3.1"
+    },
+    {
+      "name": "ipaddr",
+      "purl": "pkg:gem/ipaddr@1.2.6",
+      "type": "gemspec",
+      "version": "1.2.6"
+    },
+    {
+      "name": "irb",
+      "purl": "pkg:gem/irb@1.13.1",
+      "type": "gemspec",
+      "version": "1.13.1"
+    },
+    {
+      "name": "json",
+      "purl": "pkg:gem/json@2.7.2",
+      "type": "gemspec",
+      "version": "2.7.2"
+    },
+    {
+      "name": "logger",
+      "purl": "pkg:gem/logger@1.6.0",
+      "type": "gemspec",
+      "version": "1.6.0"
+    },
+    {
+      "name": "matrix",
+      "purl": "pkg:gem/matrix@0.4.2",
+      "type": "gemspec",
+      "version": "0.4.2"
+    },
+    {
+      "name": "minitest",
+      "purl": "pkg:gem/minitest@5.20.0",
+      "type": "gemspec",
+      "version": "5.20.0"
+    },
+    {
+      "name": "mutex_m",
+      "purl": "pkg:gem/mutex_m@0.2.0",
+      "type": "gemspec",
+      "version": "0.2.0"
+    },
+    {
+      "name": "net-ftp",
+      "purl": "pkg:gem/net-ftp@0.3.4",
+      "type": "gemspec",
+      "version": "0.3.4"
+    },
+    {
+      "name": "net-http",
+      "purl": "pkg:gem/net-http@0.4.1",
+      "type": "gemspec",
+      "version": "0.4.1"
+    },
+    {
+      "name": "net-imap",
+      "purl": "pkg:gem/net-imap@0.4.25",
+      "type": "gemspec",
+      "version": "0.4.25"
+    },
+    {
+      "name": "net-pop",
+      "purl": "pkg:gem/net-pop@0.1.2",
+      "type": "gemspec",
+      "version": "0.1.2"
+    },
+    {
+      "name": "net-protocol",
+      "purl": "pkg:gem/net-protocol@0.2.2",
+      "type": "gemspec",
+      "version": "0.2.2"
+    },
+    {
+      "name": "net-smtp",
+      "purl": "pkg:gem/net-smtp@0.5.1",
+      "type": "gemspec",
+      "version": "0.5.1"
+    },
+    {
+      "name": "nkf",
+      "purl": "pkg:gem/nkf@0.1.3",
+      "type": "gemspec",
+      "version": "0.1.3"
+    },
+    {
+      "name": "observer",
+      "purl": "pkg:gem/observer@0.1.2",
+      "type": "gemspec",
+      "version": "0.1.2"
+    },
+    {
+      "name": "open-uri",
+      "purl": "pkg:gem/open-uri@0.4.1",
+      "type": "gemspec",
+      "version": "0.4.1"
+    },
+    {
+      "name": "open3",
+      "purl": "pkg:gem/open3@0.2.1",
+      "type": "gemspec",
+      "version": "0.2.1"
+    },
+    {
+      "name": "openssl",
+      "purl": "pkg:gem/openssl@3.2.4",
+      "type": "gemspec",
+      "version": "3.2.4"
+    },
+    {
+      "name": "optparse",
+      "purl": "pkg:gem/optparse@0.4.0",
+      "type": "gemspec",
+      "version": "0.4.0"
+    },
+    {
+      "name": "ostruct",
+      "purl": "pkg:gem/ostruct@0.6.0",
+      "type": "gemspec",
+      "version": "0.6.0"
+    },
+    {
+      "name": "pathname",
+      "purl": "pkg:gem/pathname@0.3.0",
+      "type": "gemspec",
+      "version": "0.3.0"
+    },
+    {
+      "name": "power_assert",
+      "purl": "pkg:gem/power_assert@2.0.3",
+      "type": "gemspec",
+      "version": "2.0.3"
+    },
+    {
+      "name": "pp",
+      "purl": "pkg:gem/pp@0.5.0",
+      "type": "gemspec",
+      "version": "0.5.0"
+    },
+    {
+      "name": "prettyprint",
+      "purl": "pkg:gem/prettyprint@0.2.0",
+      "type": "gemspec",
+      "version": "0.2.0"
+    },
+    {
+      "name": "prime",
+      "purl": "pkg:gem/prime@0.1.2",
+      "type": "gemspec",
+      "version": "0.1.2"
+    },
+    {
+      "name": "prism",
+      "purl": "pkg:gem/prism@0.19.0",
+      "type": "gemspec",
+      "version": "0.19.0"
+    },
+    {
+      "name": "pstore",
+      "purl": "pkg:gem/pstore@0.2.1",
+      "type": "gemspec",
+      "version": "0.2.1"
+    },
+    {
+      "name": "psych",
+      "purl": "pkg:gem/psych@5.1.2",
+      "type": "gemspec",
+      "version": "5.1.2"
+    },
+    {
+      "name": "racc",
+      "purl": "pkg:gem/racc@1.7.3",
+      "type": "gemspec",
+      "version": "1.7.3"
+    },
+    {
+      "name": "rake",
+      "purl": "pkg:gem/rake@13.1.0",
+      "type": "gemspec",
+      "version": "13.1.0"
+    },
+    {
+      "name": "rbs",
+      "purl": "pkg:gem/rbs@3.4.0",
+      "type": "gemspec",
+      "version": "3.4.0"
+    },
+    {
+      "name": "rdoc",
+      "purl": "pkg:gem/rdoc@6.6.3.1",
+      "type": "gemspec",
+      "version": "6.6.3.1"
+    },
+    {
+      "name": "readline",
+      "purl": "pkg:gem/readline@0.0.4",
+      "type": "gemspec",
+      "version": "0.0.4"
+    },
+    {
+      "name": "reline",
+      "purl": "pkg:gem/reline@0.5.10",
+      "type": "gemspec",
+      "version": "0.5.10"
+    },
+    {
+      "name": "resolv",
+      "purl": "pkg:gem/resolv@0.3.2",
+      "type": "gemspec",
+      "version": "0.3.2"
+    },
+    {
+      "name": "resolv-replace",
+      "purl": "pkg:gem/resolv-replace@0.1.1",
+      "type": "gemspec",
+      "version": "0.1.1"
+    },
+    {
+      "name": "rexml",
+      "purl": "pkg:gem/rexml@3.4.4",
+      "type": "gemspec",
+      "version": "3.4.4"
+    },
+    {
+      "name": "rinda",
+      "purl": "pkg:gem/rinda@0.2.0",
+      "type": "gemspec",
+      "version": "0.2.0"
+    },
+    {
+      "name": "rss",
+      "purl": "pkg:gem/rss@0.3.1",
+      "type": "gemspec",
+      "version": "0.3.1"
+    },
+    {
+      "name": "ruby2_keywords",
+      "purl": "pkg:gem/ruby2_keywords@0.0.5",
+      "type": "gemspec",
+      "version": "0.0.5"
+    },
+    {
+      "name": "securerandom",
+      "purl": "pkg:gem/securerandom@0.3.1",
+      "type": "gemspec",
+      "version": "0.3.1"
+    },
+    {
+      "name": "set",
+      "purl": "pkg:gem/set@1.1.0",
+      "type": "gemspec",
+      "version": "1.1.0"
+    },
+    {
+      "name": "shellwords",
+      "purl": "pkg:gem/shellwords@0.2.0",
+      "type": "gemspec",
+      "version": "0.2.0"
+    },
+    {
+      "name": "singleton",
+      "purl": "pkg:gem/singleton@0.2.0",
+      "type": "gemspec",
+      "version": "0.2.0"
+    },
+    {
+      "name": "stringio",
+      "purl": "pkg:gem/stringio@3.1.1",
+      "type": "gemspec",
+      "version": "3.1.1"
+    },
+    {
+      "name": "strscan",
+      "purl": "pkg:gem/strscan@3.0.9",
+      "type": "gemspec",
+      "version": "3.0.9"
+    },
+    {
+      "name": "syntax_suggest",
+      "purl": "pkg:gem/syntax_suggest@2.0.3",
+      "type": "gemspec",
+      "version": "2.0.3"
+    },
+    {
+      "name": "syslog",
+      "purl": "pkg:gem/syslog@0.1.2",
+      "type": "gemspec",
+      "version": "0.1.2"
+    },
+    {
+      "name": "tempfile",
+      "purl": "pkg:gem/tempfile@0.2.1",
+      "type": "gemspec",
+      "version": "0.2.1"
+    },
+    {
+      "name": "test-unit",
+      "purl": "pkg:gem/test-unit@3.6.1",
+      "type": "gemspec",
+      "version": "3.6.1"
+    },
+    {
+      "name": "time",
+      "purl": "pkg:gem/time@0.3.0",
+      "type": "gemspec",
+      "version": "0.3.0"
+    },
+    {
+      "name": "timeout",
+      "purl": "pkg:gem/timeout@0.4.1",
+      "type": "gemspec",
+      "version": "0.4.1"
+    },
+    {
+      "name": "tmpdir",
+      "purl": "pkg:gem/tmpdir@0.2.0",
+      "type": "gemspec",
+      "version": "0.2.0"
+    },
+    {
+      "name": "tsort",
+      "purl": "pkg:gem/tsort@0.2.0",
+      "type": "gemspec",
+      "version": "0.2.0"
+    },
+    {
+      "name": "typeprof",
+      "purl": "pkg:gem/typeprof@0.21.9",
+      "type": "gemspec",
+      "version": "0.21.9"
+    },
+    {
+      "name": "un",
+      "purl": "pkg:gem/un@0.3.0",
+      "type": "gemspec",
+      "version": "0.3.0"
+    },
+    {
+      "name": "uri",
+      "purl": "pkg:gem/uri@0.13.3",
+      "type": "gemspec",
+      "version": "0.13.3"
+    },
+    {
+      "name": "weakref",
+      "purl": "pkg:gem/weakref@0.1.3",
+      "type": "gemspec",
+      "version": "0.1.3"
+    },
+    {
+      "name": "yaml",
+      "purl": "pkg:gem/yaml@0.3.0",
+      "type": "gemspec",
+      "version": "0.3.0"
+    },
+    {
+      "name": "zlib",
+      "purl": "pkg:gem/zlib@3.1.2",
+      "type": "gemspec",
+      "version": "3.1.2"
+    }
+  ],
+  "osv_purl_cache": [
+    {
+      "package": "pkg:gem/abbrev@0.1.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.888895+00"
+    },
+    {
+      "package": "pkg:gem/base64@0.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.892383+00"
+    },
+    {
+      "package": "pkg:gem/benchmark@0.3.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.895182+00"
+    },
+    {
+      "package": "pkg:gem/bigdecimal@3.1.5",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.897821+00"
+    },
+    {
+      "package": "pkg:gem/bundler@2.5.22",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.901051+00"
+    },
+    {
+      "package": "pkg:gem/cgi@0.4.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.904031+00"
+    },
+    {
+      "package": "pkg:gem/csv@3.2.8",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.906692+00"
+    },
+    {
+      "package": "pkg:gem/date@3.3.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.909393+00"
+    },
+    {
+      "package": "pkg:gem/debug@1.9.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.91285+00"
+    },
+    {
+      "package": "pkg:gem/delegate@0.3.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.915873+00"
+    },
+    {
+      "package": "pkg:gem/did_you_mean@1.6.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.918632+00"
+    },
+    {
+      "package": "pkg:gem/digest@3.1.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.92099+00"
+    },
+    {
+      "package": "pkg:gem/drb@2.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.923423+00"
+    },
+    {
+      "package": "pkg:gem/english@0.8.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.926102+00"
+    },
+    {
+      "package": "pkg:gem/erb@4.0.3.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.928726+00"
+    },
+    {
+      "package": "pkg:gem/find@0.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.946086+00"
+    },
+    {
+      "package": "pkg:gem/error_highlight@0.6.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.931774+00"
+    },
+    {
+      "package": "pkg:gem/etc@1.4.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.934779+00"
+    },
+    {
+      "package": "pkg:gem/fcntl@1.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.937914+00"
+    },
+    {
+      "package": "pkg:gem/fiddle@1.1.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.940647+00"
+    },
+    {
+      "package": "pkg:gem/fileutils@1.7.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.9434+00"
+    },
+    {
+      "package": "pkg:gem/forwardable@1.3.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.94829+00"
+    },
+    {
+      "package": "pkg:gem/getoptlong@0.2.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.950808+00"
+    },
+    {
+      "package": "pkg:gem/io-console@0.7.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.953358+00"
+    },
+    {
+      "package": "pkg:gem/io-nonblock@0.3.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.955817+00"
+    },
+    {
+      "package": "pkg:gem/io-wait@0.3.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.959452+00"
+    },
+    {
+      "package": "pkg:gem/ipaddr@1.2.6",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.962416+00"
+    },
+    {
+      "package": "pkg:gem/irb@1.13.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.965331+00"
+    },
+    {
+      "package": "pkg:gem/json@2.7.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.968524+00"
+    },
+    {
+      "package": "pkg:gem/logger@1.6.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.971319+00"
+    },
+    {
+      "package": "pkg:gem/matrix@0.4.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.974108+00"
+    },
+    {
+      "package": "pkg:gem/minitest@5.20.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.976621+00"
+    },
+    {
+      "package": "pkg:gem/mutex_m@0.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.979116+00"
+    },
+    {
+      "package": "pkg:gem/net-ftp@0.3.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.981529+00"
+    },
+    {
+      "package": "pkg:gem/net-http@0.4.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.984226+00"
+    },
+    {
+      "package": "pkg:gem/net-imap@0.4.25",
+      "advisories": 3,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.986571+00"
+    },
+    {
+      "package": "pkg:gem/net-pop@0.1.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.98921+00"
+    },
+    {
+      "package": "pkg:gem/net-protocol@0.2.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.99165+00"
+    },
+    {
+      "package": "pkg:gem/net-smtp@0.5.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.994336+00"
+    },
+    {
+      "package": "pkg:gem/nkf@0.1.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.996583+00"
+    },
+    {
+      "package": "pkg:gem/observer@0.1.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:51.999341+00"
+    },
+    {
+      "package": "pkg:gem/open-uri@0.4.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.001798+00"
+    },
+    {
+      "package": "pkg:gem/open3@0.2.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.004207+00"
+    },
+    {
+      "package": "pkg:gem/openssl@3.2.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.007106+00"
+    },
+    {
+      "package": "pkg:gem/optparse@0.4.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.010012+00"
+    },
+    {
+      "package": "pkg:gem/ostruct@0.6.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.012967+00"
+    },
+    {
+      "package": "pkg:gem/pathname@0.3.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.015816+00"
+    },
+    {
+      "package": "pkg:gem/power_assert@2.0.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.018463+00"
+    },
+    {
+      "package": "pkg:gem/pp@0.5.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.020859+00"
+    },
+    {
+      "package": "pkg:gem/prettyprint@0.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.023735+00"
+    },
+    {
+      "package": "pkg:gem/prime@0.1.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.02636+00"
+    },
+    {
+      "package": "pkg:gem/prism@0.19.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.028828+00"
+    },
+    {
+      "package": "pkg:gem/pstore@0.2.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.031377+00"
+    },
+    {
+      "package": "pkg:gem/psych@5.1.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.034222+00"
+    },
+    {
+      "package": "pkg:gem/racc@1.7.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.036596+00"
+    },
+    {
+      "package": "pkg:gem/rake@13.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.038811+00"
+    },
+    {
+      "package": "pkg:gem/rbs@3.4.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.041428+00"
+    },
+    {
+      "package": "pkg:gem/rdoc@6.6.3.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.04399+00"
+    },
+    {
+      "package": "pkg:gem/readline@0.0.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.046622+00"
+    },
+    {
+      "package": "pkg:gem/reline@0.5.10",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.04946+00"
+    },
+    {
+      "package": "pkg:gem/resolv@0.3.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.052021+00"
+    },
+    {
+      "package": "pkg:gem/resolv-replace@0.1.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.054946+00"
+    },
+    {
+      "package": "pkg:gem/rexml@3.4.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.057891+00"
+    },
+    {
+      "package": "pkg:gem/rinda@0.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.060641+00"
+    },
+    {
+      "package": "pkg:gem/rss@0.3.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.063378+00"
+    },
+    {
+      "package": "pkg:gem/ruby2_keywords@0.0.5",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.066034+00"
+    },
+    {
+      "package": "pkg:gem/securerandom@0.3.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.069085+00"
+    },
+    {
+      "package": "pkg:gem/set@1.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.071835+00"
+    },
+    {
+      "package": "pkg:gem/shellwords@0.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.074321+00"
+    },
+    {
+      "package": "pkg:gem/singleton@0.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.076704+00"
+    },
+    {
+      "package": "pkg:gem/stringio@3.1.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.079925+00"
+    },
+    {
+      "package": "pkg:gem/strscan@3.0.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.082313+00"
+    },
+    {
+      "package": "pkg:gem/syntax_suggest@2.0.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.084739+00"
+    },
+    {
+      "package": "pkg:gem/syslog@0.1.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.087557+00"
+    },
+    {
+      "package": "pkg:gem/tempfile@0.2.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.090106+00"
+    },
+    {
+      "package": "pkg:gem/test-unit@3.6.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.092342+00"
+    },
+    {
+      "package": "pkg:gem/time@0.3.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.095081+00"
+    },
+    {
+      "package": "pkg:gem/timeout@0.4.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.097559+00"
+    },
+    {
+      "package": "pkg:gem/tmpdir@0.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.100043+00"
+    },
+    {
+      "package": "pkg:gem/tsort@0.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.102576+00"
+    },
+    {
+      "package": "pkg:gem/typeprof@0.21.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.104804+00"
+    },
+    {
+      "package": "pkg:gem/un@0.3.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.107796+00"
+    },
+    {
+      "package": "pkg:gem/uri@0.13.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.110148+00"
+    },
+    {
+      "package": "pkg:gem/weakref@0.1.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.112388+00"
+    },
+    {
+      "package": "pkg:gem/yaml@0.3.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.114845+00"
+    },
+    {
+      "package": "pkg:gem/zlib@3.1.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 13:22:52.117128+00"
+    }
+  ],
+  "public_osv_batch": true,
+  "physical_scans": 1,
+  "findings": 3,
+  "malware_findings": 0
+}

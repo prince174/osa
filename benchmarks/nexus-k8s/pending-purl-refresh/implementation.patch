@@ -1,0 +1,114 @@
+--- a/osa.py
++++ b/osa.py
+@@ -454,22 +454,8 @@
+     return [package_record(row["subject"], row["version"], kind, purl)]
+ 
+ 
+-async def image_malware(session, inventory, db=None):
+-    packages = {pkg["purl"]: pkg for pkg in inventory
+-                if pkg.get("purl") and pkg["purl"].removeprefix("pkg:").split("/", 1)[0] in OSV_PURL_TYPES}
++async def query_osv_purls(session, purls):
+     advisories_by_purl = {}
+-    if db is not None and packages:
+-        await db.execute("""
+-            DELETE FROM osv_cache WHERE endpoint=$1 AND ecosystem='PURL'
+-                AND used_at<now()-interval '30 days'
+-        """, OSV_BATCH)
+-        cached = await db.fetch("""
+-            UPDATE osv_cache SET used_at=now()
+-            WHERE endpoint=$1 AND ecosystem='PURL' AND package=ANY($2::text[]) AND expires_at>now()
+-            RETURNING package,advisories
+-        """, OSV_BATCH, list(packages))
+-        advisories_by_purl = {row["package"]: json.loads(row["advisories"]) for row in cached}
+-    purls = [purl for purl in packages if purl not in advisories_by_purl]
+     for offset in range(0, len(purls), 100):
+         queries = [{"package": {"purl": purl}} for purl in purls[offset:offset + 100]]
+         tokens = {query["package"]["purl"]: set() for query in queries}
+@@ -492,12 +478,60 @@
+             queries = next_page
+         for purl, advisories in batch_advisories.items():
+             advisories_by_purl[purl] = list(advisories.values())
+-            if db is not None:
+-                await ops.cache_advisories(db, (OSV_BATCH, "PURL", purl, ""), advisories_by_purl[purl])
+-                await db.execute("""
+-                    UPDATE osv_cache SET used_at=now()
+-                    WHERE endpoint=$1 AND ecosystem='PURL' AND package=$2 AND version=''
+-                """, OSV_BATCH, purl)
++    return advisories_by_purl
++
++
++async def refresh_image_purl_cache(db, session):
++    feeds = await ops.setting(db, "feeds")
++    if not feeds.get("openssf"):
++        return False, "OpenSSF отключён"
++    rows = await db.fetch("""
++        SELECT package FROM osv_cache WHERE endpoint=$1 AND ecosystem='PURL' AND version=''
++          AND expires_at<=now() AND (refresh_after IS NULL OR refresh_after<=now())
++          AND used_at>now()-interval '7 days' ORDER BY expires_at LIMIT 8
++    """, OSV_BATCH)
++    purls = [row['package'] for row in rows]
++    if not purls:
++        return False, "Нет активных просроченных PURL"
++    try:
++        advisories = await query_osv_purls(session, purls)
++    except (aiohttp.ClientError, asyncio.TimeoutError, ValueError) as exc:
++        await db.execute("""
++            UPDATE osv_cache SET refresh_after=now()+interval '30 minutes'
++            WHERE endpoint=$1 AND ecosystem='PURL' AND package=ANY($2::text[])
++              AND version='' AND expires_at<=now()
++        """, OSV_BATCH, purls)
++        raise RuntimeError("Обновление PURL недоступно; прежние данные сохранены") from exc
++    for purl in purls:
++        await ops.cache_advisories(db, (OSV_BATCH, "PURL", purl, ""), advisories[purl])
++    return True, f"Обновлено PURL: {len(purls)}"
++
++
++async def image_malware(session, inventory, db=None):
++    packages = {pkg["purl"]: pkg for pkg in inventory
++                if pkg.get("purl") and pkg["purl"].removeprefix("pkg:").split("/", 1)[0] in OSV_PURL_TYPES}
++    advisories_by_purl = {}
++    if db is not None and packages:
++        await db.execute("""
++            DELETE FROM osv_cache WHERE endpoint=$1 AND ecosystem='PURL'
++                AND used_at<now()-interval '30 days'
++        """, OSV_BATCH)
++        cached = await db.fetch("""
++            UPDATE osv_cache SET used_at=now()
++            WHERE endpoint=$1 AND ecosystem='PURL' AND package=ANY($2::text[]) AND expires_at>now()
++            RETURNING package,advisories
++        """, OSV_BATCH, list(packages))
++        advisories_by_purl = {row["package"]: json.loads(row["advisories"]) for row in cached}
++    purls = [purl for purl in packages if purl not in advisories_by_purl]
++    fetched = await query_osv_purls(session, purls)
++    for purl, advisories in fetched.items():
++        advisories_by_purl[purl] = advisories
++        if db is not None:
++            await ops.cache_advisories(db, (OSV_BATCH, "PURL", purl, ""), advisories)
++            await db.execute("""
++                UPDATE osv_cache SET used_at=now()
++                WHERE endpoint=$1 AND ecosystem='PURL' AND package=$2 AND version=''
++            """, OSV_BATCH, purl)
+     findings = []
+     for purl, package in packages.items():
+         for advisory in advisories_by_purl[purl]:
+@@ -683,6 +717,8 @@
+                          lambda: ops.refresh_osv_cache(db, session, OSV, "Maven", "osv_vuln")),
+             ops.schedule(db, "osv-npm", 300,
+                          lambda: ops.refresh_osv_cache(db, session, NPM_OSV, "npm", "osv_npm")),
++            ops.schedule(db, "osv-image-purls", 300,
++                         lambda: refresh_image_purl_cache(db, session)),
+         )
+ 
+ 
+--- a/index.html
++++ b/index.html
+@@ -367,7 +367,8 @@
+ async function schedulers() {
+   const rows=await api('schedulers');
+   const names={'trivy-db':'Trivy · база уязвимостей','trivy-java-db':'Trivy · Java DB',
+-    'osv-maven':'OSV / OpenSSF · кэш Maven','osv-npm':'OSV / OpenSSF · кэш npm'};
++    'osv-maven':'OSV / OpenSSF · кэш Maven','osv-npm':'OSV / OpenSSF · кэш npm',
++    'osv-image-purls':'OSV / OpenSSF · PURL компонентов образов'};
+   const states={running:'Выполняется',idle:'Обновление пока не нужно',success:'Обновлено',error:'Ошибка'};
+   return [section('Фоновые обновления',table(
+     ['Задача','Состояние','Старт','Завершение','Последнее обновление','Следующая проверка','Подробности'],

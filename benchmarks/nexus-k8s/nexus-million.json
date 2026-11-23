@@ -1,0 +1,238 @@
+{
+  "started_at_utc": "2026-11-17T18:58:58.212328+00:00",
+  "run_id": "fullmillion",
+  "count": 1000000,
+  "http_attempted": 1000000,
+  "peak_in_flight": 48,
+  "artifact_paths": 4096,
+  "seconds": 502.863,
+  "attempts_per_second": 1988.6,
+  "payload_bytes": 161,
+  "payload_sha256": "0572de10b235d09407e2b2147e9c955a42c6802341ab8fcb3f2e45feb678e0de",
+  "statuses": {
+    "200": 1000000
+  },
+  "errors": {},
+  "latency_ms": {
+    "p50": 21,
+    "p95": 45,
+    "p99": 66
+  },
+  "audit": {
+    "audited": 1000000,
+    "correlated_by_attempt_id": 0,
+    "duplicate_ids": 0,
+    "unexpected_ids": 0,
+    "missing_stored": 0,
+    "missing_success_ids": null,
+    "surplus_non_success_ids": null,
+    "mismatched_paths": 0,
+    "path_mismatch_examples": {}
+  },
+  "milestones": [
+    {
+      "seconds": 15.014,
+      "sent": 15565,
+      "finished": 15517,
+      "ok": 15517
+    },
+    {
+      "seconds": 30.018,
+      "sent": 44769,
+      "finished": 44721,
+      "ok": 44721
+    },
+    {
+      "seconds": 45.019,
+      "sent": 74965,
+      "finished": 74917,
+      "ok": 74917
+    },
+    {
+      "seconds": 60.027,
+      "sent": 105632,
+      "finished": 105584,
+      "ok": 105584
+    },
+    {
+      "seconds": 75.031,
+      "sent": 135552,
+      "finished": 135504,
+      "ok": 135504
+    },
+    {
+      "seconds": 90.036,
+      "sent": 166838,
+      "finished": 166790,
+      "ok": 166790
+    },
+    {
+      "seconds": 105.037,
+      "sent": 197649,
+      "finished": 197601,
+      "ok": 197601
+    },
+    {
+      "seconds": 120.04,
+      "sent": 229011,
+      "finished": 228963,
+      "ok": 228963
+    },
+    {
+      "seconds": 135.044,
+      "sent": 259498,
+      "finished": 259450,
+      "ok": 259450
+    },
+    {
+      "seconds": 150.054,
+      "sent": 290559,
+      "finished": 290511,
+      "ok": 290511
+    },
+    {
+      "seconds": 165.056,
+      "sent": 321886,
+      "finished": 321838,
+      "ok": 321838
+    },
+    {
+      "seconds": 180.063,
+      "sent": 353577,
+      "finished": 353529,
+      "ok": 353529
+    },
+    {
+      "seconds": 195.065,
+      "sent": 384673,
+      "finished": 384625,
+      "ok": 384625
+    },
+    {
+      "seconds": 210.069,
+      "sent": 413652,
+      "finished": 413604,
+      "ok": 413604
+    },
+    {
+      "seconds": 225.071,
+      "sent": 442461,
+      "finished": 442413,
+      "ok": 442413
+    },
+    {
+      "seconds": 240.076,
+      "sent": 470530,
+      "finished": 470482,
+      "ok": 470482
+    },
+    {
+      "seconds": 255.076,
+      "sent": 500007,
+      "finished": 499959,
+      "ok": 499959
+    },
+    {
+      "seconds": 270.077,
+      "sent": 530867,
+      "finished": 530819,
+      "ok": 530819
+    },
+    {
+      "seconds": 285.087,
+      "sent": 560568,
+      "finished": 560520,
+      "ok": 560520
+    },
+    {
+      "seconds": 300.088,
+      "sent": 591405,
+      "finished": 591357,
+      "ok": 591357
+    },
+    {
+      "seconds": 315.089,
+      "sent": 620843,
+      "finished": 620795,
+      "ok": 620795
+    },
+    {
+      "seconds": 330.089,
+      "sent": 651613,
+      "finished": 651565,
+      "ok": 651565
+    },
+    {
+      "seconds": 345.093,
+      "sent": 681949,
+      "finished": 681901,
+      "ok": 681901
+    },
+    {
+      "seconds": 360.095,
+      "sent": 712663,
+      "finished": 712615,
+      "ok": 712615
+    },
+    {
+      "seconds": 375.098,
+      "sent": 742642,
+      "finished": 742594,
+      "ok": 742594
+    },
+    {
+      "seconds": 390.103,
+      "sent": 772641,
+      "finished": 772593,
+      "ok": 772593
+    },
+    {
+      "seconds": 405.11,
+      "sent": 803103,
+      "finished": 803055,
+      "ok": 803055
+    },
+    {
+      "seconds": 420.112,
+      "sent": 833772,
+      "finished": 833724,
+      "ok": 833724
+    },
+    {
+      "seconds": 435.135,
+      "sent": 863770,
+      "finished": 863722,
+      "ok": 863722
+    },
+    {
+      "seconds": 450.14,
+      "sent": 894601,
+      "finished": 894553,
+      "ok": 894553
+    },
+    {
+      "seconds": 465.148,
+      "sent": 925003,
+      "finished": 924955,
+      "ok": 924955
+    },
+    {
+      "seconds": 480.149,
+      "sent": 955310,
+      "finished": 955262,
+      "ok": 955262
+    },
+    {
+      "seconds": 495.154,
+      "sent": 985031,
+      "finished": 984983,
+      "ok": 984983
+    },
+    {
+      "seconds": 502.859,
+      "sent": 1000000,
+      "finished": 1000000,
+      "ok": 1000000
+    }
+  ]
+}

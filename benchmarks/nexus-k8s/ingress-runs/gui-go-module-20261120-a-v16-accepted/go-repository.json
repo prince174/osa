@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "repository": {
+    "type": "Go",
+    "subtype": "Go modules · входной Nginx/Nexus",
+    "kind": "go",
+    "name": "osa-cross-go",
+    "upstream": "https://proxy.golang.org",
+    "downloads": 4,
+    "last": "2026-11-20T13:29:47.019970+00:00",
+    "paths": [
+      "/repository/osa-cross-go/"
+    ],
+    "origins": [
+      "observed"
+    ],
+    "path": "/repository/osa-cross-go/"
+  }
+}

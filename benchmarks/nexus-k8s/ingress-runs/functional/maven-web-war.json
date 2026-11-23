@@ -1,0 +1,53 @@
+{
+  "pass": true,
+  "run": "package-regression-91b6a6fd66fd445b",
+  "downloads": 2,
+  "missing": 0,
+  "duplicates": 0,
+  "receipts": [
+    {
+      "id": "47087795-8889-0c11-b5fe-1a27a0113d82",
+      "kind": "maven",
+      "repository": "osa-cross-maven",
+      "subject": "org.apache.wicket:wicket-examples",
+      "version": "9.18.0",
+      "wave": 0,
+      "bytes": 32322443,
+      "sha1": "afd2f4ccb53792d8c9f32e65e3d97c31b5591fd7",
+      "format": "Java WAR",
+      "sha256": "74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35",
+      "scan_id": 3604,
+      "findings": 0,
+      "gui_link": "/#report-3604"
+    },
+    {
+      "id": "cdef7821-ac68-cd7f-16cf-926ab84755ef",
+      "kind": "maven",
+      "repository": "osa-cross-maven",
+      "subject": "org.apache.wicket:wicket-examples",
+      "version": "9.18.0",
+      "wave": 1,
+      "bytes": 32322443,
+      "sha1": "afd2f4ccb53792d8c9f32e65e3d97c31b5591fd7",
+      "format": "Java WAR",
+      "sha256": "74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35",
+      "scan_id": 3604,
+      "findings": 0,
+      "gui_link": "/#report-3604"
+    }
+  ],
+  "war": {
+    "public_url": "https://repo.maven.apache.org/maven2/org/apache/wicket/wicket-examples/9.18.0/wicket-examples-9.18.0.war",
+    "sha256": "74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35",
+    "bytes": 32322443,
+    "pom_packaging": "war",
+    "web_xml": true,
+    "class_count": 769,
+    "nested_jars": 77,
+    "osv_cache": {
+      "fresh": true,
+      "advisories": 0
+    }
+  },
+  "scope": "WAR public SHA/POM/ZIP and Maven coordinate SCA only; nested JARs and deployed application are not analyzed"
+}

@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "rollback": true,
+  "parallel_insert_once": true,
+  "uuid_hex_canonicalized": true,
+  "immutable_replay": true,
+  "duplicate_ingress_refused": true,
+  "mismatched_missing_unconfirmed_refused": true,
+  "corruption_detected": true,
+  "snapshot_delete_cascades_link": true,
+  "inventory_preserved": true,
+  "linked_api_read_only_snapshot": true,
+  "scope": "Own PG only; prior observed receipt, synthetic origin/IDs, no new network or live records"
+}

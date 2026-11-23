@@ -1,0 +1,53 @@
+{
+  "pass": true,
+  "done_events": 4,
+  "rows": [
+    {
+      "id": "b7a40b8d-7cb8-72c7-f53c-3e583389cb04",
+      "subject": "monolog/monolog",
+      "version": "1.27.1",
+      "phase": "done",
+      "success": true
+    },
+    {
+      "id": "edf804ac-5faa-0fbf-7cf5-ee9e9063f4c0",
+      "subject": "psr/log",
+      "version": "1.1.4",
+      "phase": "done",
+      "success": true
+    },
+    {
+      "id": "f6b536e4-e487-d60e-d731-169fd3bee7e6",
+      "subject": "monolog/monolog",
+      "version": "1.27.1",
+      "phase": "done",
+      "success": true
+    },
+    {
+      "id": "f6cedc6c-f7ed-85e8-3b5c-c2a9bdca79a8",
+      "subject": "monolog/monolog",
+      "version": "1.27.1",
+      "phase": "done",
+      "success": true
+    }
+  ],
+  "virtual_scans": 0,
+  "bindings": {
+    "php-fig/log/legacy.zip/d49695b909c3b7628b6289db5479a1c204601f11": [
+      "psr/log",
+      "1.1.4"
+    ],
+    "Seldaek/monolog/legacy.zip/904713c5929655dc9b97288b69cfeedad610c9a1": [
+      "monolog/monolog",
+      "1.27.1"
+    ],
+    "symfony/process/legacy.zip/51c0135ef3f44c5803b33dc60e96bf4f77752726": [
+      "symfony/process",
+      "4.4.1"
+    ],
+    "symfony/process/legacy.zip/75ad33d9b6f25325ebc396d68ad86fd74bcfbb06": [
+      "symfony/process",
+      "4.4.0"
+    ]
+  }
+}

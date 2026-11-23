@@ -1,0 +1,1 @@
+{"pass": true, "universal_gem_coordinates": true, "idempotent_migration_preserves_disabled_feed": true, "ambiguous_platforms_not_registered": true, "metadata_and_head_not_registered": true, "durable_replay": true, "osv_vulnerability_malware_fixture": true, "fresh_offline_cache": true, "stale_outage_rejected": true, "report_api": true}

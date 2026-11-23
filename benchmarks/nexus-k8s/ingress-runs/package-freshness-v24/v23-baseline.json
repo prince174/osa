@@ -1,0 +1,6 @@
+{
+  "baseline_image": "osa-proxy:ingress-digest-v23",
+  "expected_failure_observed": true,
+  "assertion": "Active maven reused a saved scan without checking OSV cache",
+  "exit_code": 1
+}

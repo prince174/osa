@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "registration": {
+    "id": "bcd98205-ea4a-3c23-6477-dc61a62e87ca",
+    "kind": "maven",
+    "repository": "osa-cross-maven",
+    "subject": "org.apache.wicket:wicket-examples",
+    "version": "9.18.0",
+    "phase": "done",
+    "success": true,
+    "scan_id": 3604,
+    "state": "done"
+  }
+}

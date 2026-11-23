@@ -1,0 +1,65 @@
+{
+  "pass": true,
+  "php_components_by_target": {
+    "opt/drupal/vendor/composer/installed.json": 63,
+    "opt/drupal/web/core/modules/package_manager/tests/fixtures/fake_site/vendor/composer/installed.json": 3
+  },
+  "php_finding_records": 81,
+  "php_distinct_ids": 68,
+  "php_findings_by_target": {
+    "opt/drupal/vendor/composer/installed.json": 57,
+    "opt/drupal/web/core/modules/package_manager/tests/fixtures/fake_site/vendor/composer/installed.json": 24
+  },
+  "php_sample_findings": [
+    {
+      "id": "CVE-2026-9082",
+      "url": "https://avd.aquasec.com/nvd/cve-2026-9082",
+      "type": "vulnerability",
+      "fixed": "10.4.10, 10.5.10, 10.6.9, 11.1.10, 11.2.12, 11.3.10",
+      "title": "Drupal Core has a SQL Injection issue",
+      "source": "Trivy",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "11.1.7",
+      "severity": "CRITICAL",
+      "component": "drupal/core"
+    },
+    {
+      "id": "CVE-2025-13081",
+      "url": "https://avd.aquasec.com/nvd/cve-2025-13081",
+      "type": "vulnerability",
+      "fixed": "10.4.9, 10.5.6, 11.1.9, 11.2.8",
+      "title": "Drupal core allows Object Injection",
+      "source": "Trivy",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "11.1.7",
+      "severity": "MEDIUM",
+      "component": "drupal/core"
+    },
+    {
+      "id": "CVE-2026-6365",
+      "url": "https://avd.aquasec.com/nvd/cve-2026-6365",
+      "type": "vulnerability",
+      "fixed": "10.5.9, 10.6.7, 11.2.11, 11.3.7",
+      "title": "Drupal core is Vulnerable to Cross-Site Scripting",
+      "source": "Trivy",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "11.1.7",
+      "severity": "MEDIUM",
+      "component": "drupal/core"
+    },
+    {
+      "id": "CVE-2026-6366",
+      "url": "https://avd.aquasec.com/nvd/cve-2026-6366",
+      "type": "vulnerability",
+      "fixed": "10.5.9, 10.6.7, 11.2.11, 11.3.7",
+      "title": "Drupal core allows Object Injection",
+      "source": "Trivy",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "11.1.7",
+      "severity": "MEDIUM",
+      "component": "drupal/core"
+    }
+  ],
+  "runtime_release": "ingress-digest-v24",
+  "runtime_matches_workspace": true
+}

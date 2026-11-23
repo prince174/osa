@@ -1,0 +1,7 @@
+{
+  "pass": true,
+  "invalid_configurations_refused": 28,
+  "zero_budget_preserved": true,
+  "stdlib_parser_regression": true,
+  "docker_available": false
+}

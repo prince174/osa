@@ -1,0 +1,49 @@
+{
+  "started_at_utc": "2026-11-17T18:53:59.805720+00:00",
+  "run_id": "pilot",
+  "count": 2000,
+  "http_attempted": 2000,
+  "peak_in_flight": 64,
+  "artifact_paths": 256,
+  "seconds": 25.229,
+  "attempts_per_second": 79.3,
+  "payload_bytes": 161,
+  "payload_sha256": "0572de10b235d09407e2b2147e9c955a42c6802341ab8fcb3f2e45feb678e0de",
+  "statuses": {
+    "200": 1980,
+    "502": 20
+  },
+  "errors": {
+    "RuntimeError@response_body": 20
+  },
+  "latency_ms": {
+    "p50": 141,
+    "p95": 434,
+    "p99": 20390
+  },
+  "audit": {
+    "audited": 1980,
+    "correlated_by_attempt_id": 0,
+    "duplicate_ids": 0,
+    "unexpected_ids": 0,
+    "missing_stored": 0,
+    "missing_success_ids": null,
+    "surplus_non_success_ids": null,
+    "mismatched_paths": 0,
+    "path_mismatch_examples": {}
+  },
+  "milestones": [
+    {
+      "seconds": 15.017,
+      "sent": 64,
+      "finished": 0,
+      "ok": 0
+    },
+    {
+      "seconds": 25.221,
+      "sent": 2000,
+      "finished": 2000,
+      "ok": 1980
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "library/golang",
+  "tag": "1.24-alpine",
+  "platform": "linux/amd64",
+  "digest": "sha256:757779acac4af1b349a20f357c7296097b4a0b89da4ad0e370b339060077282a"
+}

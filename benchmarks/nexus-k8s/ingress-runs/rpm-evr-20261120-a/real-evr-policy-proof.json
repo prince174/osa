@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "purl_evr_crosschecks": 159,
+  "nonzero_epoch_records": 13,
+  "real_exact_policy_match": true,
+  "base_only_and_wrong_release_rejected": true,
+  "legacy_full_purl_policy_match": true,
+  "policy_proof_readonly": true,
+  "sample_nonzero_epoch": {
+    "arch": "x86_64",
+    "name": "dbus",
+    "purl": "pkg:rpm/alma/dbus@1.12.20-10.el9?arch=x86_64&distro=alma-9.9&epoch=1",
+    "type": "alma",
+    "epoch": 1,
+    "target": "docker.io/library/almalinux@sha256:1a53e1f464e0c45e33fa151792506425d07daed052ede38b106a3926f1a73019 (alma 9.9)",
+    "release": "10.el9",
+    "version": "1:1.12.20-10.el9",
+    "base_version": "1.12.20"
+  },
+  "legacy_result_id": "fd0cddd9-2111-4162-8077-6923875bb0fd",
+  "legacy_scanned_at": "2026-11-20 20:52:23.139674+00",
+  "legacy_inventory_unchanged": true
+}

@@ -1,0 +1,18 @@
+{
+  "pass": true,
+  "pages": 11,
+  "new_page": "maven-oci-v24",
+  "previous_pages_preserved": true,
+  "previous_page_hashes": {
+    "osa-architecture": "55c72fa80a9a867456cf42e47c1d7a6f43e708dc27348e3e85c1f12251a6e50a",
+    "osa-cross-cluster": "dd8413c9eb2fba3fcf060b6781c2969faf9e8e15b3d3a37f3d78e9fcaf1e9293",
+    "ingress-digest-cache": "dac783f2cc7908937d336836649a41b4f87a0d11736e52ef65d6eed53d8c0a32",
+    "pypi-v13": "a98d472cef1bb02a6f1b5b80d978d8ccdb044576d1ca5c957f461b7a5c9a9c7c",
+    "go-modules-v16": "a5678a18850b7c991c677f4826490e7ae1872b1e84a3a14f086c38219f276f4d",
+    "gem-v17": "15cece73b6a6506f1d0f5a17c9038e16320ea7bbf4f8bef0255ac790edd16820",
+    "nuget-v19": "ab4f4b8503e71e7b31cd0d147f6a648c03a07f78f9ca74d4819ea976ac4377c1",
+    "nuget-v2-v22": "7c546adc3af818831f411409c20a22656343c9426f0b1a9b3883c8f65b58474c",
+    "cargo-v23": "2aa4b9a430cbd7a3fe93f01df17feda46b5b5edfe0984ea186dd28204d908724",
+    "composer-oci-v24": "2806153eee256def7e3d0c77fd1fdc4672a95cf158f7c3949d80a2bf95914e3d"
+  }
+}

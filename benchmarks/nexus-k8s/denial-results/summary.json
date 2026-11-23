@@ -1,0 +1,19 @@
+{
+  "maven": {
+    "custom_reason_all_fields": true,
+    "standard_reason_all_fields": false,
+    "client_exit_code": 1
+  },
+  "npm": {
+    "custom_reason_all_fields": true,
+    "standard_reason_all_fields": true,
+    "client_exit_code": 1
+  },
+  "upstream_through_nexus": {
+    "upstream_status": 403,
+    "nexus_status": 404,
+    "decision_in_body": false
+  },
+  "http_version": "HTTP/1.1",
+  "scope": "synthetic decisions, real clients and Nexus; no TeamCity server involved"
+}

@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "retention_form_saved": true,
+  "original_restored": true,
+  "registration_panel": true,
+  "image_days": 30,
+  "reports_verified": [
+    {
+      "id": 3390,
+      "subject": "golang.org/x/text",
+      "findings": 4,
+      "counts": {
+        "finding_records": 4,
+        "unique_component_advisories": 4,
+        "distinct_advisory_ids": 4,
+        "inventory_records": 1,
+        "unique_components": 1,
+        "findings_without_target": 4,
+        "inventory_without_target": 1
+      }
+    }
+  ]
+}

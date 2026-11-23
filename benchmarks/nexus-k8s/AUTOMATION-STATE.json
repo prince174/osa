@@ -1,0 +1,54 @@
+{
+  "state": "complete",
+  "verified_release": "ingress-digest-v32",
+  "dependency": null,
+  "pending": null,
+  "deployment_changed": false,
+  "evidence": "ingress-runs/jvm-restart-regression-20261123-a/REPORT-RU.md",
+  "last_improvement": "User-priority Nexus SLA audit: real isolated Nginx confirms strict auth_request blocks healthy upstream on OSA503/timeout/refused. Separate availability-first template passes fixture auth/range/query/HEAD/POST checks with zero OSA calls. Fresh-source25 automated checks pass. No production change/commit/push; SLA P0 upstream cold-miss dependency and broader failure matrix remain open.",
+  "next_priority": "Prioritize docs/NEXUS-SLA-CHECKLIST.md P0: actual test Nexus warm/cold OSA outage/network/PG/feed fault matrix, availability-first async observation and independent remote upstream path. Preserve corporate Nexus. Commit/push only after relevant gates pass; user authorized repo prince174/osa.",
+  "known_issues": [
+    {
+      "id": "repository-cold-504",
+      "status": "mitigated_root_cause_unconfirmed",
+      "evidence": "ingress-runs/android-aar-20261121-a/repository-first-failure.json",
+      "detail": "Bounded read-only profiles2.76-5.01s: about176k shared reads/query, no temp spill, JIT33-53ms, estimated1 vs actual255 result rows. Session I/O timings gathered/restored; physical-device cause of historical504 remains unconfirmed.",
+      "mitigation_evidence": "ingress-runs/repository-resilience-20261121-a/REPORT-RU.md",
+      "load_evidence": "ingress-runs/repository-load-20261121-a/REPORT-RU.md",
+      "observed_response_seconds": [
+        3.89,
+        0.001,
+        16.697
+      ],
+      "profile_evidence": "ingress-runs/repository-profile-io-20261121-a/REPORT-RU.md",
+      "prototype_evidence": "ingress-runs/repository-projection-20261121-a/REPORT-RU.md",
+      "prototype_migration_evidence": "ingress-runs/projection-migration-wal-20261121-a/REPORT-RU.md"
+    },
+    {
+      "id": "jvm-viewer-timeout",
+      "status": "observed_root_cause_unconfirmed",
+      "evidence": "ingress-runs/jvm-linked-nexus-20261121-a/browser.log",
+      "detail": "First GUI run timed out without expression/DOM; enhanced failure diagnostics, complete rerun b passed. No confirmed browser/product root cause."
+    }
+  ],
+  "candidate": {
+    "name": "narrow-event-projection",
+    "state": "local_atomic_readiness_verified_not_deployed",
+    "evidence": "ingress-runs/repository-projection-20261121-a/REPORT-RU.md",
+    "migration_wal_evidence": "ingress-runs/projection-migration-wal-20261121-a/REPORT-RU.md",
+    "remaining_gates": [
+      "live-size backfill and disk capacity",
+      "application startup integration and real rolling switch/rollback",
+      "real Nginx/Nexus load, drain rate and queue/WAL headroom"
+    ],
+    "writecost_evidence": "ingress-runs/projection-writecost-20261121-a/REPORT-RU.md",
+    "writecost_tradeoff": {
+      "insert_time_percent": 56.36,
+      "insert_database_wal_percent": 29.7,
+      "phase_update_time_percent": 9.24,
+      "phase_projection_row_rewrites": 0,
+      "production_slo_established": false
+    },
+    "readiness_evidence": "ingress-runs/projection-readiness-20261121-a/REPORT-RU.md"
+  }
+}

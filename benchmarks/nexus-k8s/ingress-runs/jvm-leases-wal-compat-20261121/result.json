@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "full_wal_reopened": true,
+  "disabled_gate_preserves_jobs": true,
+  "pg_backend_loss_before_commit_recovered": true,
+  "lost_commit_ack_replay_without_duplicates": true,
+  "cache_hits_link_trusted_receipts_without_http": true,
+  "conflicting_historical_receipt_refused": true,
+  "inventory_rows": 1,
+  "snapshot_rows": 3,
+  "link_rows": 2,
+  "wal_pending": 0,
+  "scope": "Own PG + local HTTP/synthetic ingress envelopes; no live queue, Nexus or real receipts"
+}

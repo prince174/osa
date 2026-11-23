@@ -1,0 +1,6 @@
+{
+  "image": "osa-proxy:ingress-digest-v24",
+  "expected_failure_observed": true,
+  "assertion": "Trivy FilePath lost",
+  "exit_code": 1
+}

@@ -1,0 +1,27 @@
+{
+  "pass": true,
+  "standard_nuget_cli": true,
+  "signature": {
+    "Publisher": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+    "Thumbprint": "8F985BE8FD256085C90A95D3C74580511A1DB975",
+    "Status": "Valid"
+  },
+  "tool_sha256": "92dbed160ddee0f64b901e907439e021211b428e57c089ecc12fc38dcc4bd9a5",
+  "source": "https://dist.nuget.org/win-x86-commandline/v6.14.0/nuget.exe",
+  "sha256": "e177f7459ac9a26021de3699ac40095f7a0f98ea30195f320c1f58de1d03c385",
+  "database_rows": [
+    {
+      "id": "7631bb72-8111-c52a-c263-81b19c6b077c",
+      "kind": "nuget",
+      "subject": "newtonsoft.json",
+      "version": "12.0.1",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3420,
+      "state": "done"
+    }
+  ],
+  "stdout": "Feeds used:\n  http://127.0.0.1:18592/repository/osa-cross-nuget/index.json\n\n  GET http://127.0.0.1:18592/repository/osa-cross-nuget/v3/registration/5/newtonsoft.json/index.json\n  OK http://127.0.0.1:18592/repository/osa-cross-nuget/v3/registration/5/newtonsoft.json/index.json 1640ms\nResolved actions to install package 'Newtonsoft.Json.12.0.1'\nRetrieving package 'Newtonsoft.Json 12.0.1' from 'test-nexus'.\n  GET http://127.0.0.1:18592/repository/osa-cross-nuget/v3/content/0/newtonsoft.json/12.0.1/newtonsoft.json.12.0.1.nupkg\n  OK http://127.0.0.1:18592/repository/osa-cross-nuget/v3/content/0/newtonsoft.json/12.0.1/newtonsoft.json.12.0.1.nupkg 27ms\nAdding package 'Newtonsoft.Json.12.0.1' to folder 'C:\\Users\\prince74\\AppData\\Local\\Temp\\osa-nuget-cli-test-uiv5tvfa\\packages'\nAdded package 'Newtonsoft.Json.12.0.1' to folder 'C:\\Users\\prince74\\AppData\\Local\\Temp\\osa-nuget-cli-test-uiv5tvfa\\packages'\nSuccessfully installed 'Newtonsoft.Json 12.0.1' to C:\\Users\\prince74\\AppData\\Local\\Temp\\osa-nuget-cli-test-uiv5tvfa\\packages\nExecuting nuget actions took 1.95 sec\n",
+  "scope": "Temporary config/output/cache; no project modified, no build/run; dependency resolution disabled for this one-package download"
+}

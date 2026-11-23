@@ -1,0 +1,52 @@
+{
+  "pass": true,
+  "unknown": {
+    "id": "4e51bccc-7c98-1659-d1c9-304b97ae8bac",
+    "uri": "/repository/osa-cross-composer/symfony/process/legacy.zip/b84501ad50adb72a94fb460a5b5c91f693e99c9b?osa_run=composer-import-20261121-a&osa_attempt=2",
+    "subject": "",
+    "version": "",
+    "resolved": false,
+    "error": "composer_binding_missing",
+    "sha256": "8ef3785b9d30b6dadcf9f95c70b006db745e45e65efefb48ae8c508ce431956a",
+    "bytes": 30788,
+    "download_status": 200,
+    "public_version": "4.4.2",
+    "scan_created": false
+  },
+  "kind": "composer",
+  "subject": "symfony/process",
+  "version": "4.4.1",
+  "repository": "osa-cross-composer",
+  "repository_created": false,
+  "scan_id": 3521,
+  "findings": 2,
+  "inventory_count": 1,
+  "ecosystem_packages": [
+    {
+      "name": "symfony/process",
+      "purl": "pkg:composer/symfony/process@4.4.1",
+      "type": "composer",
+      "version": "4.4.1"
+    }
+  ],
+  "purl_type": "composer",
+  "registrations": 2,
+  "receipts": [
+    {
+      "id": "0ef13ef0-487d-eb95-69d2-dbdd932ea7f0",
+      "bytes": 30788,
+      "sha256": "bf1bf43fa7b9c0c8d3c92132607caf68529a484934ca6c01a555535b8f88e24d"
+    },
+    {
+      "id": "1afabacb-9ef9-62fe-554d-5e21cb4c465f",
+      "bytes": 30788,
+      "sha256": "bf1bf43fa7b9c0c8d3c92132607caf68529a484934ca6c01a555535b8f88e24d"
+    }
+  ],
+  "osv_cache": {
+    "fresh": true,
+    "advisories": 2
+  },
+  "standard_composer_client": false,
+  "protocol": "Approved Packagist metadata to GitHub codeload commit path; Nexus raw proxy; no PHP library code executed"
+}

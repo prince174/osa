@@ -1,0 +1,51 @@
+{
+  "pass": true,
+  "retention_form_saved": true,
+  "original_restored": true,
+  "registration_panel": true,
+  "image_days": 30,
+  "reports_verified": [
+    {
+      "id": 3,
+      "subject": "@types/semver",
+      "findings": 0,
+      "counts": {
+        "finding_records": 0,
+        "unique_component_advisories": 0,
+        "distinct_advisory_ids": 0,
+        "inventory_records": 1,
+        "unique_components": 1,
+        "findings_without_target": 0,
+        "inventory_without_target": 1
+      }
+    },
+    {
+      "id": 2,
+      "subject": "lodash",
+      "findings": 4,
+      "counts": {
+        "finding_records": 4,
+        "unique_component_advisories": 4,
+        "distinct_advisory_ids": 4,
+        "inventory_records": 1,
+        "unique_components": 1,
+        "findings_without_target": 4,
+        "inventory_without_target": 1
+      }
+    },
+    {
+      "id": 1,
+      "subject": "org.apache.commons:commons-lang3",
+      "findings": 1,
+      "counts": {
+        "finding_records": 1,
+        "unique_component_advisories": 1,
+        "distinct_advisory_ids": 1,
+        "inventory_records": 1,
+        "unique_components": 1,
+        "findings_without_target": 1,
+        "inventory_without_target": 1
+      }
+    }
+  ]
+}

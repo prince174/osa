@@ -1,0 +1,3 @@
+[{"id":1,"date":"2026-11-17T18:32:11.230661+00:00","previous":1,"target":2,"waiting":4,"active":0}, 
+ {"id":2,"date":"2026-11-17T18:32:13.283401+00:00","previous":2,"target":4,"waiting":4,"active":2}, 
+ {"id":3,"date":"2026-11-17T18:33:05.53168+00:00","previous":4,"target":1,"waiting":0,"active":0}]

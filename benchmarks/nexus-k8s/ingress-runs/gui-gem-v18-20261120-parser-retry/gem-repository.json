@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "repository": {
+    "type": "Ruby",
+    "subtype": "RubyGems · universal .gem",
+    "kind": "gem",
+    "name": "osa-cross-gem",
+    "upstream": "https://rubygems.org",
+    "downloads": 6,
+    "last": "2026-11-20T14:24:14.904987+00:00",
+    "paths": [
+      "/repository/osa-cross-gem/"
+    ],
+    "origins": [
+      "observed"
+    ],
+    "path": "/repository/osa-cross-gem/"
+  }
+}

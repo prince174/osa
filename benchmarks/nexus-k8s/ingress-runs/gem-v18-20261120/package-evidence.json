@@ -1,0 +1,38 @@
+{
+  "pass": true,
+  "kind": "gem",
+  "subject": "rack",
+  "version": "2.2.3",
+  "repository_created": false,
+  "scan_id": 3399,
+  "findings": 35,
+  "inventory_count": 1,
+  "ecosystem_packages": [
+    {
+      "name": "rack",
+      "purl": "pkg:gem/rack@2.2.3",
+      "type": "gem",
+      "version": "2.2.3"
+    }
+  ],
+  "purl_type": "gem",
+  "registrations": 2,
+  "receipts": [
+    {
+      "id": "95d8656b-1b7d-16c4-75a6-96c0a64b3249",
+      "bytes": 151040,
+      "sha256": "2638e7eb6689a5725c7e16f30cc4aa4e31694dc3ca30d790952526781bd0bb44"
+    },
+    {
+      "id": "37755da6-6b58-7b31-628c-1546f7acf8b5",
+      "bytes": 151040,
+      "sha256": "2638e7eb6689a5725c7e16f30cc4aa4e31694dc3ca30d790952526781bd0bb44"
+    }
+  ],
+  "osv_cache": {
+    "fresh": true,
+    "advisories": 35
+  },
+  "standard_gem_client": false,
+  "protocol": "Universal RubyGems, public SHA-256 comparison; no module code executed"
+}

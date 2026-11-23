@@ -1,0 +1,5 @@
+{
+  "ephemeral_port_range": "32768\t60999",
+  "time_wait_to_admin": 0,
+  "established_to_admin": 0
+}

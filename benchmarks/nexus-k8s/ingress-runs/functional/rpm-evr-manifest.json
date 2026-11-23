@@ -1,0 +1,8 @@
+{
+  "name": "library/almalinux",
+  "tag": "9",
+  "digest": "sha256:1a53e1f464e0c45e33fa151792506425d07daed052ede38b106a3926f1a73019",
+  "platform": "linux/amd64",
+  "compressed_layers_bytes": 71694146,
+  "layers": 1
+}

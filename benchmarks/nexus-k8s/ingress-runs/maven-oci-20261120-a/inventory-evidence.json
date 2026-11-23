@@ -1,0 +1,722 @@
+{
+  "pass": true,
+  "subject": "library/maven",
+  "digest": "sha256:5e36366bc7926a1265fe1c61d701eda9befc4e4ea7b72b0e9a80733d2e30463a",
+  "scan_id": 3465,
+  "purl_type": "maven",
+  "inventory_count": 139,
+  "ecosystem_packages": [
+    {
+      "name": "aopalliance:aopalliance",
+      "purl": "pkg:maven/aopalliance/aopalliance@1.0",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.0"
+    },
+    {
+      "name": "com.google.guava:failureaccess",
+      "purl": "pkg:maven/com.google.guava/failureaccess@1.0.2",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.0.2"
+    },
+    {
+      "name": "com.google.guava:guava",
+      "purl": "pkg:maven/com.google.guava/guava@33.2.1-jre",
+      "type": "jar",
+      "target": "Java",
+      "version": "33.2.1-jre"
+    },
+    {
+      "name": "com.google.inject:guice",
+      "purl": "pkg:maven/com.google.inject/guice@5.1.0",
+      "type": "jar",
+      "target": "Java",
+      "version": "5.1.0"
+    },
+    {
+      "name": "commons-cli:commons-cli",
+      "purl": "pkg:maven/commons-cli/commons-cli@1.8.0",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.8.0"
+    },
+    {
+      "name": "commons-codec:commons-codec",
+      "purl": "pkg:maven/commons-codec/commons-codec@1.17.1",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.17.1"
+    },
+    {
+      "name": "javax.annotation:javax.annotation-api",
+      "purl": "pkg:maven/javax.annotation/javax.annotation-api@1.3.2",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.3.2"
+    },
+    {
+      "name": "javax.inject:javax.inject",
+      "purl": "pkg:maven/javax.inject/javax.inject@1",
+      "type": "jar",
+      "target": "Java",
+      "version": "1"
+    },
+    {
+      "name": "org.apache.httpcomponents:httpclient",
+      "purl": "pkg:maven/org.apache.httpcomponents/httpclient@4.5.14",
+      "type": "jar",
+      "target": "Java",
+      "version": "4.5.14"
+    },
+    {
+      "name": "org.apache.httpcomponents:httpcore",
+      "purl": "pkg:maven/org.apache.httpcomponents/httpcore@4.4.16",
+      "type": "jar",
+      "target": "Java",
+      "version": "4.4.16"
+    },
+    {
+      "name": "org.apache.maven.resolver:maven-resolver-api",
+      "purl": "pkg:maven/org.apache.maven.resolver/maven-resolver-api@1.9.22",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.9.22"
+    },
+    {
+      "name": "org.apache.maven.resolver:maven-resolver-connector-basic",
+      "purl": "pkg:maven/org.apache.maven.resolver/maven-resolver-connector-basic@1.9.22",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.9.22"
+    },
+    {
+      "name": "org.apache.maven.resolver:maven-resolver-impl",
+      "purl": "pkg:maven/org.apache.maven.resolver/maven-resolver-impl@1.9.22",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.9.22"
+    },
+    {
+      "name": "org.apache.maven.resolver:maven-resolver-named-locks",
+      "purl": "pkg:maven/org.apache.maven.resolver/maven-resolver-named-locks@1.9.22",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.9.22"
+    },
+    {
+      "name": "org.apache.maven.resolver:maven-resolver-spi",
+      "purl": "pkg:maven/org.apache.maven.resolver/maven-resolver-spi@1.9.22",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.9.22"
+    },
+    {
+      "name": "org.apache.maven.resolver:maven-resolver-transport-file",
+      "purl": "pkg:maven/org.apache.maven.resolver/maven-resolver-transport-file@1.9.22",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.9.22"
+    },
+    {
+      "name": "org.apache.maven.resolver:maven-resolver-transport-http",
+      "purl": "pkg:maven/org.apache.maven.resolver/maven-resolver-transport-http@1.9.22",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.9.22"
+    },
+    {
+      "name": "org.apache.maven.resolver:maven-resolver-transport-wagon",
+      "purl": "pkg:maven/org.apache.maven.resolver/maven-resolver-transport-wagon@1.9.22",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.9.22"
+    },
+    {
+      "name": "org.apache.maven.resolver:maven-resolver-util",
+      "purl": "pkg:maven/org.apache.maven.resolver/maven-resolver-util@1.9.22",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.9.22"
+    },
+    {
+      "name": "org.apache.maven.shared:maven-shared-utils",
+      "purl": "pkg:maven/org.apache.maven.shared/maven-shared-utils@3.4.2",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.4.2"
+    },
+    {
+      "name": "org.apache.maven.wagon:wagon-file",
+      "purl": "pkg:maven/org.apache.maven.wagon/wagon-file@3.5.3",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.5.3"
+    },
+    {
+      "name": "org.apache.maven.wagon:wagon-http",
+      "purl": "pkg:maven/org.apache.maven.wagon/wagon-http@3.5.3",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.5.3"
+    },
+    {
+      "name": "org.apache.maven.wagon:wagon-http-shared",
+      "purl": "pkg:maven/org.apache.maven.wagon/wagon-http-shared@3.5.3",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.5.3"
+    },
+    {
+      "name": "org.apache.maven.wagon:wagon-provider-api",
+      "purl": "pkg:maven/org.apache.maven.wagon/wagon-provider-api@3.5.3",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.5.3"
+    },
+    {
+      "name": "org.apache.maven:maven-artifact",
+      "purl": "pkg:maven/org.apache.maven/maven-artifact@3.9.9",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.9.9"
+    },
+    {
+      "name": "org.apache.maven:maven-builder-support",
+      "purl": "pkg:maven/org.apache.maven/maven-builder-support@3.9.9",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.9.9"
+    },
+    {
+      "name": "org.apache.maven:maven-compat",
+      "purl": "pkg:maven/org.apache.maven/maven-compat@3.9.9",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.9.9"
+    },
+    {
+      "name": "org.apache.maven:maven-core",
+      "purl": "pkg:maven/org.apache.maven/maven-core@3.9.9",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.9.9"
+    },
+    {
+      "name": "org.apache.maven:maven-embedder",
+      "purl": "pkg:maven/org.apache.maven/maven-embedder@3.9.9",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.9.9"
+    },
+    {
+      "name": "org.apache.maven:maven-model",
+      "purl": "pkg:maven/org.apache.maven/maven-model@3.9.9",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.9.9"
+    },
+    {
+      "name": "org.apache.maven:maven-model-builder",
+      "purl": "pkg:maven/org.apache.maven/maven-model-builder@3.9.9",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.9.9"
+    },
+    {
+      "name": "org.apache.maven:maven-plugin-api",
+      "purl": "pkg:maven/org.apache.maven/maven-plugin-api@3.9.9",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.9.9"
+    },
+    {
+      "name": "org.apache.maven:maven-repository-metadata",
+      "purl": "pkg:maven/org.apache.maven/maven-repository-metadata@3.9.9",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.9.9"
+    },
+    {
+      "name": "org.apache.maven:maven-resolver-provider",
+      "purl": "pkg:maven/org.apache.maven/maven-resolver-provider@3.9.9",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.9.9"
+    },
+    {
+      "name": "org.apache.maven:maven-settings",
+      "purl": "pkg:maven/org.apache.maven/maven-settings@3.9.9",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.9.9"
+    },
+    {
+      "name": "org.apache.maven:maven-settings-builder",
+      "purl": "pkg:maven/org.apache.maven/maven-settings-builder@3.9.9",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.9.9"
+    },
+    {
+      "name": "org.apache.maven:maven-slf4j-provider",
+      "purl": "pkg:maven/org.apache.maven/maven-slf4j-provider@3.9.9",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.9.9"
+    },
+    {
+      "name": "org.codehaus.plexus:plexus-cipher",
+      "purl": "pkg:maven/org.codehaus.plexus/plexus-cipher@2.0",
+      "type": "jar",
+      "target": "Java",
+      "version": "2.0"
+    },
+    {
+      "name": "org.codehaus.plexus:plexus-classworlds",
+      "purl": "pkg:maven/org.codehaus.plexus/plexus-classworlds@2.8.0",
+      "type": "jar",
+      "target": "Java",
+      "version": "2.8.0"
+    },
+    {
+      "name": "org.codehaus.plexus:plexus-component-annotations",
+      "purl": "pkg:maven/org.codehaus.plexus/plexus-component-annotations@2.1.0",
+      "type": "jar",
+      "target": "Java",
+      "version": "2.1.0"
+    },
+    {
+      "name": "org.codehaus.plexus:plexus-interpolation",
+      "purl": "pkg:maven/org.codehaus.plexus/plexus-interpolation@1.27",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.27"
+    },
+    {
+      "name": "org.codehaus.plexus:plexus-sec-dispatcher",
+      "purl": "pkg:maven/org.codehaus.plexus/plexus-sec-dispatcher@2.0",
+      "type": "jar",
+      "target": "Java",
+      "version": "2.0"
+    },
+    {
+      "name": "org.codehaus.plexus:plexus-utils",
+      "purl": "pkg:maven/org.codehaus.plexus/plexus-utils@3.5.1",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.5.1"
+    },
+    {
+      "name": "org.codehaus.plexus:plexus-xml",
+      "purl": "pkg:maven/org.codehaus.plexus/plexus-xml@3.0.1",
+      "type": "jar",
+      "target": "Java",
+      "version": "3.0.1"
+    },
+    {
+      "name": "org.eclipse.sisu:org.eclipse.sisu.inject",
+      "purl": "pkg:maven/org.eclipse.sisu/org.eclipse.sisu.inject@0.9.0.M3",
+      "type": "jar",
+      "target": "Java",
+      "version": "0.9.0.M3"
+    },
+    {
+      "name": "org.eclipse.sisu:org.eclipse.sisu.plexus",
+      "purl": "pkg:maven/org.eclipse.sisu/org.eclipse.sisu.plexus@0.9.0.M3",
+      "type": "jar",
+      "target": "Java",
+      "version": "0.9.0.M3"
+    },
+    {
+      "name": "org.fusesource.jansi:jansi",
+      "purl": "pkg:maven/org.fusesource.jansi/jansi@2.4.1",
+      "type": "jar",
+      "target": "Java",
+      "version": "2.4.1"
+    },
+    {
+      "name": "org.slf4j:jcl-over-slf4j",
+      "purl": "pkg:maven/org.slf4j/jcl-over-slf4j@1.7.36",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.7.36"
+    },
+    {
+      "name": "org.slf4j:slf4j-api",
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.7.36",
+      "type": "jar",
+      "target": "Java",
+      "version": "1.7.36"
+    }
+  ],
+  "ecosystem_package_occurrences": 49,
+  "unique_ecosystem_purls": 49,
+  "distinct_ecosystem_targets": 1,
+  "report_counts": {
+    "finding_records": 292,
+    "unique_component_advisories": 292,
+    "distinct_advisory_ids": 155,
+    "inventory_records": 139,
+    "unique_components": 139,
+    "findings_without_target": 0,
+    "inventory_without_target": 0
+  },
+  "osv_purl_cache": [
+    {
+      "package": "pkg:maven/aopalliance/aopalliance@1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.729453+00"
+    },
+    {
+      "package": "pkg:maven/com.google.guava/failureaccess@1.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.74253+00"
+    },
+    {
+      "package": "pkg:maven/com.google.guava/guava@33.2.1-jre",
+      "advisories": 1,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.746286+00"
+    },
+    {
+      "package": "pkg:maven/com.google.inject/guice@5.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.756776+00"
+    },
+    {
+      "package": "pkg:maven/commons-cli/commons-cli@1.8.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.783289+00"
+    },
+    {
+      "package": "pkg:maven/commons-codec/commons-codec@1.17.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.786133+00"
+    },
+    {
+      "package": "pkg:maven/javax.annotation/javax.annotation-api@1.3.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.793821+00"
+    },
+    {
+      "package": "pkg:maven/javax.inject/javax.inject@1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.805749+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.httpcomponents/httpclient@4.5.14",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.815516+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.httpcomponents/httpcore@4.4.16",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.823992+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven.resolver/maven-resolver-api@1.9.22",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.826632+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven.resolver/maven-resolver-connector-basic@1.9.22",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.83443+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven.resolver/maven-resolver-impl@1.9.22",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.8449+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven.resolver/maven-resolver-named-locks@1.9.22",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.853138+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven.resolver/maven-resolver-spi@1.9.22",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.856117+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven.resolver/maven-resolver-transport-file@1.9.22",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.863253+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven.resolver/maven-resolver-transport-http@1.9.22",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.866009+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven.resolver/maven-resolver-transport-wagon@1.9.22",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.890978+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven.resolver/maven-resolver-util@1.9.22",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.899275+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven.shared/maven-shared-utils@3.4.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.907046+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven.wagon/wagon-file@3.5.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.918748+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven.wagon/wagon-http@3.5.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.921257+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven.wagon/wagon-http-shared@3.5.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.951962+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven.wagon/wagon-provider-api@3.5.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.960438+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven/maven-artifact@3.9.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.972036+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven/maven-builder-support@3.9.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.981285+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven/maven-compat@3.9.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:41.99866+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven/maven-core@3.9.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.007257+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven/maven-embedder@3.9.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.010708+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven/maven-model@3.9.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.027948+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven/maven-model-builder@3.9.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.032259+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven/maven-plugin-api@3.9.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.03959+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven/maven-repository-metadata@3.9.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.048348+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven/maven-resolver-provider@3.9.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.051906+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven/maven-settings@3.9.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.070774+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven/maven-settings-builder@3.9.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.097465+00"
+    },
+    {
+      "package": "pkg:maven/org.apache.maven/maven-slf4j-provider@3.9.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.100112+00"
+    },
+    {
+      "package": "pkg:maven/org.codehaus.plexus/plexus-cipher@2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.108927+00"
+    },
+    {
+      "package": "pkg:maven/org.codehaus.plexus/plexus-classworlds@2.8.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.111895+00"
+    },
+    {
+      "package": "pkg:maven/org.codehaus.plexus/plexus-component-annotations@2.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.119642+00"
+    },
+    {
+      "package": "pkg:maven/org.codehaus.plexus/plexus-interpolation@1.27",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.127167+00"
+    },
+    {
+      "package": "pkg:maven/org.codehaus.plexus/plexus-sec-dispatcher@2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.141909+00"
+    },
+    {
+      "package": "pkg:maven/org.codehaus.plexus/plexus-utils@3.5.1",
+      "advisories": 1,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.15785+00"
+    },
+    {
+      "package": "pkg:maven/org.codehaus.plexus/plexus-xml@3.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.160509+00"
+    },
+    {
+      "package": "pkg:maven/org.eclipse.sisu/org.eclipse.sisu.inject@0.9.0.M3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.170387+00"
+    },
+    {
+      "package": "pkg:maven/org.eclipse.sisu/org.eclipse.sisu.plexus@0.9.0.M3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.181089+00"
+    },
+    {
+      "package": "pkg:maven/org.fusesource.jansi/jansi@2.4.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.203237+00"
+    },
+    {
+      "package": "pkg:maven/org.slf4j/jcl-over-slf4j@1.7.36",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.217757+00"
+    },
+    {
+      "package": "pkg:maven/org.slf4j/slf4j-api@1.7.36",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:53:42.221796+00"
+    }
+  ],
+  "public_osv_batch": true,
+  "physical_scans": 1,
+  "findings": 292,
+  "saved_result": {
+    "result_id": "53c8a964-2f27-489b-b6e4-ac12be96f183",
+    "scanned_at": "2026-11-20 18:53:42.258487+00"
+  },
+  "policy_events_linked_to_result": 1,
+  "policy_events_with_inline_snapshot": 1,
+  "distinct_advisory_ids": 155,
+  "unique_component_advisories": 292,
+  "malware_findings": 0
+}

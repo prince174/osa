@@ -1,0 +1,48 @@
+{
+  "pass": true,
+  "kind": "maven",
+  "subject": "org.apache.wicket:wicket-examples",
+  "version": "9.18.0",
+  "repository": "osa-cross-maven",
+  "scan_id": 3604,
+  "findings": 0,
+  "inventory_count": 1,
+  "ecosystem_packages": [
+    {
+      "purl": "pkg:maven/org.apache.wicket/wicket-examples@9.18.0"
+    }
+  ],
+  "receipts": [
+    {
+      "id": "a912a989-323c-e8fa-b379-f297ceac8e0a",
+      "kind": "maven",
+      "repository": "osa-cross-maven",
+      "subject": "org.apache.wicket:wicket-examples",
+      "version": "9.18.0",
+      "wave": 0,
+      "bytes": 32322443,
+      "sha1": "afd2f4ccb53792d8c9f32e65e3d97c31b5591fd7",
+      "format": "Java WAR",
+      "sha256": "74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35",
+      "scan_id": 3604,
+      "findings": 0,
+      "gui_link": "/#report-3604"
+    },
+    {
+      "id": "bfd1b9b8-55d1-f1b5-452d-10aa198daf5a",
+      "kind": "maven",
+      "repository": "osa-cross-maven",
+      "subject": "org.apache.wicket:wicket-examples",
+      "version": "9.18.0",
+      "wave": 1,
+      "bytes": 32322443,
+      "sha1": "afd2f4ccb53792d8c9f32e65e3d97c31b5591fd7",
+      "format": "Java WAR",
+      "sha256": "74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35",
+      "scan_id": 3604,
+      "findings": 0,
+      "gui_link": "/#report-3604"
+    }
+  ],
+  "purl_type": "maven"
+}

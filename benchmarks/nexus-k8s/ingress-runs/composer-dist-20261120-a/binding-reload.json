@@ -1,0 +1,6 @@
+{
+  "pass": true,
+  "pod": "osa-proxy-5ddf6c87c9-r2x9x",
+  "bindings_checksum_annotation": "1baff97a91b52203b195f9f698fd40cdb7e0bb6c527000f9196d240d15bc1286",
+  "same_image_config_reload_accepted": true
+}

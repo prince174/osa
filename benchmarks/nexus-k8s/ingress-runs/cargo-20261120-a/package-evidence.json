@@ -1,0 +1,42 @@
+{
+  "pass": true,
+  "kind": "cargo",
+  "subject": "time",
+  "version": "0.1.44",
+  "repository": "osa-cross-cargo",
+  "repositories_created": [
+    "osa-cross-cargo-index",
+    "osa-cross-cargo"
+  ],
+  "scan_id": 3446,
+  "findings": 2,
+  "inventory_count": 1,
+  "ecosystem_packages": [
+    {
+      "name": "time",
+      "purl": "pkg:cargo/time@0.1.44",
+      "type": "cargo",
+      "version": "0.1.44"
+    }
+  ],
+  "purl_type": "cargo",
+  "registrations": 2,
+  "receipts": [
+    {
+      "id": "74fc2fab-c0ff-6fe9-f11a-8fea0f09eaba",
+      "bytes": 28885,
+      "sha256": "6db9e6914ab8b1ae1c260a4ae7a49b6c5611b40328a735b21862567685e73255"
+    },
+    {
+      "id": "926babb3-de8f-3444-dd9b-c8d04a02a212",
+      "bytes": 28885,
+      "sha256": "6db9e6914ab8b1ae1c260a4ae7a49b6c5611b40328a735b21862567685e73255"
+    }
+  ],
+  "osv_cache": {
+    "fresh": true,
+    "advisories": 2
+  },
+  "standard_cargo_client": false,
+  "protocol": "Cargo sparse index + two Nexus raw proxies; SHA-256 equals index and public CDN; no crate code executed"
+}

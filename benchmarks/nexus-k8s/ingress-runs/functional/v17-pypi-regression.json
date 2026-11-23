@@ -1,0 +1,1 @@
+{"pass": true, "coordinates_and_negative_cases": true, "idempotent_migration": true, "durable_uuid_replay": true, "pypi_inventory": true, "vulnerability_and_malware": true, "fresh_offline_cache": true, "stale_outage_rejected": true, "error_not_clean_report": true, "evidence_preserved": true}

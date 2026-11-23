@@ -1,0 +1,6 @@
+{
+  "image": "osa-proxy:ingress-digest-v26",
+  "expected_failure_observed": true,
+  "assertion": "OSV invoked without supported PURLs",
+  "exit_code": 1
+}

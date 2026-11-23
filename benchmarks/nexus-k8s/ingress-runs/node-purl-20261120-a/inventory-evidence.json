@@ -1,0 +1,2815 @@
+{
+  "pass": true,
+  "subject": "library/node",
+  "digest": "sha256:37a5a350292926f98d48de9af160b0a3f7fcb141566117ee452742739500a5bd",
+  "scan_id": 3387,
+  "purl_type": "npm",
+  "inventory_count": 221,
+  "ecosystem_packages": [
+    {
+      "name": "@isaacs/cliui",
+      "purl": "pkg:npm/%40isaacs/cliui@8.0.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "8.0.2"
+    },
+    {
+      "name": "@isaacs/string-locale-compare",
+      "purl": "pkg:npm/%40isaacs/string-locale-compare@1.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.1.0"
+    },
+    {
+      "name": "@npmcli/agent",
+      "purl": "pkg:npm/%40npmcli/agent@2.2.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.2.2"
+    },
+    {
+      "name": "@npmcli/arborist",
+      "purl": "pkg:npm/%40npmcli/arborist@7.5.4",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.5.4"
+    },
+    {
+      "name": "@npmcli/config",
+      "purl": "pkg:npm/%40npmcli/config@8.3.4",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "8.3.4"
+    },
+    {
+      "name": "@npmcli/fs",
+      "purl": "pkg:npm/%40npmcli/fs@3.1.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.1.1"
+    },
+    {
+      "name": "@npmcli/git",
+      "purl": "pkg:npm/%40npmcli/git@5.0.8",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "5.0.8"
+    },
+    {
+      "name": "@npmcli/installed-package-contents",
+      "purl": "pkg:npm/%40npmcli/installed-package-contents@2.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.1.0"
+    },
+    {
+      "name": "@npmcli/map-workspaces",
+      "purl": "pkg:npm/%40npmcli/map-workspaces@3.0.6",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.6"
+    },
+    {
+      "name": "@npmcli/metavuln-calculator",
+      "purl": "pkg:npm/%40npmcli/metavuln-calculator@7.1.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.1.1"
+    },
+    {
+      "name": "@npmcli/name-from-folder",
+      "purl": "pkg:npm/%40npmcli/name-from-folder@2.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.0"
+    },
+    {
+      "name": "@npmcli/node-gyp",
+      "purl": "pkg:npm/%40npmcli/node-gyp@3.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.0"
+    },
+    {
+      "name": "@npmcli/package-json",
+      "purl": "pkg:npm/%40npmcli/package-json@5.2.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "5.2.0"
+    },
+    {
+      "name": "@npmcli/promise-spawn",
+      "purl": "pkg:npm/%40npmcli/promise-spawn@7.0.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.0.2"
+    },
+    {
+      "name": "@npmcli/query",
+      "purl": "pkg:npm/%40npmcli/query@3.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.1.0"
+    },
+    {
+      "name": "@npmcli/redact",
+      "purl": "pkg:npm/%40npmcli/redact@2.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.1"
+    },
+    {
+      "name": "@npmcli/run-script",
+      "purl": "pkg:npm/%40npmcli/run-script@8.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "8.1.0"
+    },
+    {
+      "name": "@pkgjs/parseargs",
+      "purl": "pkg:npm/%40pkgjs/parseargs@0.11.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "0.11.0"
+    },
+    {
+      "name": "@sigstore/bundle",
+      "purl": "pkg:npm/%40sigstore/bundle@2.3.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.3.2"
+    },
+    {
+      "name": "@sigstore/core",
+      "purl": "pkg:npm/%40sigstore/core@1.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.1.0"
+    },
+    {
+      "name": "@sigstore/protobuf-specs",
+      "purl": "pkg:npm/%40sigstore/protobuf-specs@0.3.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "0.3.2"
+    },
+    {
+      "name": "@sigstore/sign",
+      "purl": "pkg:npm/%40sigstore/sign@2.3.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.3.2"
+    },
+    {
+      "name": "@sigstore/tuf",
+      "purl": "pkg:npm/%40sigstore/tuf@2.3.4",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.3.4"
+    },
+    {
+      "name": "@sigstore/verify",
+      "purl": "pkg:npm/%40sigstore/verify@1.2.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.2.1"
+    },
+    {
+      "name": "@tufjs/canonical-json",
+      "purl": "pkg:npm/%40tufjs/canonical-json@2.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.0"
+    },
+    {
+      "name": "@tufjs/models",
+      "purl": "pkg:npm/%40tufjs/models@2.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.1"
+    },
+    {
+      "name": "abbrev",
+      "purl": "pkg:npm/abbrev@2.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.0"
+    },
+    {
+      "name": "agent-base",
+      "purl": "pkg:npm/agent-base@7.1.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.1.1"
+    },
+    {
+      "name": "aggregate-error",
+      "purl": "pkg:npm/aggregate-error@3.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.1.0"
+    },
+    {
+      "name": "ansi-regex",
+      "purl": "pkg:npm/ansi-regex@5.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "5.0.1"
+    },
+    {
+      "name": "ansi-regex",
+      "purl": "pkg:npm/ansi-regex@6.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.0.1"
+    },
+    {
+      "name": "ansi-regex",
+      "purl": "pkg:npm/ansi-regex@6.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.0.1"
+    },
+    {
+      "name": "ansi-styles",
+      "purl": "pkg:npm/ansi-styles@4.3.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.3.0"
+    },
+    {
+      "name": "ansi-styles",
+      "purl": "pkg:npm/ansi-styles@6.2.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.2.1"
+    },
+    {
+      "name": "aproba",
+      "purl": "pkg:npm/aproba@2.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.0"
+    },
+    {
+      "name": "archy",
+      "purl": "pkg:npm/archy@1.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.0.0"
+    },
+    {
+      "name": "balanced-match",
+      "purl": "pkg:npm/balanced-match@1.0.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.0.2"
+    },
+    {
+      "name": "bin-links",
+      "purl": "pkg:npm/bin-links@4.0.4",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.0.4"
+    },
+    {
+      "name": "binary-extensions",
+      "purl": "pkg:npm/binary-extensions@2.3.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.3.0"
+    },
+    {
+      "name": "brace-expansion",
+      "purl": "pkg:npm/brace-expansion@2.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.1"
+    },
+    {
+      "name": "cacache",
+      "purl": "pkg:npm/cacache@18.0.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "18.0.3"
+    },
+    {
+      "name": "chalk",
+      "purl": "pkg:npm/chalk@5.3.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "5.3.0"
+    },
+    {
+      "name": "chownr",
+      "purl": "pkg:npm/chownr@2.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.0"
+    },
+    {
+      "name": "ci-info",
+      "purl": "pkg:npm/ci-info@4.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.0.0"
+    },
+    {
+      "name": "cidr-regex",
+      "purl": "pkg:npm/cidr-regex@4.1.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.1.1"
+    },
+    {
+      "name": "clean-stack",
+      "purl": "pkg:npm/clean-stack@2.2.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.2.0"
+    },
+    {
+      "name": "cli-columns",
+      "purl": "pkg:npm/cli-columns@4.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.0.0"
+    },
+    {
+      "name": "cmd-shim",
+      "purl": "pkg:npm/cmd-shim@6.0.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.0.3"
+    },
+    {
+      "name": "color-convert",
+      "purl": "pkg:npm/color-convert@2.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.1"
+    },
+    {
+      "name": "color-name",
+      "purl": "pkg:npm/color-name@1.1.4",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.1.4"
+    },
+    {
+      "name": "common-ancestor-path",
+      "purl": "pkg:npm/common-ancestor-path@1.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.0.1"
+    },
+    {
+      "name": "corepack",
+      "purl": "pkg:npm/corepack@0.31.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "0.31.0"
+    },
+    {
+      "name": "cross-spawn",
+      "purl": "pkg:npm/cross-spawn@7.0.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.0.3"
+    },
+    {
+      "name": "cssesc",
+      "purl": "pkg:npm/cssesc@3.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.0"
+    },
+    {
+      "name": "debug",
+      "purl": "pkg:npm/debug@4.3.5",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.3.5"
+    },
+    {
+      "name": "diff",
+      "purl": "pkg:npm/diff@5.2.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "5.2.0"
+    },
+    {
+      "name": "eastasianwidth",
+      "purl": "pkg:npm/eastasianwidth@0.2.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "0.2.0"
+    },
+    {
+      "name": "emoji-regex",
+      "purl": "pkg:npm/emoji-regex@8.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "8.0.0"
+    },
+    {
+      "name": "emoji-regex",
+      "purl": "pkg:npm/emoji-regex@9.2.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "9.2.2"
+    },
+    {
+      "name": "emoji-regex",
+      "purl": "pkg:npm/emoji-regex@9.2.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "9.2.2"
+    },
+    {
+      "name": "encoding",
+      "purl": "pkg:npm/encoding@0.1.13",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "0.1.13"
+    },
+    {
+      "name": "env-paths",
+      "purl": "pkg:npm/env-paths@2.2.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.2.1"
+    },
+    {
+      "name": "err-code",
+      "purl": "pkg:npm/err-code@2.0.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.3"
+    },
+    {
+      "name": "exponential-backoff",
+      "purl": "pkg:npm/exponential-backoff@3.1.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.1.1"
+    },
+    {
+      "name": "fastest-levenshtein",
+      "purl": "pkg:npm/fastest-levenshtein@1.0.16",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.0.16"
+    },
+    {
+      "name": "foreground-child",
+      "purl": "pkg:npm/foreground-child@3.2.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.2.1"
+    },
+    {
+      "name": "fs-minipass",
+      "purl": "pkg:npm/fs-minipass@2.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.1.0"
+    },
+    {
+      "name": "fs-minipass",
+      "purl": "pkg:npm/fs-minipass@3.0.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.3"
+    },
+    {
+      "name": "glob",
+      "purl": "pkg:npm/glob@10.4.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "10.4.2"
+    },
+    {
+      "name": "graceful-fs",
+      "purl": "pkg:npm/graceful-fs@4.2.11",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.2.11"
+    },
+    {
+      "name": "hosted-git-info",
+      "purl": "pkg:npm/hosted-git-info@7.0.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.0.2"
+    },
+    {
+      "name": "http-cache-semantics",
+      "purl": "pkg:npm/http-cache-semantics@4.1.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.1.1"
+    },
+    {
+      "name": "http-proxy-agent",
+      "purl": "pkg:npm/http-proxy-agent@7.0.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.0.2"
+    },
+    {
+      "name": "https-proxy-agent",
+      "purl": "pkg:npm/https-proxy-agent@7.0.5",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.0.5"
+    },
+    {
+      "name": "iconv-lite",
+      "purl": "pkg:npm/iconv-lite@0.6.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "0.6.3"
+    },
+    {
+      "name": "ignore-walk",
+      "purl": "pkg:npm/ignore-walk@6.0.5",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.0.5"
+    },
+    {
+      "name": "imurmurhash",
+      "purl": "pkg:npm/imurmurhash@0.1.4",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "0.1.4"
+    },
+    {
+      "name": "indent-string",
+      "purl": "pkg:npm/indent-string@4.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.0.0"
+    },
+    {
+      "name": "ini",
+      "purl": "pkg:npm/ini@4.1.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.1.3"
+    },
+    {
+      "name": "init-package-json",
+      "purl": "pkg:npm/init-package-json@6.0.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.0.3"
+    },
+    {
+      "name": "ip-address",
+      "purl": "pkg:npm/ip-address@9.0.5",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "9.0.5"
+    },
+    {
+      "name": "ip-regex",
+      "purl": "pkg:npm/ip-regex@5.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "5.0.0"
+    },
+    {
+      "name": "is-cidr",
+      "purl": "pkg:npm/is-cidr@5.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "5.1.0"
+    },
+    {
+      "name": "is-fullwidth-code-point",
+      "purl": "pkg:npm/is-fullwidth-code-point@3.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.0"
+    },
+    {
+      "name": "is-lambda",
+      "purl": "pkg:npm/is-lambda@1.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.0.1"
+    },
+    {
+      "name": "isexe",
+      "purl": "pkg:npm/isexe@2.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.0"
+    },
+    {
+      "name": "isexe",
+      "purl": "pkg:npm/isexe@3.1.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.1.1"
+    },
+    {
+      "name": "jackspeak",
+      "purl": "pkg:npm/jackspeak@3.4.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.4.0"
+    },
+    {
+      "name": "jsbn",
+      "purl": "pkg:npm/jsbn@1.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.1.0"
+    },
+    {
+      "name": "json-parse-even-better-errors",
+      "purl": "pkg:npm/json-parse-even-better-errors@3.0.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.2"
+    },
+    {
+      "name": "json-stringify-nice",
+      "purl": "pkg:npm/json-stringify-nice@1.1.4",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.1.4"
+    },
+    {
+      "name": "jsonparse",
+      "purl": "pkg:npm/jsonparse@1.3.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.3.1"
+    },
+    {
+      "name": "just-diff",
+      "purl": "pkg:npm/just-diff@6.0.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.0.2"
+    },
+    {
+      "name": "just-diff-apply",
+      "purl": "pkg:npm/just-diff-apply@5.5.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "5.5.0"
+    },
+    {
+      "name": "libnpmaccess",
+      "purl": "pkg:npm/libnpmaccess@8.0.6",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "8.0.6"
+    },
+    {
+      "name": "libnpmdiff",
+      "purl": "pkg:npm/libnpmdiff@6.1.4",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.1.4"
+    },
+    {
+      "name": "libnpmexec",
+      "purl": "pkg:npm/libnpmexec@8.1.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "8.1.3"
+    },
+    {
+      "name": "libnpmfund",
+      "purl": "pkg:npm/libnpmfund@5.0.12",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "5.0.12"
+    },
+    {
+      "name": "libnpmhook",
+      "purl": "pkg:npm/libnpmhook@10.0.5",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "10.0.5"
+    },
+    {
+      "name": "libnpmorg",
+      "purl": "pkg:npm/libnpmorg@6.0.6",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.0.6"
+    },
+    {
+      "name": "libnpmpack",
+      "purl": "pkg:npm/libnpmpack@7.0.4",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.0.4"
+    },
+    {
+      "name": "libnpmpublish",
+      "purl": "pkg:npm/libnpmpublish@9.0.9",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "9.0.9"
+    },
+    {
+      "name": "libnpmsearch",
+      "purl": "pkg:npm/libnpmsearch@7.0.6",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.0.6"
+    },
+    {
+      "name": "libnpmteam",
+      "purl": "pkg:npm/libnpmteam@6.0.5",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.0.5"
+    },
+    {
+      "name": "libnpmversion",
+      "purl": "pkg:npm/libnpmversion@6.0.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.0.3"
+    },
+    {
+      "name": "lru-cache",
+      "purl": "pkg:npm/lru-cache@10.2.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "10.2.2"
+    },
+    {
+      "name": "make-fetch-happen",
+      "purl": "pkg:npm/make-fetch-happen@13.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "13.0.1"
+    },
+    {
+      "name": "minimatch",
+      "purl": "pkg:npm/minimatch@9.0.5",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "9.0.5"
+    },
+    {
+      "name": "minipass",
+      "purl": "pkg:npm/minipass@3.3.6",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.3.6"
+    },
+    {
+      "name": "minipass",
+      "purl": "pkg:npm/minipass@3.3.6",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.3.6"
+    },
+    {
+      "name": "minipass",
+      "purl": "pkg:npm/minipass@3.3.6",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.3.6"
+    },
+    {
+      "name": "minipass",
+      "purl": "pkg:npm/minipass@3.3.6",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.3.6"
+    },
+    {
+      "name": "minipass",
+      "purl": "pkg:npm/minipass@3.3.6",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.3.6"
+    },
+    {
+      "name": "minipass",
+      "purl": "pkg:npm/minipass@5.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "5.0.0"
+    },
+    {
+      "name": "minipass",
+      "purl": "pkg:npm/minipass@7.1.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.1.2"
+    },
+    {
+      "name": "minipass-collect",
+      "purl": "pkg:npm/minipass-collect@2.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.1"
+    },
+    {
+      "name": "minipass-fetch",
+      "purl": "pkg:npm/minipass-fetch@3.0.5",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.5"
+    },
+    {
+      "name": "minipass-flush",
+      "purl": "pkg:npm/minipass-flush@1.0.5",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.0.5"
+    },
+    {
+      "name": "minipass-pipeline",
+      "purl": "pkg:npm/minipass-pipeline@1.2.4",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.2.4"
+    },
+    {
+      "name": "minipass-sized",
+      "purl": "pkg:npm/minipass-sized@1.0.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.0.3"
+    },
+    {
+      "name": "minizlib",
+      "purl": "pkg:npm/minizlib@2.1.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.1.2"
+    },
+    {
+      "name": "mkdirp",
+      "purl": "pkg:npm/mkdirp@1.0.4",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.0.4"
+    },
+    {
+      "name": "ms",
+      "purl": "pkg:npm/ms@2.1.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.1.2"
+    },
+    {
+      "name": "ms",
+      "purl": "pkg:npm/ms@2.1.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.1.3"
+    },
+    {
+      "name": "mute-stream",
+      "purl": "pkg:npm/mute-stream@1.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.0.0"
+    },
+    {
+      "name": "negotiator",
+      "purl": "pkg:npm/negotiator@0.6.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "0.6.3"
+    },
+    {
+      "name": "node-gyp",
+      "purl": "pkg:npm/node-gyp@10.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "10.1.0"
+    },
+    {
+      "name": "nopt",
+      "purl": "pkg:npm/nopt@7.2.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.2.1"
+    },
+    {
+      "name": "normalize-package-data",
+      "purl": "pkg:npm/normalize-package-data@6.0.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.0.2"
+    },
+    {
+      "name": "npm",
+      "purl": "pkg:npm/npm@10.8.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "10.8.2"
+    },
+    {
+      "name": "npm-audit-report",
+      "purl": "pkg:npm/npm-audit-report@5.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "5.0.0"
+    },
+    {
+      "name": "npm-bundled",
+      "purl": "pkg:npm/npm-bundled@3.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.1"
+    },
+    {
+      "name": "npm-install-checks",
+      "purl": "pkg:npm/npm-install-checks@6.3.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.3.0"
+    },
+    {
+      "name": "npm-normalize-package-bin",
+      "purl": "pkg:npm/npm-normalize-package-bin@3.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.1"
+    },
+    {
+      "name": "npm-package-arg",
+      "purl": "pkg:npm/npm-package-arg@11.0.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "11.0.2"
+    },
+    {
+      "name": "npm-packlist",
+      "purl": "pkg:npm/npm-packlist@8.0.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "8.0.2"
+    },
+    {
+      "name": "npm-pick-manifest",
+      "purl": "pkg:npm/npm-pick-manifest@9.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "9.1.0"
+    },
+    {
+      "name": "npm-profile",
+      "purl": "pkg:npm/npm-profile@10.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "10.0.0"
+    },
+    {
+      "name": "npm-registry-fetch",
+      "purl": "pkg:npm/npm-registry-fetch@17.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "17.1.0"
+    },
+    {
+      "name": "npm-user-validate",
+      "purl": "pkg:npm/npm-user-validate@2.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.1"
+    },
+    {
+      "name": "p-map",
+      "purl": "pkg:npm/p-map@4.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.0.0"
+    },
+    {
+      "name": "package-json-from-dist",
+      "purl": "pkg:npm/package-json-from-dist@1.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.0.0"
+    },
+    {
+      "name": "pacote",
+      "purl": "pkg:npm/pacote@18.0.6",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "18.0.6"
+    },
+    {
+      "name": "parse-conflict-json",
+      "purl": "pkg:npm/parse-conflict-json@3.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.1"
+    },
+    {
+      "name": "path-key",
+      "purl": "pkg:npm/path-key@3.1.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.1.1"
+    },
+    {
+      "name": "path-scurry",
+      "purl": "pkg:npm/path-scurry@1.11.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.11.1"
+    },
+    {
+      "name": "postcss-selector-parser",
+      "purl": "pkg:npm/postcss-selector-parser@6.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.1.0"
+    },
+    {
+      "name": "proc-log",
+      "purl": "pkg:npm/proc-log@3.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.0"
+    },
+    {
+      "name": "proc-log",
+      "purl": "pkg:npm/proc-log@4.2.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.2.0"
+    },
+    {
+      "name": "proggy",
+      "purl": "pkg:npm/proggy@2.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.0"
+    },
+    {
+      "name": "promise-all-reject-late",
+      "purl": "pkg:npm/promise-all-reject-late@1.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.0.1"
+    },
+    {
+      "name": "promise-call-limit",
+      "purl": "pkg:npm/promise-call-limit@3.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.1"
+    },
+    {
+      "name": "promise-inflight",
+      "purl": "pkg:npm/promise-inflight@1.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.0.1"
+    },
+    {
+      "name": "promise-retry",
+      "purl": "pkg:npm/promise-retry@2.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.1"
+    },
+    {
+      "name": "promzard",
+      "purl": "pkg:npm/promzard@1.0.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.0.2"
+    },
+    {
+      "name": "qrcode-terminal",
+      "purl": "pkg:npm/qrcode-terminal@0.12.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "0.12.0"
+    },
+    {
+      "name": "read",
+      "purl": "pkg:npm/read@3.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.1"
+    },
+    {
+      "name": "read-cmd-shim",
+      "purl": "pkg:npm/read-cmd-shim@4.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.0.0"
+    },
+    {
+      "name": "read-package-json-fast",
+      "purl": "pkg:npm/read-package-json-fast@3.0.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.2"
+    },
+    {
+      "name": "retry",
+      "purl": "pkg:npm/retry@0.12.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "0.12.0"
+    },
+    {
+      "name": "safer-buffer",
+      "purl": "pkg:npm/safer-buffer@2.1.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.1.2"
+    },
+    {
+      "name": "semver",
+      "purl": "pkg:npm/semver@7.6.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.6.2"
+    },
+    {
+      "name": "shebang-command",
+      "purl": "pkg:npm/shebang-command@2.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.0"
+    },
+    {
+      "name": "shebang-regex",
+      "purl": "pkg:npm/shebang-regex@3.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.0"
+    },
+    {
+      "name": "signal-exit",
+      "purl": "pkg:npm/signal-exit@4.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.1.0"
+    },
+    {
+      "name": "sigstore",
+      "purl": "pkg:npm/sigstore@2.3.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.3.1"
+    },
+    {
+      "name": "smart-buffer",
+      "purl": "pkg:npm/smart-buffer@4.2.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.2.0"
+    },
+    {
+      "name": "socks",
+      "purl": "pkg:npm/socks@2.8.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.8.3"
+    },
+    {
+      "name": "socks-proxy-agent",
+      "purl": "pkg:npm/socks-proxy-agent@8.0.4",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "8.0.4"
+    },
+    {
+      "name": "spdx-correct",
+      "purl": "pkg:npm/spdx-correct@3.2.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.2.0"
+    },
+    {
+      "name": "spdx-exceptions",
+      "purl": "pkg:npm/spdx-exceptions@2.5.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.5.0"
+    },
+    {
+      "name": "spdx-expression-parse",
+      "purl": "pkg:npm/spdx-expression-parse@3.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.1"
+    },
+    {
+      "name": "spdx-expression-parse",
+      "purl": "pkg:npm/spdx-expression-parse@3.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.1"
+    },
+    {
+      "name": "spdx-expression-parse",
+      "purl": "pkg:npm/spdx-expression-parse@4.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.0.0"
+    },
+    {
+      "name": "spdx-license-ids",
+      "purl": "pkg:npm/spdx-license-ids@3.0.18",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.18"
+    },
+    {
+      "name": "sprintf-js",
+      "purl": "pkg:npm/sprintf-js@1.1.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.1.3"
+    },
+    {
+      "name": "ssri",
+      "purl": "pkg:npm/ssri@10.0.6",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "10.0.6"
+    },
+    {
+      "name": "string-width",
+      "purl": "pkg:npm/string-width@4.2.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.2.3"
+    },
+    {
+      "name": "string-width",
+      "purl": "pkg:npm/string-width@4.2.3",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.2.3"
+    },
+    {
+      "name": "string-width",
+      "purl": "pkg:npm/string-width@5.1.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "5.1.2"
+    },
+    {
+      "name": "string-width",
+      "purl": "pkg:npm/string-width@5.1.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "5.1.2"
+    },
+    {
+      "name": "strip-ansi",
+      "purl": "pkg:npm/strip-ansi@6.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.0.1"
+    },
+    {
+      "name": "strip-ansi",
+      "purl": "pkg:npm/strip-ansi@6.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.0.1"
+    },
+    {
+      "name": "strip-ansi",
+      "purl": "pkg:npm/strip-ansi@7.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.1.0"
+    },
+    {
+      "name": "strip-ansi",
+      "purl": "pkg:npm/strip-ansi@7.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.1.0"
+    },
+    {
+      "name": "supports-color",
+      "purl": "pkg:npm/supports-color@9.4.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "9.4.0"
+    },
+    {
+      "name": "tar",
+      "purl": "pkg:npm/tar@6.2.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "6.2.1"
+    },
+    {
+      "name": "text-table",
+      "purl": "pkg:npm/text-table@0.2.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "0.2.0"
+    },
+    {
+      "name": "tiny-relative-date",
+      "purl": "pkg:npm/tiny-relative-date@1.3.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.3.0"
+    },
+    {
+      "name": "treeverse",
+      "purl": "pkg:npm/treeverse@3.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.0"
+    },
+    {
+      "name": "tuf-js",
+      "purl": "pkg:npm/tuf-js@2.2.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.2.1"
+    },
+    {
+      "name": "unique-filename",
+      "purl": "pkg:npm/unique-filename@3.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.0"
+    },
+    {
+      "name": "unique-slug",
+      "purl": "pkg:npm/unique-slug@4.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.0.0"
+    },
+    {
+      "name": "util-deprecate",
+      "purl": "pkg:npm/util-deprecate@1.0.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.0.2"
+    },
+    {
+      "name": "validate-npm-package-license",
+      "purl": "pkg:npm/validate-npm-package-license@3.0.4",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.4"
+    },
+    {
+      "name": "validate-npm-package-name",
+      "purl": "pkg:npm/validate-npm-package-name@5.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "5.0.1"
+    },
+    {
+      "name": "walk-up-path",
+      "purl": "pkg:npm/walk-up-path@3.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "3.0.1"
+    },
+    {
+      "name": "which",
+      "purl": "pkg:npm/which@2.0.2",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "2.0.2"
+    },
+    {
+      "name": "which",
+      "purl": "pkg:npm/which@4.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.0.0"
+    },
+    {
+      "name": "wrap-ansi",
+      "purl": "pkg:npm/wrap-ansi@7.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "7.0.0"
+    },
+    {
+      "name": "wrap-ansi",
+      "purl": "pkg:npm/wrap-ansi@8.1.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "8.1.0"
+    },
+    {
+      "name": "write-file-atomic",
+      "purl": "pkg:npm/write-file-atomic@5.0.1",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "5.0.1"
+    },
+    {
+      "name": "yallist",
+      "purl": "pkg:npm/yallist@4.0.0",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "4.0.0"
+    },
+    {
+      "name": "yarn",
+      "purl": "pkg:npm/yarn@1.22.22",
+      "type": "node-pkg",
+      "target": "Node.js",
+      "version": "1.22.22"
+    }
+  ],
+  "ecosystem_package_occurrences": 204,
+  "unique_ecosystem_purls": 193,
+  "distinct_ecosystem_targets": 1,
+  "report_counts": {
+    "finding_records": 139,
+    "unique_component_advisories": 139,
+    "distinct_advisory_ids": 90,
+    "inventory_records": 221,
+    "unique_components": 210,
+    "findings_without_target": 0,
+    "inventory_without_target": 0
+  },
+  "osv_purl_cache": [
+    {
+      "package": "pkg:npm/%40isaacs/cliui@8.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.442208+00"
+    },
+    {
+      "package": "pkg:npm/%40isaacs/string-locale-compare@1.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.451334+00"
+    },
+    {
+      "package": "pkg:npm/%40npmcli/agent@2.2.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.459583+00"
+    },
+    {
+      "package": "pkg:npm/%40npmcli/arborist@7.5.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.467498+00"
+    },
+    {
+      "package": "pkg:npm/%40npmcli/config@8.3.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.470997+00"
+    },
+    {
+      "package": "pkg:npm/%40npmcli/fs@3.1.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.479894+00"
+    },
+    {
+      "package": "pkg:npm/%40npmcli/git@5.0.8",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.487897+00"
+    },
+    {
+      "package": "pkg:npm/%40npmcli/installed-package-contents@2.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.491499+00"
+    },
+    {
+      "package": "pkg:npm/%40npmcli/map-workspaces@3.0.6",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.499081+00"
+    },
+    {
+      "package": "pkg:npm/%40npmcli/metavuln-calculator@7.1.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.509417+00"
+    },
+    {
+      "package": "pkg:npm/%40npmcli/name-from-folder@2.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.517626+00"
+    },
+    {
+      "package": "pkg:npm/%40npmcli/node-gyp@3.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.520381+00"
+    },
+    {
+      "package": "pkg:npm/%40npmcli/package-json@5.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.527536+00"
+    },
+    {
+      "package": "pkg:npm/%40npmcli/promise-spawn@7.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.530544+00"
+    },
+    {
+      "package": "pkg:npm/%40npmcli/query@3.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.537526+00"
+    },
+    {
+      "package": "pkg:npm/%40npmcli/redact@2.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.540151+00"
+    },
+    {
+      "package": "pkg:npm/%40npmcli/run-script@8.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.547383+00"
+    },
+    {
+      "package": "pkg:npm/%40pkgjs/parseargs@0.11.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.551+00"
+    },
+    {
+      "package": "pkg:npm/%40sigstore/bundle@2.3.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.558604+00"
+    },
+    {
+      "package": "pkg:npm/%40sigstore/core@1.1.0",
+      "advisories": 1,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.561379+00"
+    },
+    {
+      "package": "pkg:npm/%40sigstore/protobuf-specs@0.3.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.568985+00"
+    },
+    {
+      "package": "pkg:npm/%40sigstore/sign@2.3.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.571442+00"
+    },
+    {
+      "package": "pkg:npm/%40sigstore/tuf@2.3.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.57879+00"
+    },
+    {
+      "package": "pkg:npm/%40sigstore/verify@1.2.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.586377+00"
+    },
+    {
+      "package": "pkg:npm/%40tufjs/canonical-json@2.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.589065+00"
+    },
+    {
+      "package": "pkg:npm/%40tufjs/models@2.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.597164+00"
+    },
+    {
+      "package": "pkg:npm/abbrev@2.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.600314+00"
+    },
+    {
+      "package": "pkg:npm/agent-base@7.1.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.608836+00"
+    },
+    {
+      "package": "pkg:npm/aggregate-error@3.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.617175+00"
+    },
+    {
+      "package": "pkg:npm/ansi-regex@5.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.626893+00"
+    },
+    {
+      "package": "pkg:npm/ansi-regex@6.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.629614+00"
+    },
+    {
+      "package": "pkg:npm/ansi-styles@4.3.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.63664+00"
+    },
+    {
+      "package": "pkg:npm/ansi-styles@6.2.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.638947+00"
+    },
+    {
+      "package": "pkg:npm/aproba@2.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.646882+00"
+    },
+    {
+      "package": "pkg:npm/archy@1.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.649953+00"
+    },
+    {
+      "package": "pkg:npm/balanced-match@1.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.656689+00"
+    },
+    {
+      "package": "pkg:npm/bin-links@4.0.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:00.65956+00"
+    },
+    {
+      "package": "pkg:npm/binary-extensions@2.3.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.014241+00"
+    },
+    {
+      "package": "pkg:npm/mute-stream@1.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.498982+00"
+    },
+    {
+      "package": "pkg:npm/negotiator@0.6.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.505852+00"
+    },
+    {
+      "package": "pkg:npm/node-gyp@10.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.508567+00"
+    },
+    {
+      "package": "pkg:npm/nopt@7.2.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.516149+00"
+    },
+    {
+      "package": "pkg:npm/normalize-package-data@6.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.519028+00"
+    },
+    {
+      "package": "pkg:npm/npm@10.8.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.526535+00"
+    },
+    {
+      "package": "pkg:npm/npm-audit-report@5.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.534729+00"
+    },
+    {
+      "package": "pkg:npm/npm-bundled@3.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.537886+00"
+    },
+    {
+      "package": "pkg:npm/npm-install-checks@6.3.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.546109+00"
+    },
+    {
+      "package": "pkg:npm/npm-normalize-package-bin@3.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.5544+00"
+    },
+    {
+      "package": "pkg:npm/brace-expansion@2.0.1",
+      "advisories": 8,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.029473+00"
+    },
+    {
+      "package": "pkg:npm/cacache@18.0.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.037938+00"
+    },
+    {
+      "package": "pkg:npm/chalk@5.3.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.045876+00"
+    },
+    {
+      "package": "pkg:npm/chownr@2.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.048215+00"
+    },
+    {
+      "package": "pkg:npm/ci-info@4.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.055888+00"
+    },
+    {
+      "package": "pkg:npm/cidr-regex@4.1.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.064686+00"
+    },
+    {
+      "package": "pkg:npm/clean-stack@2.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.067802+00"
+    },
+    {
+      "package": "pkg:npm/cli-columns@4.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.076764+00"
+    },
+    {
+      "package": "pkg:npm/cmd-shim@6.0.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.084552+00"
+    },
+    {
+      "package": "pkg:npm/color-convert@2.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.088318+00"
+    },
+    {
+      "package": "pkg:npm/color-name@1.1.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.096029+00"
+    },
+    {
+      "package": "pkg:npm/common-ancestor-path@1.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.099171+00"
+    },
+    {
+      "package": "pkg:npm/corepack@0.31.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.105986+00"
+    },
+    {
+      "package": "pkg:npm/cross-spawn@7.0.3",
+      "advisories": 1,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.108834+00"
+    },
+    {
+      "package": "pkg:npm/cssesc@3.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.116169+00"
+    },
+    {
+      "package": "pkg:npm/debug@4.3.5",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.124328+00"
+    },
+    {
+      "package": "pkg:npm/diff@5.2.0",
+      "advisories": 1,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.127475+00"
+    },
+    {
+      "package": "pkg:npm/eastasianwidth@0.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.135788+00"
+    },
+    {
+      "package": "pkg:npm/emoji-regex@8.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.138732+00"
+    },
+    {
+      "package": "pkg:npm/emoji-regex@9.2.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.146547+00"
+    },
+    {
+      "package": "pkg:npm/encoding@0.1.13",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.154566+00"
+    },
+    {
+      "package": "pkg:npm/env-paths@2.2.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.157479+00"
+    },
+    {
+      "package": "pkg:npm/err-code@2.0.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.164442+00"
+    },
+    {
+      "package": "pkg:npm/exponential-backoff@3.1.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.167424+00"
+    },
+    {
+      "package": "pkg:npm/fastest-levenshtein@1.0.16",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.174481+00"
+    },
+    {
+      "package": "pkg:npm/foreground-child@3.2.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.177545+00"
+    },
+    {
+      "package": "pkg:npm/fs-minipass@2.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.184833+00"
+    },
+    {
+      "package": "pkg:npm/fs-minipass@3.0.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.188042+00"
+    },
+    {
+      "package": "pkg:npm/glob@10.4.2",
+      "advisories": 2,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.196077+00"
+    },
+    {
+      "package": "pkg:npm/graceful-fs@4.2.11",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.198968+00"
+    },
+    {
+      "package": "pkg:npm/hosted-git-info@7.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.206396+00"
+    },
+    {
+      "package": "pkg:npm/http-cache-semantics@4.1.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.214131+00"
+    },
+    {
+      "package": "pkg:npm/http-proxy-agent@7.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.217037+00"
+    },
+    {
+      "package": "pkg:npm/https-proxy-agent@7.0.5",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.224531+00"
+    },
+    {
+      "package": "pkg:npm/iconv-lite@0.6.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.227743+00"
+    },
+    {
+      "package": "pkg:npm/ignore-walk@6.0.5",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.236125+00"
+    },
+    {
+      "package": "pkg:npm/imurmurhash@0.1.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.245116+00"
+    },
+    {
+      "package": "pkg:npm/indent-string@4.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.247978+00"
+    },
+    {
+      "package": "pkg:npm/ini@4.1.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.256661+00"
+    },
+    {
+      "package": "pkg:npm/init-package-json@6.0.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.264518+00"
+    },
+    {
+      "package": "pkg:npm/ip-address@9.0.5",
+      "advisories": 6,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.267269+00"
+    },
+    {
+      "package": "pkg:npm/ip-regex@5.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.27468+00"
+    },
+    {
+      "package": "pkg:npm/is-cidr@5.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.278531+00"
+    },
+    {
+      "package": "pkg:npm/is-fullwidth-code-point@3.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.287068+00"
+    },
+    {
+      "package": "pkg:npm/is-lambda@1.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.296018+00"
+    },
+    {
+      "package": "pkg:npm/isexe@2.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.298708+00"
+    },
+    {
+      "package": "pkg:npm/isexe@3.1.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.306166+00"
+    },
+    {
+      "package": "pkg:npm/jackspeak@3.4.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.308745+00"
+    },
+    {
+      "package": "pkg:npm/jsbn@1.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.316024+00"
+    },
+    {
+      "package": "pkg:npm/json-parse-even-better-errors@3.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.318858+00"
+    },
+    {
+      "package": "pkg:npm/json-stringify-nice@1.1.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.326473+00"
+    },
+    {
+      "package": "pkg:npm/jsonparse@1.3.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.334226+00"
+    },
+    {
+      "package": "pkg:npm/just-diff@6.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.337047+00"
+    },
+    {
+      "package": "pkg:npm/just-diff-apply@5.5.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.344804+00"
+    },
+    {
+      "package": "pkg:npm/libnpmaccess@8.0.6",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.347659+00"
+    },
+    {
+      "package": "pkg:npm/libnpmdiff@6.1.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.355177+00"
+    },
+    {
+      "package": "pkg:npm/libnpmexec@8.1.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.364897+00"
+    },
+    {
+      "package": "pkg:npm/libnpmfund@5.0.12",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.368388+00"
+    },
+    {
+      "package": "pkg:npm/libnpmhook@10.0.5",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.37673+00"
+    },
+    {
+      "package": "pkg:npm/libnpmorg@6.0.6",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.384404+00"
+    },
+    {
+      "package": "pkg:npm/libnpmpack@7.0.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.386816+00"
+    },
+    {
+      "package": "pkg:npm/libnpmpublish@9.0.9",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.394878+00"
+    },
+    {
+      "package": "pkg:npm/libnpmsearch@7.0.6",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.39753+00"
+    },
+    {
+      "package": "pkg:npm/libnpmteam@6.0.5",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.405862+00"
+    },
+    {
+      "package": "pkg:npm/libnpmversion@6.0.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.414689+00"
+    },
+    {
+      "package": "pkg:npm/lru-cache@10.2.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.417375+00"
+    },
+    {
+      "package": "pkg:npm/make-fetch-happen@13.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.425575+00"
+    },
+    {
+      "package": "pkg:npm/npm-package-arg@11.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.557405+00"
+    },
+    {
+      "package": "pkg:npm/npm-packlist@8.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.564717+00"
+    },
+    {
+      "package": "pkg:npm/npm-pick-manifest@9.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.567247+00"
+    },
+    {
+      "package": "pkg:npm/minimatch@9.0.5",
+      "advisories": 4,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.434286+00"
+    },
+    {
+      "package": "pkg:npm/minipass@3.3.6",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.437036+00"
+    },
+    {
+      "package": "pkg:npm/minipass@5.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.444458+00"
+    },
+    {
+      "package": "pkg:npm/minipass@7.1.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.447025+00"
+    },
+    {
+      "package": "pkg:npm/minipass-collect@2.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.45441+00"
+    },
+    {
+      "package": "pkg:npm/minipass-fetch@3.0.5",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.457064+00"
+    },
+    {
+      "package": "pkg:npm/minipass-flush@1.0.5",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.464587+00"
+    },
+    {
+      "package": "pkg:npm/minipass-pipeline@1.2.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.467177+00"
+    },
+    {
+      "package": "pkg:npm/minipass-sized@1.0.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.474859+00"
+    },
+    {
+      "package": "pkg:npm/minizlib@2.1.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.477641+00"
+    },
+    {
+      "package": "pkg:npm/mkdirp@1.0.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.484959+00"
+    },
+    {
+      "package": "pkg:npm/ms@2.1.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.488052+00"
+    },
+    {
+      "package": "pkg:npm/ms@2.1.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.496035+00"
+    },
+    {
+      "package": "pkg:npm/npm-profile@10.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.574581+00"
+    },
+    {
+      "package": "pkg:npm/npm-registry-fetch@17.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.577543+00"
+    },
+    {
+      "package": "pkg:npm/npm-user-validate@2.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.586435+00"
+    },
+    {
+      "package": "pkg:npm/p-map@4.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.594065+00"
+    },
+    {
+      "package": "pkg:npm/package-json-from-dist@1.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.59703+00"
+    },
+    {
+      "package": "pkg:npm/pacote@18.0.6",
+      "advisories": 1,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.60515+00"
+    },
+    {
+      "package": "pkg:npm/parse-conflict-json@3.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.607684+00"
+    },
+    {
+      "package": "pkg:npm/path-key@3.1.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.614572+00"
+    },
+    {
+      "package": "pkg:npm/path-scurry@1.11.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.617098+00"
+    },
+    {
+      "package": "pkg:npm/postcss-selector-parser@6.1.0",
+      "advisories": 2,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.624768+00"
+    },
+    {
+      "package": "pkg:npm/proc-log@3.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.62789+00"
+    },
+    {
+      "package": "pkg:npm/proc-log@4.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.635593+00"
+    },
+    {
+      "package": "pkg:npm/proggy@2.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.638053+00"
+    },
+    {
+      "package": "pkg:npm/promise-all-reject-late@1.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.646407+00"
+    },
+    {
+      "package": "pkg:npm/promise-call-limit@3.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.649205+00"
+    },
+    {
+      "package": "pkg:npm/promise-inflight@1.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.656661+00"
+    },
+    {
+      "package": "pkg:npm/promise-retry@2.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.665262+00"
+    },
+    {
+      "package": "pkg:npm/promzard@1.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.667928+00"
+    },
+    {
+      "package": "pkg:npm/qrcode-terminal@0.12.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.676255+00"
+    },
+    {
+      "package": "pkg:npm/read@3.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.684495+00"
+    },
+    {
+      "package": "pkg:npm/read-cmd-shim@4.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.688573+00"
+    },
+    {
+      "package": "pkg:npm/read-package-json-fast@3.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.696364+00"
+    },
+    {
+      "package": "pkg:npm/retry@0.12.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.704871+00"
+    },
+    {
+      "package": "pkg:npm/safer-buffer@2.1.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.708323+00"
+    },
+    {
+      "package": "pkg:npm/semver@7.6.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.716208+00"
+    },
+    {
+      "package": "pkg:npm/shebang-command@2.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.719293+00"
+    },
+    {
+      "package": "pkg:npm/shebang-regex@3.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.72615+00"
+    },
+    {
+      "package": "pkg:npm/signal-exit@4.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.729039+00"
+    },
+    {
+      "package": "pkg:npm/sigstore@2.3.1",
+      "advisories": 1,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.73616+00"
+    },
+    {
+      "package": "pkg:npm/smart-buffer@4.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.738989+00"
+    },
+    {
+      "package": "pkg:npm/socks@2.8.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.745878+00"
+    },
+    {
+      "package": "pkg:npm/socks-proxy-agent@8.0.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.749126+00"
+    },
+    {
+      "package": "pkg:npm/spdx-correct@3.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.756108+00"
+    },
+    {
+      "package": "pkg:npm/spdx-exceptions@2.5.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.75881+00"
+    },
+    {
+      "package": "pkg:npm/spdx-expression-parse@3.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.766214+00"
+    },
+    {
+      "package": "pkg:npm/spdx-expression-parse@4.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.774655+00"
+    },
+    {
+      "package": "pkg:npm/spdx-license-ids@3.0.18",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.77741+00"
+    },
+    {
+      "package": "pkg:npm/sprintf-js@1.1.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.785274+00"
+    },
+    {
+      "package": "pkg:npm/ssri@10.0.6",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.787994+00"
+    },
+    {
+      "package": "pkg:npm/string-width@4.2.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.796286+00"
+    },
+    {
+      "package": "pkg:npm/string-width@5.1.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.798932+00"
+    },
+    {
+      "package": "pkg:npm/strip-ansi@6.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.806111+00"
+    },
+    {
+      "package": "pkg:npm/strip-ansi@7.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.814736+00"
+    },
+    {
+      "package": "pkg:npm/supports-color@9.4.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.818167+00"
+    },
+    {
+      "package": "pkg:npm/tar@6.2.1",
+      "advisories": 12,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.826311+00"
+    },
+    {
+      "package": "pkg:npm/text-table@0.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.82915+00"
+    },
+    {
+      "package": "pkg:npm/tiny-relative-date@1.3.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.836099+00"
+    },
+    {
+      "package": "pkg:npm/treeverse@3.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.839188+00"
+    },
+    {
+      "package": "pkg:npm/tuf-js@2.2.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.846384+00"
+    },
+    {
+      "package": "pkg:npm/unique-filename@3.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.854692+00"
+    },
+    {
+      "package": "pkg:npm/unique-slug@4.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.858701+00"
+    },
+    {
+      "package": "pkg:npm/util-deprecate@1.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.865949+00"
+    },
+    {
+      "package": "pkg:npm/validate-npm-package-license@3.0.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.868746+00"
+    },
+    {
+      "package": "pkg:npm/validate-npm-package-name@5.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.87585+00"
+    },
+    {
+      "package": "pkg:npm/walk-up-path@3.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.878737+00"
+    },
+    {
+      "package": "pkg:npm/which@2.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.886272+00"
+    },
+    {
+      "package": "pkg:npm/which@4.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.889079+00"
+    },
+    {
+      "package": "pkg:npm/wrap-ansi@7.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.896575+00"
+    },
+    {
+      "package": "pkg:npm/wrap-ansi@8.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.904999+00"
+    },
+    {
+      "package": "pkg:npm/write-file-atomic@5.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.907963+00"
+    },
+    {
+      "package": "pkg:npm/yallist@4.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.914936+00"
+    },
+    {
+      "package": "pkg:npm/yarn@1.22.22",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 18:53:01.918049+00"
+    }
+  ],
+  "public_osv_batch": true,
+  "physical_scans": 1,
+  "findings": 139,
+  "saved_result": {
+    "result_id": "ad1936b5-c59e-4063-95b9-7ea3d48f57f6",
+    "scanned_at": "2026-11-20 12:53:01.928107+00"
+  },
+  "policy_events_linked_to_result": 1,
+  "policy_events_with_inline_snapshot": 1,
+  "distinct_advisory_ids": 90,
+  "unique_component_advisories": 139,
+  "malware_findings": 0
+}

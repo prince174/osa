@@ -1,0 +1,13 @@
+{
+  "image": "osa-proxy:ingress-digest-v17",
+  "observed_wrong_coordinates": {
+    "gems/foo-1.0-java-17.gem": [
+      "foo-1.0-java",
+      "17"
+    ],
+    "gems/foo-1.0-custom-os-7.gem": [
+      "foo-1.0-custom-os",
+      "7"
+    ]
+  }
+}

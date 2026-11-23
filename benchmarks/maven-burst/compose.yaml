@@ -1,0 +1,39 @@
+name: osa-burst
+x-runtime: &runtime
+  image: osa-observe-proxy:latest
+  environment:
+    DATABASE_URL: postgresql://osa:osa-benchmark@db:5432/osa
+    MAVEN_UPSTREAM: http://runner:8090/maven2
+    OSV_ENDPOINT: http://runner:8090/v1/query
+    OSA_ADMIN_TOKEN: osa-local-isolated-benchmark-token-only
+  depends_on:
+    db:
+      condition: service_healthy
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: osa
+      POSTGRES_PASSWORD: osa-benchmark
+      POSTGRES_DB: osa
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U osa -d osa"]
+      interval: 1s
+      timeout: 2s
+      retries: 30
+  proxy:
+    <<: *runtime
+    command: [proxy]
+  worker:
+    <<: *runtime
+    command: [maven-worker]
+  runner:
+    <<: *runtime
+    entrypoint: ["python", "/benchmark/burst.py"]
+    volumes:
+      - .:/benchmark
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: ${OSA_BURST_SUBNET:-10.239.108.0/24}

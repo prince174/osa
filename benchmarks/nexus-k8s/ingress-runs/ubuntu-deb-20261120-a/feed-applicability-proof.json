@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "trivy_checks_delta": 1,
+  "openssf_checks_delta": 0,
+  "osv_purl_cache_rows": 0,
+  "eligibility": {
+    "enabled": true,
+    "eligible_records": 0,
+    "eligible_unique_purls": 0,
+    "unsupported_records": 101,
+    "without_purl_records": 0,
+    "supported_purl_types": [
+      "cargo",
+      "composer",
+      "gem",
+      "golang",
+      "maven",
+      "npm",
+      "nuget",
+      "pypi"
+    ]
+  }
+}

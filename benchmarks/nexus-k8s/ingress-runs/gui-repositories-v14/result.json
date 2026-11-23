@@ -1,0 +1,121 @@
+{
+  "pass": true,
+  "routes": [
+    {
+      "type": "Java",
+      "subtype": "Maven / Gradle",
+      "kind": "maven",
+      "name": "maven-central",
+      "upstream": "https://repo.maven.apache.org",
+      "downloads": 187,
+      "last": "2026-11-20T04:53:01.883896+00:00",
+      "paths": [
+        "/maven/"
+      ],
+      "origins": [
+        "observed",
+        "proxy"
+      ],
+      "path": "/maven/"
+    },
+    {
+      "type": "Java",
+      "subtype": "Maven / Gradle",
+      "kind": "maven",
+      "name": "osa-cross-maven",
+      "upstream": "https://repo.maven.apache.org",
+      "downloads": 31,
+      "last": "2026-11-20T11:52:38.455275+00:00",
+      "paths": [
+        "/repository/osa-cross-maven/"
+      ],
+      "origins": [
+        "observed"
+      ],
+      "path": "/repository/osa-cross-maven/"
+    },
+    {
+      "type": "JavaScript",
+      "subtype": "npm",
+      "kind": "npm",
+      "name": "npm-registry",
+      "upstream": "https://registry.npmjs.org",
+      "downloads": 12,
+      "last": "2026-11-20T04:53:04.458466+00:00",
+      "paths": [
+        "/npm/"
+      ],
+      "origins": [
+        "observed",
+        "proxy"
+      ],
+      "path": "/npm/"
+    },
+    {
+      "type": "JavaScript",
+      "subtype": "npm",
+      "kind": "npm",
+      "name": "osa-cross-npm",
+      "upstream": "https://registry.npmjs.org",
+      "downloads": 48,
+      "last": "2026-11-20T11:52:38.497059+00:00",
+      "paths": [
+        "/repository/osa-cross-npm/"
+      ],
+      "origins": [
+        "observed"
+      ],
+      "path": "/repository/osa-cross-npm/"
+    },
+    {
+      "type": "Python",
+      "subtype": "PyPI · входной Nginx/Nexus",
+      "kind": "pypi",
+      "name": "osa-cross-pypi",
+      "upstream": "https://pypi.org",
+      "downloads": 6,
+      "last": "2026-11-20T11:52:45.772169+00:00",
+      "paths": [
+        "/repository/osa-cross-pypi/"
+      ],
+      "origins": [
+        "configured",
+        "observed"
+      ],
+      "path": "/repository/osa-cross-pypi/"
+    },
+    {
+      "type": "Контейнеры",
+      "subtype": "Docker / OCI",
+      "kind": "image",
+      "name": "docker-hub",
+      "upstream": "https://docker.io",
+      "downloads": 80,
+      "last": "2026-11-20T09:37:12.441397+00:00",
+      "paths": [
+        "/v2/"
+      ],
+      "origins": [
+        "observed",
+        "proxy"
+      ],
+      "path": "/v2/"
+    },
+    {
+      "type": "Контейнеры",
+      "subtype": "Docker / OCI",
+      "kind": "image",
+      "name": "osa-cross-docker",
+      "upstream": "https://docker.io",
+      "downloads": 2965472,
+      "last": "2026-11-20T11:53:31.601651+00:00",
+      "paths": [
+        "/v2/"
+      ],
+      "origins": [
+        "observed"
+      ],
+      "path": "/v2/"
+    }
+  ]
+}

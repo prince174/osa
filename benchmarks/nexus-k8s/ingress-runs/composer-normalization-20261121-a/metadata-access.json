@@ -1,0 +1,7 @@
+{
+  "pass": true,
+  "composer_metadata_http200": 1,
+  "lines": [
+    "10.244.0.1 - - [21/Nov/2026:02:28:56 +0000] \"GET /repository/osa-composer-index-pilot/21c9875e30fee1d53ffa9d3dc33b4fed81852fbed4a3a2167cdcbb2d074d0c16/packages.json HTTP/1.1\" 200 610 \"-\" \"Composer/2.8.8 (Linux; 6.6.87.2-microsoft-standard-WSL2; PHP 8.4.7; cURL 8.12.1)\""
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "library/ruby",
+  "tag": "3.3-alpine",
+  "platform": "linux/amd64",
+  "digest": "sha256:3b0927580e2d2ec4587172965b2f274f018b7188ea2a8c7a90611aa601bc4fcd"
+}

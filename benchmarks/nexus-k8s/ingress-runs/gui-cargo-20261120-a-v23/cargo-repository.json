@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "repository": {
+    "type": "Rust",
+    "subtype": "Cargo .crate · raw proxy",
+    "kind": "cargo",
+    "name": "osa-cross-cargo",
+    "upstream": "https://static.crates.io",
+    "downloads": 4,
+    "last": "2026-11-20T17:25:24.171666+00:00",
+    "paths": [
+      "/repository/osa-cross-cargo/"
+    ],
+    "origins": [
+      "observed"
+    ],
+    "path": "/repository/osa-cross-cargo/"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "pass": true,
+  "inventory_file_path": true,
+  "vulnerability_pkg_path": true,
+  "target_unchanged": true,
+  "occurrences_preserved": true,
+  "legacy_not_invented": true,
+  "malformed_paths_ignored": true,
+  "postgres_and_report_api": true,
+  "fixture_only": true
+}

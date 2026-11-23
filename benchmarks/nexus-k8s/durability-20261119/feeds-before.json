@@ -1,0 +1,4 @@
+[{"feed":"trivy_vuln","checked_at":"2026-11-18T18:02:45.028754+00:00","success":true,"checks":8}, 
+ {"feed":"osv_vuln","checked_at":"2026-11-19T04:26:52.073521+00:00","success":true,"checks":177}, 
+ {"feed":"osv_npm","checked_at":"2026-11-19T06:58:57.701597+00:00","success":true,"checks":5}, 
+ {"feed":"openssf","checked_at":"2026-11-19T06:58:57.704801+00:00","success":true,"checks":190}]

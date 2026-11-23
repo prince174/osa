@@ -1,0 +1,38 @@
+{
+  "pass": true,
+  "remotes": [
+    {
+      "repository": "osa-cross-maven",
+      "previous": "https://172.28.0.3:32443/maven/",
+      "remote": "https://172.28.0.3:32443/maven/",
+      "truststore": true
+    },
+    {
+      "repository": "osa-cross-npm",
+      "previous": "https://172.28.0.3:32443/npm/",
+      "remote": "https://172.28.0.3:32443/npm/",
+      "truststore": true
+    },
+    {
+      "repository": "osa-cross-docker",
+      "previous": "https://172.28.0.3:32443/",
+      "remote": "https://172.28.0.3:32443/",
+      "truststore": true
+    }
+  ],
+  "cold_checks": [
+    {
+      "kind": "maven",
+      "subject": "org.apache.commons:commons-text",
+      "version": "1.10.0",
+      "receipt": "efe272c0-06aa-2c92-8f96-f9dbd406cba1",
+      "bytes": 238400,
+      "sha1": "3363381aef8cef2dbc1023b3e3a9433b08b64e01",
+      "new_upstream_observations": 1,
+      "scan_id": 2813,
+      "findings": 0,
+      "nexus_cached_before": false,
+      "nexus_cached_after": true
+    }
+  ]
+}

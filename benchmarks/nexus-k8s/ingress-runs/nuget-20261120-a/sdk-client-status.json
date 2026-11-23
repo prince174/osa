@@ -1,0 +1,5 @@
+{
+  "started_utc": "2026-11-20T14:57:22.4231753Z",
+  "state": "optional_sdk_pull_cancelled",
+  "reason": "Signed NuGet CLI acceptance already passed; SDK image download remains incomplete"
+}

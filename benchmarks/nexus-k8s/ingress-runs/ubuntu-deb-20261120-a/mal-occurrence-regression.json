@@ -1,0 +1,12 @@
+{
+  "pass": true,
+  "check": "osv-malware-occurrences.py",
+  "raw_mal_occurrences": 4,
+  "unique_component_advisories": 2,
+  "unique_feed_queries": 2,
+  "target_file_path_preserved": true,
+  "fresh_offline_cache": true,
+  "expired_offline_rejected": true,
+  "postgres_report_and_digest_reuse": true,
+  "fixture_only": true
+}

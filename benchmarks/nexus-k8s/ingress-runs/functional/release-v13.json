@@ -1,0 +1,35 @@
+{
+  "runtime_hashes": {
+    "osa.py": "965fbff9d0268fd21a9e8d59b738844031f7ae87f79c7058688b1259e304f55d",
+    "operations.py": "f9b6545a04864516665d87ace582880813936b3b900f59fa0cad384992fca9f1",
+    "image_store.py": "a3cd0a1f97b1b7e7e25c118da270cc6efd1a1c6f8bee94fd95e96cf9f5223322",
+    "ingress.py": "88ba4374dc6fd48f6df46badf147e562f8f44d4049df2f23be3bb81708e61bdf",
+    "durable_spool.py": "7bc68fee16fff9159539b59ef16deb269f7c24e05eeb3ed0b401e33ae128872b",
+    "db_logging.py": "b23d5107aece6a6be0f22eaa23001efe8e1468913fcca451701996ef59fee4f3",
+    "schema.sql": "2c62367b4851429d3fb2068821f6c87a829ee94f111960ddf00e87f720d26148",
+    "index.html": "aed01d0b3faee24c5444c9a44d218ea6e4265635dc6fe29b0786f332fe1fb26f",
+    "trivy_cache.py": "5a32aa53f74935d0ab40eef8a1649f253de0a47e9261740edf21523bb3540331",
+    "requirements.txt": "d4fe6e72adc093c9d2724caaec155bbd08b088f5eaed1295ccaecdb9c1dfbdb6"
+  },
+  "migration": true,
+  "constraint": "CHECK ((kind = ANY (ARRAY['maven'::text, 'image'::text, 'npm'::text, 'pypi'::text])))",
+  "dependencies": {
+    "aiohttp": "3.13.5",
+    "asyncpg": "0.31.0",
+    "cvss": "3.6",
+    "packaging": "26.3",
+    "yarl": "1.25.1"
+  },
+  "pass": true,
+  "image": "osa-proxy:ingress-digest-v13",
+  "manifest": "sha256:f0510d347254cc997ff99661d89dc43b3ac37d0411cd2e4e911a10dfcd427273",
+  "runtime_matches_workspace": true,
+  "changes_from_v12": [
+    "osa.py",
+    "operations.py",
+    "ingress.py",
+    "schema.sql",
+    "index.html"
+  ],
+  "scope": "PyPI registration before Nexus, filename coordinates, OSV/OpenSSF SCA and GUI. Nexus provides Simple API and content; no direct OSA /pypi/ proxy."
+}

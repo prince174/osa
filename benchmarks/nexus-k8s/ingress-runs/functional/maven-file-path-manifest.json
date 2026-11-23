@@ -1,0 +1,8 @@
+{
+  "name": "library/maven",
+  "tag": "3.9.10-eclipse-temurin-17-alpine",
+  "digest": "sha256:a38a48ef543af62f2a15c0c3445cea7ccf67555d3fe2ed404082c78eb3ea8f55",
+  "platform": "linux/amd64",
+  "compressed_layers_bytes": 180701852,
+  "layers": 10
+}

@@ -1,0 +1,38 @@
+{
+  "pass": true,
+  "kind": "go",
+  "subject": "golang.org/x/text",
+  "version": "v0.3.7",
+  "repository_created": false,
+  "scan_id": 3390,
+  "findings": 4,
+  "inventory_count": 1,
+  "ecosystem_packages": [
+    {
+      "name": "golang.org/x/text",
+      "purl": "pkg:golang/golang.org/x/text@v0.3.7",
+      "type": "golang",
+      "version": "v0.3.7"
+    }
+  ],
+  "purl_type": "golang",
+  "registrations": 2,
+  "receipts": [
+    {
+      "id": "78f64e7d-a7c6-41bb-ad82-bf224bcb0b31",
+      "bytes": 8610883,
+      "sha256": "e1a9115e61a38da8bdc893d0ba83b65f89cc1114f152a98eb572c5ea6551e8d4"
+    },
+    {
+      "id": "90d07538-c583-1b6c-bc96-67849c248576",
+      "bytes": 8610883,
+      "sha256": "e1a9115e61a38da8bdc893d0ba83b65f89cc1114f152a98eb572c5ea6551e8d4"
+    }
+  ],
+  "osv_cache": {
+    "fresh": true,
+    "advisories": 4
+  },
+  "standard_go_client": false,
+  "protocol": "Go proxy ZIP, public SHA-256 comparison; no module code executed"
+}

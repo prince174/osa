@@ -1,0 +1,9 @@
+{
+  "pass": true,
+  "row": {
+    "text": "2026-11-21 00:04:10.089448+00\tosa-cross-composer\t/repository/osa-cross-composer/symfony/process/legacy.zip/51c0135ef3f44c5803b33dc60e96bf4f77752726?osa_run=composer-pagination-20261121-b&osa_attempt=2\t5d1b6e46-7649-361a-3dfe-c40c48d5f986\tНет привязки Composer: анализ не выполнялся",
+    "links": 0
+  },
+  "scan_link_absent": true,
+  "browser_fixture": false
+}

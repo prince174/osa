@@ -1,0 +1,1 @@
+{"pass": true, "no_db_intake": true, "uuid_replay": true, "no_fabricated_scan": true, "query_secret_removed": true, "authenticated_api": true, "spool_failure_rejected": true, "retention_preserves_pending_oci": true}

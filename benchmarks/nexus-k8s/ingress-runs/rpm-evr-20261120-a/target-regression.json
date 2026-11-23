@@ -1,0 +1,9 @@
+{
+  "pass": true,
+  "targets_preserved": true,
+  "occurrences": 2,
+  "unique": 1,
+  "legacy_unknown_targets": true,
+  "stored_evidence_unchanged": true,
+  "cyclonedx_compatible": true
+}

@@ -1,0 +1,73 @@
+{
+  "pass": true,
+  "events": 6,
+  "rows": [
+    {
+      "id": "5191ad88-af0b-0799-8f32-0917ea0860a7",
+      "subject": "psr/log",
+      "version": "1.1.4",
+      "phase": "done",
+      "success": true
+    },
+    {
+      "id": "8c97ef5e-bda9-eee9-72a9-fa24e6a9c990",
+      "subject": "monolog/monolog",
+      "version": "1.27.1",
+      "phase": "done",
+      "success": true
+    },
+    {
+      "id": "949c3f86-6ae6-bd3d-27ab-e25115660467",
+      "subject": "psr/log",
+      "version": "1.1.4",
+      "phase": "done",
+      "success": true
+    },
+    {
+      "id": "c79201a9-0de9-c800-2b69-7745012b03fe",
+      "subject": "monolog/monolog",
+      "version": "1.27.1",
+      "phase": "done",
+      "success": true
+    },
+    {
+      "id": "ebbcf779-d7a2-281d-242a-aa8281ad0486",
+      "subject": "monolog/monolog",
+      "version": "1.27.1",
+      "phase": "done",
+      "success": true
+    },
+    {
+      "id": "f252b1c9-330a-e5e0-ed25-df42b60e6799",
+      "subject": "psr/log",
+      "version": "1.1.4",
+      "phase": "done",
+      "success": true
+    }
+  ],
+  "bindings": {
+    "php-fig/log/legacy.zip/d49695b909c3b7628b6289db5479a1c204601f11": [
+      "psr/log",
+      "1.1.4"
+    ],
+    "Seldaek/monolog/legacy.zip/904713c5929655dc9b97288b69cfeedad610c9a1": [
+      "monolog/monolog",
+      "1.27.1"
+    ],
+    "symfony/process/legacy.zip/51c0135ef3f44c5803b33dc60e96bf4f77752726": [
+      "symfony/process",
+      "4.4.1"
+    ],
+    "symfony/process/legacy.zip/75ad33d9b6f25325ebc396d68ad86fd74bcfbb06": [
+      "symfony/process",
+      "4.4.0"
+    ]
+  },
+  "catalog_audit_records": 3,
+  "consumer_checksums": {
+    "osa-image-worker": "f07ac3d72d11314fbe7524a743cf2587d95b0417dce45269205794fe5eae2762",
+    "osa-maven-worker": "f07ac3d72d11314fbe7524a743cf2587d95b0417dce45269205794fe5eae2762",
+    "osa-proxy": "f07ac3d72d11314fbe7524a743cf2587d95b0417dce45269205794fe5eae2762",
+    "osa-trivy-updater": "f07ac3d72d11314fbe7524a743cf2587d95b0417dce45269205794fe5eae2762"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "pass": true,
+  "download_rows": [
+    {
+      "id": "74fc2fab-c0ff-6fe9-f11a-8fea0f09eaba",
+      "subject": "time",
+      "version": "0.1.44",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "state": "done",
+      "scan_id": 3446
+    },
+    {
+      "id": "926babb3-de8f-3444-dd9b-c8d04a02a212",
+      "subject": "time",
+      "version": "0.1.44",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "state": "done",
+      "scan_id": 3446
+    },
+    {
+      "id": "4a441b28-2bc9-0bff-e8d3-0defc461f770",
+      "subject": "time",
+      "version": "0.1.44",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "state": "done",
+      "scan_id": 3446
+    },
+    {
+      "id": "895daddf-d386-9771-4f59-bb3ee1bca628",
+      "subject": "libc",
+      "version": "0.2.191",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "state": "done",
+      "scan_id": 3448
+    }
+  ],
+  "metadata_scan_events": 0,
+  "cache": [
+    {
+      "package": "libc",
+      "version": "0.2.191",
+      "fresh": true,
+      "advisory_records": 0
+    },
+    {
+      "package": "time",
+      "version": "0.1.44",
+      "fresh": true,
+      "advisory_records": 2
+    }
+  ]
+}

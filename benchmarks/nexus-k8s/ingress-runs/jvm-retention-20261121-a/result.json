@@ -1,0 +1,48 @@
+{
+  "pass": true,
+  "first_cleanup": {
+    "state": "complete",
+    "snapshots": 1,
+    "inventories": 1,
+    "protected_snapshots": 1,
+    "protected_inventories": 1
+  },
+  "second_cleanup": {
+    "state": "complete",
+    "snapshots": 1,
+    "inventories": 2,
+    "protected_snapshots": 0,
+    "protected_inventories": 0
+  },
+  "backlog_batches": [
+    {
+      "state": "complete",
+      "snapshots": 2,
+      "inventories": 2,
+      "protected_snapshots": 0,
+      "protected_inventories": 0
+    },
+    {
+      "state": "complete",
+      "snapshots": 2,
+      "inventories": 2,
+      "protected_snapshots": 0,
+      "protected_inventories": 0
+    },
+    {
+      "state": "complete",
+      "snapshots": 1,
+      "inventories": 1,
+      "protected_snapshots": 0,
+      "protected_inventories": 0
+    }
+  ],
+  "independent_ages_and_fresh_references": true,
+  "disabled_manual_busy": true,
+  "invalid_config_refused": true,
+  "active_work_preserved_then_removed": true,
+  "history_and_unknown_preserved": true,
+  "remaining_inventories": 2,
+  "remaining_snapshots": 2,
+  "scope": "Disposable PG only; prior real WAR/OSV evidence, no network/live settings or GUI"
+}

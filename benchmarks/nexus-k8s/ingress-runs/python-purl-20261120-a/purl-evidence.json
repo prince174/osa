@@ -1,0 +1,242 @@
+{
+  "pass": true,
+  "digest": "sha256:d76f585fb0d5107dd47143da5e61554fd9cae656a30f3470f815cb8475769b6a",
+  "scan_id": 2856,
+  "subject": "library/python",
+  "inventory_count": 48,
+  "python_packages": [
+    {
+      "name": "CacheControl",
+      "purl": "pkg:pypi/cachecontrol@0.14.4",
+      "type": "python-pkg",
+      "version": "0.14.4"
+    },
+    {
+      "name": "certifi",
+      "purl": "pkg:pypi/certifi@2026.10.19",
+      "type": "python-pkg",
+      "version": "2026.10.19"
+    },
+    {
+      "name": "distlib",
+      "purl": "pkg:pypi/distlib@0.4.2",
+      "type": "python-pkg",
+      "version": "0.4.2"
+    },
+    {
+      "name": "distro",
+      "purl": "pkg:pypi/distro@1.9.0",
+      "type": "python-pkg",
+      "version": "1.9.0"
+    },
+    {
+      "name": "idna",
+      "purl": "pkg:pypi/idna@3.18",
+      "type": "python-pkg",
+      "version": "3.18"
+    },
+    {
+      "name": "msgpack",
+      "purl": "pkg:pypi/msgpack@1.1.2",
+      "type": "python-pkg",
+      "version": "1.1.2"
+    },
+    {
+      "name": "packaging",
+      "purl": "pkg:pypi/packaging@26.2",
+      "type": "python-pkg",
+      "version": "26.2"
+    },
+    {
+      "name": "pip",
+      "purl": "pkg:pypi/pip@26.2.2",
+      "type": "python-pkg",
+      "version": "26.2.2"
+    },
+    {
+      "name": "platformdirs",
+      "purl": "pkg:pypi/platformdirs@4.10.0",
+      "type": "python-pkg",
+      "version": "4.10.0"
+    },
+    {
+      "name": "pygments",
+      "purl": "pkg:pypi/pygments@2.20.0",
+      "type": "python-pkg",
+      "version": "2.20.0"
+    },
+    {
+      "name": "pyproject-hooks",
+      "purl": "pkg:pypi/pyproject-hooks@1.2.0",
+      "type": "python-pkg",
+      "version": "1.2.0"
+    },
+    {
+      "name": "requests",
+      "purl": "pkg:pypi/requests@2.34.2",
+      "type": "python-pkg",
+      "version": "2.34.2"
+    },
+    {
+      "name": "resolvelib",
+      "purl": "pkg:pypi/resolvelib@1.2.1",
+      "type": "python-pkg",
+      "version": "1.2.1"
+    },
+    {
+      "name": "rich",
+      "purl": "pkg:pypi/rich@14.2.0",
+      "type": "python-pkg",
+      "version": "14.2.0"
+    },
+    {
+      "name": "setuptools",
+      "purl": "pkg:pypi/setuptools@70.3.0",
+      "type": "python-pkg",
+      "version": "70.3.0"
+    },
+    {
+      "name": "tomli",
+      "purl": "pkg:pypi/tomli@2.4.1",
+      "type": "python-pkg",
+      "version": "2.4.1"
+    },
+    {
+      "name": "tomli-w",
+      "purl": "pkg:pypi/tomli-w@1.2.0",
+      "type": "python-pkg",
+      "version": "1.2.0"
+    },
+    {
+      "name": "truststore",
+      "purl": "pkg:pypi/truststore@0.10.4",
+      "type": "python-pkg",
+      "version": "0.10.4"
+    },
+    {
+      "name": "urllib3",
+      "purl": "pkg:pypi/urllib3@2.7.0",
+      "type": "python-pkg",
+      "version": "2.7.0"
+    }
+  ],
+  "osv_purl_cache": [
+    {
+      "package": "pkg:pypi/cachecontrol@0.14.4",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.081008+00"
+    },
+    {
+      "package": "pkg:pypi/certifi@2026.10.19",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.088442+00"
+    },
+    {
+      "package": "pkg:pypi/distlib@0.4.2",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.091701+00"
+    },
+    {
+      "package": "pkg:pypi/distro@1.9.0",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.098593+00"
+    },
+    {
+      "package": "pkg:pypi/idna@3.18",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.101106+00"
+    },
+    {
+      "package": "pkg:pypi/msgpack@1.1.2",
+      "advisories": 3,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.108223+00"
+    },
+    {
+      "package": "pkg:pypi/packaging@26.2",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.110742+00"
+    },
+    {
+      "package": "pkg:pypi/pip@26.2.2",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.118404+00"
+    },
+    {
+      "package": "pkg:pypi/platformdirs@4.10.0",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.121235+00"
+    },
+    {
+      "package": "pkg:pypi/pygments@2.20.0",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.128365+00"
+    },
+    {
+      "package": "pkg:pypi/pyproject-hooks@1.2.0",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.131297+00"
+    },
+    {
+      "package": "pkg:pypi/requests@2.34.2",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.138741+00"
+    },
+    {
+      "package": "pkg:pypi/resolvelib@1.2.1",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.141042+00"
+    },
+    {
+      "package": "pkg:pypi/rich@14.2.0",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.148343+00"
+    },
+    {
+      "package": "pkg:pypi/setuptools@70.3.0",
+      "advisories": 5,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.151015+00"
+    },
+    {
+      "package": "pkg:pypi/tomli@2.4.1",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.158532+00"
+    },
+    {
+      "package": "pkg:pypi/tomli-w@1.2.0",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.160972+00"
+    },
+    {
+      "package": "pkg:pypi/truststore@0.10.4",
+      "advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.168388+00"
+    },
+    {
+      "package": "pkg:pypi/urllib3@2.7.0",
+      "advisories": 6,
+      "fresh": true,
+      "expires_at": "2026-11-20 12:23:07.171801+00"
+    }
+  ],
+  "public_osv_batch": true,
+  "physical_scans": 1,
+  "findings": 19
+}

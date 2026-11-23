@@ -1,0 +1,24 @@
+{
+  "pass": true,
+  "retention_form_saved": true,
+  "original_restored": true,
+  "registration_panel": true,
+  "image_days": 30,
+  "reports_verified": [
+    {
+      "id": 3,
+      "subject": "@types/semver",
+      "findings": 0
+    },
+    {
+      "id": 2,
+      "subject": "lodash",
+      "findings": 4
+    },
+    {
+      "id": 1,
+      "subject": "org.apache.commons:commons-lang3",
+      "findings": 1
+    }
+  ]
+}

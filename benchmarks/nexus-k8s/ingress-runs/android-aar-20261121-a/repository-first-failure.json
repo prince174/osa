@@ -1,0 +1,10 @@
+{
+  "observed": true,
+  "source": "CDP DOM snapshot during first GUI run",
+  "title": "Repositories",
+  "ui_error": "HTTP 504",
+  "helper_failure": "GUI condition timed out waiting for osa-cross-maven",
+  "retry_passed": true,
+  "cause_confirmed": false,
+  "fixed": false
+}

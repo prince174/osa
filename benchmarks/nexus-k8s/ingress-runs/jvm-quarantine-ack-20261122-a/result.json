@@ -1,0 +1,12 @@
+{
+  "pass": true,
+  "crash_window_pins_evidence": true,
+  "db_failure_after_ack_pins_evidence": true,
+  "retention_age_starts_at_ack": true,
+  "verified_retry_idempotent": true,
+  "wrong_fingerprint_refused": true,
+  "quarantine_rows": 3,
+  "eligible_preview_rows": 1,
+  "deleted_rows": 0,
+  "scope": "Own PG/FULL WAL synthetic envelopes; callback/pool fault injection, read-only retention preview, no cleanup/live producer"
+}

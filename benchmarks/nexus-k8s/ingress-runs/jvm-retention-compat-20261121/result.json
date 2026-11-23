@@ -1,0 +1,16 @@
+{
+  "pass": true,
+  "prior_real_findings": 16,
+  "confirmed_purls": 67,
+  "unknown_archives": 12,
+  "rollback": true,
+  "parallel_insert_once": true,
+  "replay_preserves_timestamp": true,
+  "new_evaluation_separate": true,
+  "history_unchanged": true,
+  "fingerprint_and_partial_guard": true,
+  "referenced_inventory_delete_refused": true,
+  "tamper_detected": true,
+  "provenance_tamper_detected": true,
+  "scope": "Disposable PG only; prior OSV evidence, zero network/downloads or live service events/GUI"
+}

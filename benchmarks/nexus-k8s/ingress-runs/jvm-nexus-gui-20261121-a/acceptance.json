@@ -1,0 +1,13 @@
+{
+  "pass": true,
+  "live_release_changed": false,
+  "nexus_ingress_uuid": "bcd98205-ea4a-3c23-6477-dc61a62e87ca",
+  "snapshot_uuid": "6f06012c-1ad9-4c7b-b5b6-27f25a055ce1",
+  "digest": "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35",
+  "nested_purls": 67,
+  "findings": 16,
+  "unknown_archives": 12,
+  "root_event_done": true,
+  "prototype_gui_verified": true,
+  "scope": "Actual test Nginx/Nexus + root v32 registration; standalone nested workflow/PG/viewer, not a deployed nested worker"
+}

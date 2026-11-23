@@ -1,0 +1,10 @@
+{
+  "outage_events": 1000,
+  "outage_logs": 1000,
+  "missing": 0,
+  "duplicates": 0,
+  "ambiguous_commit_replayed": 100,
+  "concurrent_drainers": 2,
+  "independent_scan_claims": 3,
+  "disk_reserve_rejects": true
+}

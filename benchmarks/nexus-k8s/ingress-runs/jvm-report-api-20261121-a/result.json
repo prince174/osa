@@ -1,0 +1,822 @@
+{
+  "pass": true,
+  "report": {
+    "mode": "observation",
+    "historical_snapshot": true,
+    "freshness_checked": false,
+    "dependency_completeness": "unknown",
+    "usable_as_safety_decision": false,
+    "snapshot": {
+      "id": "a9786ff4-978b-435d-ae67-631b91c27bc0",
+      "digest": "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35",
+      "parser_revision": "api-fixture-v1",
+      "inventory_sha256": "76f2659099c1cda6d0b7a7d3b70c11ba49e29bc4341b03059e094a2c38d1af8e",
+      "feed_source": "https://api.osv.dev/v1/query",
+      "created_at": "2026-11-21T13:29:54.555371+00:00",
+      "evaluation": {
+        "status": "partial",
+        "packages": [
+          {
+            "purl": "pkg:maven/cglib/cglib@3.3.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/cglib-3.3.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/com.fasterxml/classmate@1.5.1",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/classmate-1.5.1.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/com.github.axet/kaptcha@0.0.9",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/kaptcha-0.0.9.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/com.github.cage/cage@1.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/cage-1.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/com.github.openjson/openjson@1.0.13",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/openjson-1.0.13.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/com.google.errorprone/error_prone_annotations@2.3.4",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/error_prone_annotations-2.3.4.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/com.google.guava/failureaccess@1.0.1",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/failureaccess-1.0.1.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/com.google.guava/guava@30.1-jre",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/guava-30.1-jre.jar"
+            ],
+            "state": "evaluated",
+            "findings": [
+              {
+                "id": "GHSA-5mg8-w23w-74h3",
+                "url": "https://osv.dev/vulnerability/GHSA-5mg8-w23w-74h3",
+                "type": "vulnerability",
+                "fixed": "32.0.0-android",
+                "title": "Information Disclosure in Guava",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2020-8908",
+                  "SNYK-JAVA-COMGOOGLEGUAVA-1015415"
+                ],
+                "version": "30.1-jre",
+                "severity": "LOW",
+                "component": "com.google.guava:guava"
+              },
+              {
+                "id": "GHSA-7g45-4rm6-3mm3",
+                "url": "https://osv.dev/vulnerability/GHSA-7g45-4rm6-3mm3",
+                "type": "vulnerability",
+                "fixed": "32.0.0-android",
+                "title": "Guava vulnerable to insecure use of temporary directory",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2023-2976"
+                ],
+                "version": "30.1-jre",
+                "severity": "MEDIUM",
+                "component": "com.google.guava:guava"
+              },
+              {
+                "id": "GHSA-xxph-c9ww-hj94",
+                "url": "https://osv.dev/vulnerability/GHSA-xxph-c9ww-hj94",
+                "type": "vulnerability",
+                "fixed": "33.7.2",
+                "title": "Google Guava: CompactHashMap/CompactHashSet/MapMakerInternalMap deserialization triggers uncontrolled memory allocation",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2026-102554"
+                ],
+                "version": "30.1-jre",
+                "severity": "HIGH",
+                "component": "com.google.guava:guava"
+              }
+            ]
+          },
+          {
+            "purl": "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/com.google.j2objc/j2objc-annotations@1.3",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/j2objc-annotations-1.3.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/com.jhlabs/filters@2.0.235",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/filters-2.0.235.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/commons-fileupload/commons-fileupload@1.5",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/commons-fileupload-1.5.jar"
+            ],
+            "state": "evaluated",
+            "findings": [
+              {
+                "id": "GHSA-vv7r-c36w-3prj",
+                "url": "https://osv.dev/vulnerability/GHSA-vv7r-c36w-3prj",
+                "type": "vulnerability",
+                "fixed": "1.6.0",
+                "title": "Apache Commons FileUpload, Apache Commons FileUpload: FileUpload DoS via part headers",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2025-48976"
+                ],
+                "version": "1.5",
+                "severity": "HIGH",
+                "component": "commons-fileupload:commons-fileupload"
+              }
+            ]
+          },
+          {
+            "purl": "pkg:maven/commons-io/commons-io@2.15.1",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/commons-io-2.15.1.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/commons-io/commons-io@2.8.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/velocity-engine-core-2.3.jar"
+            ],
+            "state": "evaluated",
+            "findings": [
+              {
+                "id": "GHSA-78wr-2p64-hpwj",
+                "url": "https://osv.dev/vulnerability/GHSA-78wr-2p64-hpwj",
+                "type": "vulnerability",
+                "fixed": "2.14.0",
+                "title": "Apache Commons IO: Possible denial of service attack on untrusted input to XmlStreamReader",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2024-47554"
+                ],
+                "version": "2.8.0",
+                "severity": "HIGH",
+                "component": "commons-io:commons-io"
+              }
+            ]
+          },
+          {
+            "purl": "pkg:maven/jakarta.ejb/jakarta.ejb-api@3.2.6",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jakarta.ejb-api-3.2.6.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/jakarta.enterprise/jakarta.enterprise.cdi-api@2.0.2",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jakarta.enterprise.cdi-api-2.0.2.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/jakarta.inject/jakarta.inject-api@1.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jakarta.inject-api-1.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/jakarta.interceptor/jakarta.interceptor-api@1.2.5",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jakarta.interceptor-api-1.2.5.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/jakarta.transaction/jakarta.transaction-api@1.3.2",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jakarta.transaction-api-1.3.2.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/jakarta.validation/jakarta.validation-api@2.0.2",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jakarta.validation-api-2.0.2.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.commons/commons-collections4@4.4",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/commons-collections4-4.4.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.commons/commons-lang3@3.14.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/commons-lang3-3.14.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": [
+              {
+                "id": "GHSA-j288-q9x7-2f5v",
+                "url": "https://osv.dev/vulnerability/GHSA-j288-q9x7-2f5v",
+                "type": "vulnerability",
+                "fixed": "3.18.0",
+                "title": "Apache Commons Lang is vulnerable to Uncontrolled Recursion when processing long inputs",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2025-48924"
+                ],
+                "version": "3.14.0",
+                "severity": "MEDIUM",
+                "component": "org.apache.commons:commons-lang3"
+              }
+            ]
+          },
+          {
+            "purl": "pkg:maven/org.apache.velocity/velocity-engine-core@2.3",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/velocity-engine-core-2.3.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-auth-roles@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/wicket-auth-roles-9.18.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": [
+              {
+                "id": "GHSA-qpjw-p3jg-59j6",
+                "url": "https://osv.dev/vulnerability/GHSA-qpjw-p3jg-59j6",
+                "type": "vulnerability",
+                "fixed": "10.9.0",
+                "title": "Apache Wicket has a Session Fixation issue",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2026-40010"
+                ],
+                "version": "9.18.0",
+                "severity": "CRITICAL",
+                "component": "org.apache.wicket:wicket-auth-roles"
+              }
+            ]
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-bean-validation@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/wicket-bean-validation-9.18.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-cdi@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/wicket-cdi-9.18.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-core@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/wicket-core-9.18.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": [
+              {
+                "id": "GHSA-3gmf-p6r4-q8m6",
+                "url": "https://osv.dev/vulnerability/GHSA-3gmf-p6r4-q8m6",
+                "type": "vulnerability",
+                "fixed": "10.9.0",
+                "title": "Apache Wicket has a Path Traversal issue",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2026-43975"
+                ],
+                "version": "9.18.0",
+                "severity": "MEDIUM",
+                "component": "org.apache.wicket:wicket-core"
+              },
+              {
+                "id": "GHSA-9cxr-76pm-j3wf",
+                "url": "https://osv.dev/vulnerability/GHSA-9cxr-76pm-j3wf",
+                "type": "vulnerability",
+                "fixed": "10.3.0, 8.17.0, 9.19.0",
+                "title": "Apache Wicket: An attacker can intentionally trigger a memory leak",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2024-53299"
+                ],
+                "version": "9.18.0",
+                "severity": "MEDIUM",
+                "component": "org.apache.wicket:wicket-core"
+              }
+            ]
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-devutils@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/wicket-devutils-9.18.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-examples@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-extensions@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/wicket-extensions-9.18.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-guice@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/wicket-guice-9.18.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-ioc@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/wicket-ioc-9.18.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-jmx@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/wicket-jmx-9.18.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-native-websocket-core@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/wicket-native-websocket-core-9.18.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-native-websocket-javax@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/wicket-native-websocket-javax-9.18.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-request@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/wicket-request-9.18.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-spring@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/wicket-spring-9.18.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-util@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/wicket-util-9.18.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.apache.wicket/wicket-velocity@9.18.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/wicket-velocity-9.18.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.codelibs/jhighlight@1.0.3",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jhighlight-1.0.3.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.danekja/jdk-serializable-functional@1.9.0",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jdk-serializable-functional-1.9.0.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.eclipse.jetty/jetty-http@9.4.54.v20240208",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jetty-http-9.4.54.v20240208.jar"
+            ],
+            "state": "evaluated",
+            "findings": [
+              {
+                "id": "GHSA-355h-qmc2-wpwf",
+                "url": "https://osv.dev/vulnerability/GHSA-355h-qmc2-wpwf",
+                "type": "vulnerability",
+                "fixed": "10.0.28, 11.0.29, 12.0.33, 12.1.7, 9.4.60",
+                "title": "Jetty has HTTP Request Smuggling via Chunked Extension Quoted-String Parsing",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2026-2332"
+                ],
+                "version": "9.4.54.v20240208",
+                "severity": "HIGH",
+                "component": "org.eclipse.jetty:jetty-http"
+              },
+              {
+                "id": "GHSA-qh8g-58pp-2wxh",
+                "url": "https://osv.dev/vulnerability/GHSA-qh8g-58pp-2wxh",
+                "type": "vulnerability",
+                "fixed": "12.0.12",
+                "title": "Eclipse Jetty URI parsing of invalid authority",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2024-6763"
+                ],
+                "version": "9.4.54.v20240208",
+                "severity": "MEDIUM",
+                "component": "org.eclipse.jetty:jetty-http"
+              },
+              {
+                "id": "GHSA-wjpw-4j6x-6rwh",
+                "url": "https://osv.dev/vulnerability/GHSA-wjpw-4j6x-6rwh",
+                "type": "vulnerability",
+                "fixed": "12.0.31, 12.1.5",
+                "title": "org.eclipse.jetty:jetty-http has different parsing of invalid URIs",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2025-11143"
+                ],
+                "version": "9.4.54.v20240208",
+                "severity": "LOW",
+                "component": "org.eclipse.jetty:jetty-http"
+              }
+            ]
+          },
+          {
+            "purl": "pkg:maven/org.eclipse.jetty/jetty-io@9.4.54.v20240208",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jetty-io-9.4.54.v20240208.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.eclipse.jetty/jetty-security@9.4.54.v20240208",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jetty-security-9.4.54.v20240208.jar"
+            ],
+            "state": "evaluated",
+            "findings": [
+              {
+                "id": "GHSA-2fvj-hgj9-j2gr",
+                "url": "https://osv.dev/vulnerability/GHSA-2fvj-hgj9-j2gr",
+                "type": "vulnerability",
+                "fixed": "10.0.31, 11.0.31, 12.0.36, 12.1.10, 9.4.63",
+                "title": "Eclipse Jetty Digest Authentication: ISO-8859-1 lossy encoding allows authentication bypass via character substitution",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2026-10050"
+                ],
+                "version": "9.4.54.v20240208",
+                "severity": "HIGH",
+                "component": "org.eclipse.jetty:jetty-security"
+              }
+            ]
+          },
+          {
+            "purl": "pkg:maven/org.eclipse.jetty/jetty-server@9.4.54.v20240208",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jetty-server-9.4.54.v20240208.jar"
+            ],
+            "state": "evaluated",
+            "findings": [
+              {
+                "id": "GHSA-7p3p-8qv8-m2vh",
+                "url": "https://osv.dev/vulnerability/GHSA-7p3p-8qv8-m2vh",
+                "type": "vulnerability",
+                "fixed": "12.0.35, 12.1.9",
+                "title": "Eclipse Jetty: HTTP Authority/Host mismatch",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2026-6790"
+                ],
+                "version": "9.4.54.v20240208",
+                "severity": "MEDIUM",
+                "component": "org.eclipse.jetty:jetty-server"
+              },
+              {
+                "id": "GHSA-g8m5-722r-8whq",
+                "url": "https://osv.dev/vulnerability/GHSA-g8m5-722r-8whq",
+                "type": "vulnerability",
+                "fixed": "10.0.24, 11.0.24, 12.0.9, 9.4.56",
+                "title": "Eclipse Jetty's ThreadLimitHandler.getRemote() vulnerable to remote DoS attacks",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2024-8184"
+                ],
+                "version": "9.4.54.v20240208",
+                "severity": "MEDIUM",
+                "component": "org.eclipse.jetty:jetty-server"
+              },
+              {
+                "id": "GHSA-q4rv-gq96-w7c5",
+                "url": "https://osv.dev/vulnerability/GHSA-q4rv-gq96-w7c5",
+                "type": "vulnerability",
+                "fixed": "9.4.57.v20241219",
+                "title": "**UNSUPPORTED WHEN ASSIGNED** GzipHandler causes part of request body to be seen as request body of a separate request",
+                "source": "OSV",
+                "aliases": [
+                  "CVE-2024-13009"
+                ],
+                "version": "9.4.54.v20240208",
+                "severity": "HIGH",
+                "component": "org.eclipse.jetty:jetty-server"
+              }
+            ]
+          },
+          {
+            "purl": "pkg:maven/org.eclipse.jetty/jetty-servlet@9.4.54.v20240208",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jetty-servlet-9.4.54.v20240208.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.eclipse.jetty/jetty-util-ajax@9.4.54.v20240208",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jetty-util-ajax-9.4.54.v20240208.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.eclipse.jetty/jetty-util@9.4.54.v20240208",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jetty-util-9.4.54.v20240208.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.eclipse.jetty/jetty-webapp@9.4.54.v20240208",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jetty-webapp-9.4.54.v20240208.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.eclipse.jetty/jetty-xml@9.4.54.v20240208",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jetty-xml-9.4.54.v20240208.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.hibernate.validator/hibernate-validator@6.2.5.Final",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/hibernate-validator-6.2.5.Final.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.jboss.classfilewriter/jboss-classfilewriter@1.2.5.Final",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jboss-classfilewriter-1.2.5.Final.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.jboss.logging/jboss-logging@3.4.1.Final",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jboss-logging-3.4.1.Final.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.jboss.spec.javax.annotation/jboss-annotations-api_1.3_spec@2.0.1.Final",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jboss-annotations-api_1.3_spec-2.0.1.Final.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.jboss.spec.javax.el/jboss-el-api_3.0_spec@2.0.0.Final",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jboss-el-api_3.0_spec-2.0.0.Final.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.jboss.spec.javax.interceptor/jboss-interceptors-api_1.2_spec@2.0.0.Final",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jboss-interceptors-api_1.2_spec-2.0.0.Final.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.jboss.weld.environment/weld-environment-common@3.1.9.Final",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/weld-environment-common-3.1.9.Final.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.jboss.weld.module/weld-jsf@3.1.9.Final",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/weld-jsf-3.1.9.Final.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.jboss.weld.module/weld-web@3.1.9.Final",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/weld-web-3.1.9.Final.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.jboss.weld.probe/weld-probe-core@3.1.9.Final",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/weld-probe-core-3.1.9.Final.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.jboss.weld.servlet/weld-servlet-core@3.1.9.Final",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/weld-servlet-core-3.1.9.Final.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.jboss.weld/weld-api@3.1.SP4",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/weld-api-3.1.SP4.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.jboss.weld/weld-core-impl@3.1.9.Final",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/weld-core-impl-3.1.9.Final.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.jboss.weld/weld-spi@3.1.SP4",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/weld-spi-3.1.SP4.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.slf4j/jcl-over-slf4j@2.0.12",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/jcl-over-slf4j-2.0.12.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.12",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/slf4j-api-2.0.12.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          },
+          {
+            "purl": "pkg:maven/org.slf4j/slf4j-simple@2.0.12",
+            "paths": [
+              "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/slf4j-simple-2.0.12.jar"
+            ],
+            "state": "evaluated",
+            "findings": []
+          }
+        ],
+        "error_purls": 0,
+        "feed_config": {
+          "openssf": true,
+          "osv_vuln": true
+        },
+        "finding_count": 16,
+        "evaluated_purls": 67,
+        "unknown_archives": [
+          "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/aopalliance-1.0.jar",
+          "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/asm-9.6.jar",
+          "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/checker-qual-3.5.0.jar",
+          "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/guice-5.1.0.jar",
+          "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/javax.inject-1.jar",
+          "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/spring-aop-5.3.32.jar",
+          "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/spring-beans-5.3.32.jar",
+          "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/spring-context-5.3.32.jar",
+          "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/spring-core-5.3.32.jar",
+          "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/spring-expression-5.3.32.jar",
+          "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/spring-jcl-5.3.32.jar",
+          "sha256:74c3a02ad451a600844278b46f48a726feb7980b8dbdb6bb64724f0fdb41bf35!/WEB-INF/lib/spring-web-5.3.32.jar"
+        ],
+        "dependency_completeness": "unknown"
+      }
+    }
+  },
+  "auth_before_parsing": true,
+  "no_store": true,
+  "invalid_uuid_400": true,
+  "unknown_uuid_404": true,
+  "corrupt_evidence_409": true,
+  "read_only": true,
+  "scope": "Standalone API TestServer + own PG; prior real WAR/OSV, no live route/GUI or network feeds"
+}

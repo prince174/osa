@@ -1,0 +1,61 @@
+{
+  "pass": true,
+  "kind": "maven",
+  "subject": "com.facebook.soloader:soloader",
+  "version": "0.10.5",
+  "repository": "osa-cross-maven",
+  "scan_id": 3573,
+  "findings": 0,
+  "inventory_count": 1,
+  "purl_type": "maven",
+  "ecosystem_packages": [
+    {
+      "purl": "pkg:maven/com.facebook.soloader/soloader@0.10.5"
+    }
+  ],
+  "receipts": [
+    {
+      "id": "37ea22db-0ed9-2165-6c4c-1ac44a9a13ad",
+      "kind": "maven",
+      "repository": "osa-cross-maven",
+      "subject": "com.facebook.soloader:soloader",
+      "version": "0.10.5",
+      "wave": 0,
+      "bytes": 91957,
+      "sha1": "56c5199825ebfe8638af6912fb00fa2f120846e1",
+      "format": "Android AAR",
+      "sha256": "ac1d6d97e52c3fe40ff6dff7b8ab8ed7cb58122b3f232beae0058cbf6a21e9ce",
+      "scan_id": 3573,
+      "findings": 0,
+      "gui_link": "/#report-3573"
+    },
+    {
+      "id": "0045f0c5-fcfd-415b-c367-a555783eb160",
+      "kind": "maven",
+      "repository": "osa-cross-maven",
+      "subject": "com.facebook.soloader:soloader",
+      "version": "0.10.5",
+      "wave": 1,
+      "bytes": 91957,
+      "sha1": "56c5199825ebfe8638af6912fb00fa2f120846e1",
+      "format": "Android AAR",
+      "sha256": "ac1d6d97e52c3fe40ff6dff7b8ab8ed7cb58122b3f232beae0058cbf6a21e9ce",
+      "scan_id": 3573,
+      "findings": 0,
+      "gui_link": "/#report-3573"
+    }
+  ],
+  "aar": {
+    "public_url": "https://repo.maven.apache.org/maven2/com/facebook/soloader/soloader/0.10.5/soloader-0.10.5.aar",
+    "sha256": "ac1d6d97e52c3fe40ff6dff7b8ab8ed7cb58122b3f232beae0058cbf6a21e9ce",
+    "sha1": "56c5199825ebfe8638af6912fb00fa2f120846e1",
+    "bytes": 91957,
+    "pom_packaging": "aar",
+    "manifest_present": true,
+    "class_count": 58,
+    "osv_cache": {
+      "fresh": true,
+      "advisories": 0
+    }
+  }
+}

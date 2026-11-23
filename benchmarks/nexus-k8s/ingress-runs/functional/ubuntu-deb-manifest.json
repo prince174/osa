@@ -1,0 +1,8 @@
+{
+  "name": "library/ubuntu",
+  "tag": "22.04",
+  "digest": "sha256:b682e31336cc8e0a73ed91ab32b7a95e32591c5ff09994490a20accf9b3600f9",
+  "platform": "linux/amd64",
+  "compressed_layers_bytes": 30069815,
+  "layers": 1
+}

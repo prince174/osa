@@ -1,0 +1,12 @@
+{
+  "pass": true,
+  "approved_composer_coordinates": true,
+  "migration_preserves_disabled_feed": true,
+  "metadata_head_invalid_paths_ignored": true,
+  "durable_uuid_replay": true,
+  "osv_vulnerability_malware_fixture": true,
+  "fresh_offline_cache": true,
+  "stale_outage_rejected": true,
+  "report_api": true,
+  "fixture_only": true
+}

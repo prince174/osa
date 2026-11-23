@@ -1,0 +1,1 @@
+{"own_containers": ["osa-jvm-outage-pg-eb45190a", "osa-jvm-outage-held-eb45190a", "osa-jvm-outage-recovered-eb45190a", "osa-jvm-outage-buffered-eb45190a"], "own_volumes": ["osa-jvm-outage-data-eb45190a", "osa-jvm-outage-spool-eb45190a"], "removed": true}

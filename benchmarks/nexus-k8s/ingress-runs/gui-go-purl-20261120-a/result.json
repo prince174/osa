@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "retention_form_saved": true,
+  "original_restored": true,
+  "registration_panel": true,
+  "image_days": 30,
+  "reports_verified": [
+    {
+      "id": 2862,
+      "subject": "library/golang",
+      "findings": 954
+    }
+  ]
+}

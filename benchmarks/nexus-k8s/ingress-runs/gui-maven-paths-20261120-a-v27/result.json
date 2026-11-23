@@ -1,0 +1,40 @@
+{
+  "pass": true,
+  "retention_form_saved": true,
+  "original_restored": true,
+  "registration_panel": true,
+  "image_days": 30,
+  "reports_verified": [
+    {
+      "id": 3471,
+      "subject": "library/maven",
+      "findings": 290,
+      "counts": {
+        "finding_records": 290,
+        "unique_component_advisories": 290,
+        "distinct_advisory_ids": 153,
+        "inventory_records": 140,
+        "unique_components": 140,
+        "findings_without_target": 0,
+        "inventory_without_target": 0
+      },
+      "image_malware_eligibility": {
+        "enabled": true,
+        "eligible_records": 50,
+        "eligible_unique_purls": 50,
+        "unsupported_records": 90,
+        "without_purl_records": 0,
+        "supported_purl_types": [
+          "cargo",
+          "composer",
+          "gem",
+          "golang",
+          "maven",
+          "npm",
+          "nuget",
+          "pypi"
+        ]
+      }
+    }
+  ]
+}

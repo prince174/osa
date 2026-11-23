@@ -1,0 +1,38 @@
+{
+  "pass": true,
+  "kind": "nuget",
+  "subject": "newtonsoft.json",
+  "version": "12.0.1",
+  "repository_created": false,
+  "scan_id": 3420,
+  "findings": 1,
+  "inventory_count": 1,
+  "ecosystem_packages": [
+    {
+      "name": "newtonsoft.json",
+      "purl": "pkg:nuget/newtonsoft.json@12.0.1",
+      "type": "nuget",
+      "version": "12.0.1"
+    }
+  ],
+  "purl_type": "nuget",
+  "registrations": 2,
+  "receipts": [
+    {
+      "id": "90660a65-12b8-b97e-10a2-05360e254be1",
+      "bytes": 3407949,
+      "sha256": "e177f7459ac9a26021de3699ac40095f7a0f98ea30195f320c1f58de1d03c385"
+    },
+    {
+      "id": "df667246-ef78-140f-2e56-9e9e4d008752",
+      "bytes": 3407949,
+      "sha256": "e177f7459ac9a26021de3699ac40095f7a0f98ea30195f320c1f58de1d03c385"
+    }
+  ],
+  "osv_cache": {
+    "fresh": true,
+    "advisories": 1
+  },
+  "standard_dotnet_restore": false,
+  "protocol": "NuGet V3 .nupkg, public SHA-256 comparison; no module code executed"
+}

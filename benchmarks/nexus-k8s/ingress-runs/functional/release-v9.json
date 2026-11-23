@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "image": "osa-proxy:ingress-digest-v9",
+  "manifest": "sha256:9946edc98bd01a47f1454d501e68b1da8f31c9c053d45cfac97f4d9697a387e8",
+  "runtime_matches_workspace": true,
+  "runtime_hashes": {
+    "osa.py": "c363309835a60a07990f1f1bb3f87f1080d775e75deadd057dcba95bed032614",
+    "operations.py": "c21505a6d76390f8da02a0d4ccc1e891c1242c0c1aa24fc704554e27d891a312",
+    "image_store.py": "a3cd0a1f97b1b7e7e25c118da270cc6efd1a1c6f8bee94fd95e96cf9f5223322",
+    "ingress.py": "ef8bf95883d2fcccd7cd25be0fc405c936d82d6068dd4c66580c3d6c2843306c",
+    "durable_spool.py": "7bc68fee16fff9159539b59ef16deb269f7c24e05eeb3ed0b401e33ae128872b",
+    "db_logging.py": "b23d5107aece6a6be0f22eaa23001efe8e1468913fcca451701996ef59fee4f3",
+    "schema.sql": "c60583cd5b1782ec8b37e88df04cedd7c07870b5e71132851ad7e77119ee1525",
+    "index.html": "2da8b3bdc53c063446b7a70afa588d816ce1f16f2fe3a531a09926f2d90b2d5b",
+    "trivy_cache.py": "5a32aa53f74935d0ab40eef8a1649f253de0a47e9261740edf21523bb3540331"
+  },
+  "changes_from_v8": [
+    "osa.py",
+    "index.html"
+  ],
+  "gui_scheduler_state": "idle",
+  "gui_scheduler_detail": "No active expired PURL entries; refresh/failure paths verified on isolated PostgreSQL and fixture OSV"
+}

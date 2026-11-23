@@ -1,0 +1,95 @@
+{
+  "pass": true,
+  "download_rows": [
+    {
+      "id": "177d6753-3461-482d-9127-39dfc05918ce",
+      "kind": "npm",
+      "subject": "lodash",
+      "version": "4.17.20",
+      "phase": "done",
+      "success": true,
+      "reused": false,
+      "state": "done",
+      "scan_id": 2
+    },
+    {
+      "id": "7590417f-43e7-6bc7-e185-2a0d16b56fc2",
+      "kind": "npm",
+      "subject": "@types/semver",
+      "version": "7.5.8",
+      "phase": "done",
+      "success": true,
+      "reused": false,
+      "state": "done",
+      "scan_id": 3
+    },
+    {
+      "id": "865d3120-3ebf-b90f-a857-3e74e9d31ed8",
+      "kind": "maven",
+      "subject": "org.apache.commons:commons-lang3",
+      "version": "3.14.0",
+      "phase": "done",
+      "success": true,
+      "reused": false,
+      "state": "done",
+      "scan_id": 1
+    },
+    {
+      "id": "8aa9df99-776e-a51a-2e9b-17f8036b37ee",
+      "kind": "maven",
+      "subject": "org.apache.commons:commons-lang3",
+      "version": "3.14.0",
+      "phase": "done",
+      "success": true,
+      "reused": false,
+      "state": "done",
+      "scan_id": 1
+    },
+    {
+      "id": "8bda0472-34c0-4a58-1da6-a0bd010a1cab",
+      "kind": "npm",
+      "subject": "lodash",
+      "version": "4.17.20",
+      "phase": "done",
+      "success": true,
+      "reused": false,
+      "state": "done",
+      "scan_id": 2
+    },
+    {
+      "id": "aa8f332d-b2f8-86ab-62fb-6ef031208d9b",
+      "kind": "npm",
+      "subject": "@types/semver",
+      "version": "7.5.8",
+      "phase": "done",
+      "success": true,
+      "reused": false,
+      "state": "done",
+      "scan_id": 3
+    },
+    {
+      "id": "659b048e-91bd-f569-bba5-34210705a60b",
+      "kind": "cargo",
+      "subject": "time",
+      "version": "0.1.44",
+      "phase": "done",
+      "success": true,
+      "reused": false,
+      "state": "done",
+      "scan_id": 3446
+    },
+    {
+      "id": "9cc23710-6f41-6b55-b86a-8898e9c6a166",
+      "kind": "cargo",
+      "subject": "time",
+      "version": "0.1.44",
+      "phase": "done",
+      "success": true,
+      "reused": false,
+      "state": "done",
+      "scan_id": 3446
+    }
+  ],
+  "active_packages_saved_result_reused": 0,
+  "scan_every_event_override": "1"
+}

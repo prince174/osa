@@ -1,0 +1,8 @@
+{
+  "pass": true,
+  "change": "GUI harness waits for a new document identity and complete readyState after reload before navigating",
+  "trace": "navigation-1795157642243.json",
+  "runtime_unchanged": "ingress-digest-v10",
+  "original_timeout_cause_established": false,
+  "controlled_reload_experiments": "Legacy and guarded tests both passed; delayed document response did not reproduce the prior timeout. Experimental interception flags removed."
+}

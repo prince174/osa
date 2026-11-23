@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "repository": {
+    "type": "Java",
+    "subtype": "Maven / Gradle",
+    "kind": "maven",
+    "name": "osa-cross-maven",
+    "upstream": "https://repo.maven.apache.org",
+    "downloads": 89,
+    "last": "2026-11-21T08:29:30.337586+00:00",
+    "paths": [
+      "/repository/osa-cross-maven/"
+    ],
+    "origins": [
+      "observed"
+    ],
+    "path": "/repository/osa-cross-maven/"
+  }
+}

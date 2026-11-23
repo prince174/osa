@@ -1,0 +1,215 @@
+{
+  "outcome": "GUI condition timed out: document.body.innerText.includes(\"Хранение и очистка\")",
+  "trace": [
+    {
+      "event": "lifecycle",
+      "name": "commit",
+      "time": 318499.498316
+    },
+    {
+      "event": "lifecycle",
+      "name": "DOMContentLoaded",
+      "time": 318499.506264
+    },
+    {
+      "event": "lifecycle",
+      "name": "load",
+      "time": 318499.507334
+    },
+    {
+      "event": "lifecycle",
+      "name": "networkAlmostIdle",
+      "time": 318499.570718
+    },
+    {
+      "event": "lifecycle",
+      "name": "networkIdle",
+      "time": 318501.182144
+    },
+    {
+      "event": "lifecycle",
+      "name": "init",
+      "time": 320331.006327
+    },
+    {
+      "event": "lifecycle",
+      "name": "DOMContentLoaded",
+      "time": 320331.01107
+    },
+    {
+      "event": "lifecycle",
+      "name": "load",
+      "time": 320331.012263
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstMeaningfulPaintCandidate",
+      "time": 320331.031984
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstContentfulPaint",
+      "time": 320331.031984
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstPaint",
+      "time": 320331.031984
+    },
+    {
+      "event": "lifecycle",
+      "name": "init",
+      "time": 320331.160507
+    },
+    {
+      "event": "request",
+      "id": "39540.5181",
+      "path": "/api/feeds",
+      "time": 320331.169315
+    },
+    {
+      "event": "lifecycle",
+      "name": "DOMContentLoaded",
+      "time": 320331.169644
+    },
+    {
+      "event": "lifecycle",
+      "name": "load",
+      "time": 320331.170755
+    },
+    {
+      "event": "reload_return",
+      "old_document": false
+    },
+    {
+      "event": "response",
+      "id": "39540.5181",
+      "status": 200,
+      "ms": 7
+    },
+    {
+      "event": "request",
+      "id": "39540.5182",
+      "path": "/api/dashboard",
+      "time": 320331.177368
+    },
+    {
+      "event": "request",
+      "id": "39540.5183",
+      "path": "/api/events",
+      "time": 320331.177454
+    },
+    {
+      "event": "request",
+      "id": "39540.5184",
+      "path": "/api/policy",
+      "time": 320331.185555
+    },
+    {
+      "event": "request",
+      "id": "39540.5185",
+      "path": "/api/feeds",
+      "time": 320331.185677
+    },
+    {
+      "event": "request",
+      "id": "39540.5186",
+      "path": "/api/retention",
+      "time": 320331.185737
+    },
+    {
+      "event": "request",
+      "id": "39540.5187",
+      "path": "/api/downloads",
+      "time": 320331.185806
+    },
+    {
+      "event": "request",
+      "id": "39540.5188",
+      "path": "/api/image-results",
+      "time": 320331.185887
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstMeaningfulPaintCandidate",
+      "time": 320331.185588
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstContentfulPaint",
+      "time": 320331.185588
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstPaint",
+      "time": 320331.185588
+    },
+    {
+      "event": "response",
+      "id": "39540.5183",
+      "status": 200,
+      "ms": 13
+    },
+    {
+      "event": "response",
+      "id": "39540.5185",
+      "status": 200,
+      "ms": 14
+    },
+    {
+      "event": "response",
+      "id": "39540.5184",
+      "status": 200,
+      "ms": 14
+    },
+    {
+      "event": "response",
+      "id": "39540.5186",
+      "status": 200,
+      "ms": 16
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstMeaningfulPaintCandidate",
+      "time": 320331.194724
+    },
+    {
+      "event": "response",
+      "id": "39540.5188",
+      "status": 200,
+      "ms": 23
+    },
+    {
+      "event": "response",
+      "id": "39540.5182",
+      "status": 200,
+      "ms": 64
+    },
+    {
+      "event": "lifecycle",
+      "name": "networkAlmostIdle",
+      "time": 320331.208813
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstMeaningfulPaint",
+      "time": 320331.194724
+    },
+    {
+      "event": "lifecycle",
+      "name": "InteractiveTime",
+      "time": 320331.185588
+    },
+    {
+      "event": "failure_dom",
+      "data": {
+        "title": "Настройки",
+        "error": "",
+        "appHidden": false,
+        "nav": [
+          "Настройки"
+        ]
+      }
+    }
+  ]
+}

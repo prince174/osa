@@ -1,0 +1,960 @@
+{
+  "pass": true,
+  "subject": "library/drupal",
+  "digest": "sha256:8020a057a98adfef7be9909556e8968114c268b1946410305227c5028a351159",
+  "scan_id": 3462,
+  "purl_type": "composer",
+  "inventory_count": 115,
+  "ecosystem_packages": [
+    {
+      "name": "asm89/stack-cors",
+      "purl": "pkg:composer/asm89/stack-cors@v2.2.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v2.2.0"
+    },
+    {
+      "name": "composer/installers",
+      "purl": "pkg:composer/composer/installers@v2.3.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v2.3.0"
+    },
+    {
+      "name": "composer/semver",
+      "purl": "pkg:composer/composer/semver@3.4.3",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "3.4.3"
+    },
+    {
+      "name": "doctrine/annotations",
+      "purl": "pkg:composer/doctrine/annotations@2.0.2",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "2.0.2"
+    },
+    {
+      "name": "doctrine/deprecations",
+      "purl": "pkg:composer/doctrine/deprecations@1.1.5",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "1.1.5"
+    },
+    {
+      "name": "doctrine/lexer",
+      "purl": "pkg:composer/doctrine/lexer@2.1.1",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "2.1.1"
+    },
+    {
+      "name": "drupal/core",
+      "purl": "pkg:composer/drupal/core@11.1.7",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "11.1.7"
+    },
+    {
+      "name": "drupal/core-composer-scaffold",
+      "purl": "pkg:composer/drupal/core-composer-scaffold@11.1.7",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "11.1.7"
+    },
+    {
+      "name": "drupal/core-project-message",
+      "purl": "pkg:composer/drupal/core-project-message@11.1.7",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "11.1.7"
+    },
+    {
+      "name": "drupal/core-recommended",
+      "purl": "pkg:composer/drupal/core-recommended@11.1.7",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "11.1.7"
+    },
+    {
+      "name": "egulias/email-validator",
+      "purl": "pkg:composer/egulias/email-validator@4.0.4",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "4.0.4"
+    },
+    {
+      "name": "guzzlehttp/guzzle",
+      "purl": "pkg:composer/guzzlehttp/guzzle@7.9.3",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "7.9.3"
+    },
+    {
+      "name": "guzzlehttp/promises",
+      "purl": "pkg:composer/guzzlehttp/promises@2.0.4",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "2.0.4"
+    },
+    {
+      "name": "guzzlehttp/psr7",
+      "purl": "pkg:composer/guzzlehttp/psr7@2.7.1",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "2.7.1"
+    },
+    {
+      "name": "masterminds/html5",
+      "purl": "pkg:composer/masterminds/html5@2.9.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "2.9.0"
+    },
+    {
+      "name": "mck89/peast",
+      "purl": "pkg:composer/mck89/peast@v1.16.3",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v1.16.3"
+    },
+    {
+      "name": "pear/archive_tar",
+      "purl": "pkg:composer/pear/archive_tar@1.5.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "1.5.0"
+    },
+    {
+      "name": "pear/console_getopt",
+      "purl": "pkg:composer/pear/console_getopt@v1.4.3",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v1.4.3"
+    },
+    {
+      "name": "pear/pear-core-minimal",
+      "purl": "pkg:composer/pear/pear-core-minimal@v1.10.16",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v1.10.16"
+    },
+    {
+      "name": "pear/pear_exception",
+      "purl": "pkg:composer/pear/pear_exception@v1.0.2",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v1.0.2"
+    },
+    {
+      "name": "php-tuf/composer-stager",
+      "purl": "pkg:composer/php-tuf/composer-stager@v2.0.1",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v2.0.1"
+    },
+    {
+      "name": "psr/cache",
+      "purl": "pkg:composer/psr/cache@3.0.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "3.0.0"
+    },
+    {
+      "name": "psr/container",
+      "purl": "pkg:composer/psr/container@2.0.2",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "2.0.2"
+    },
+    {
+      "name": "psr/event-dispatcher",
+      "purl": "pkg:composer/psr/event-dispatcher@1.0.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "1.0.0"
+    },
+    {
+      "name": "psr/http-client",
+      "purl": "pkg:composer/psr/http-client@1.0.3",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "1.0.3"
+    },
+    {
+      "name": "psr/http-factory",
+      "purl": "pkg:composer/psr/http-factory@1.1.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "1.1.0"
+    },
+    {
+      "name": "psr/http-message",
+      "purl": "pkg:composer/psr/http-message@2.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "2.0"
+    },
+    {
+      "name": "psr/log",
+      "purl": "pkg:composer/psr/log@3.0.2",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "3.0.2"
+    },
+    {
+      "name": "ralouphie/getallheaders",
+      "purl": "pkg:composer/ralouphie/getallheaders@3.0.3",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "3.0.3"
+    },
+    {
+      "name": "revolt/event-loop",
+      "purl": "pkg:composer/revolt/event-loop@v1.0.7",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v1.0.7"
+    },
+    {
+      "name": "sebastian/diff",
+      "purl": "pkg:composer/sebastian/diff@5.1.1",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "5.1.1"
+    },
+    {
+      "name": "symfony/console",
+      "purl": "pkg:composer/symfony/console@v7.2.6",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.6"
+    },
+    {
+      "name": "symfony/dependency-injection",
+      "purl": "pkg:composer/symfony/dependency-injection@v7.2.6",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.6"
+    },
+    {
+      "name": "symfony/deprecation-contracts",
+      "purl": "pkg:composer/symfony/deprecation-contracts@v3.5.1",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v3.5.1"
+    },
+    {
+      "name": "symfony/error-handler",
+      "purl": "pkg:composer/symfony/error-handler@v7.2.5",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.5"
+    },
+    {
+      "name": "symfony/event-dispatcher",
+      "purl": "pkg:composer/symfony/event-dispatcher@v7.2.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.0"
+    },
+    {
+      "name": "symfony/event-dispatcher-contracts",
+      "purl": "pkg:composer/symfony/event-dispatcher-contracts@v3.5.1",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v3.5.1"
+    },
+    {
+      "name": "symfony/filesystem",
+      "purl": "pkg:composer/symfony/filesystem@v7.2.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.0"
+    },
+    {
+      "name": "symfony/finder",
+      "purl": "pkg:composer/symfony/finder@v7.2.2",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.2"
+    },
+    {
+      "name": "symfony/http-foundation",
+      "purl": "pkg:composer/symfony/http-foundation@v7.2.6",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.6"
+    },
+    {
+      "name": "symfony/http-kernel",
+      "purl": "pkg:composer/symfony/http-kernel@v7.2.6",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.6"
+    },
+    {
+      "name": "symfony/mailer",
+      "purl": "pkg:composer/symfony/mailer@v7.2.6",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.6"
+    },
+    {
+      "name": "symfony/mime",
+      "purl": "pkg:composer/symfony/mime@v7.2.6",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.6"
+    },
+    {
+      "name": "symfony/polyfill-ctype",
+      "purl": "pkg:composer/symfony/polyfill-ctype@v1.31.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v1.31.0"
+    },
+    {
+      "name": "symfony/polyfill-iconv",
+      "purl": "pkg:composer/symfony/polyfill-iconv@v1.31.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v1.31.0"
+    },
+    {
+      "name": "symfony/polyfill-intl-grapheme",
+      "purl": "pkg:composer/symfony/polyfill-intl-grapheme@v1.31.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v1.31.0"
+    },
+    {
+      "name": "symfony/polyfill-intl-idn",
+      "purl": "pkg:composer/symfony/polyfill-intl-idn@v1.31.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v1.31.0"
+    },
+    {
+      "name": "symfony/polyfill-intl-normalizer",
+      "purl": "pkg:composer/symfony/polyfill-intl-normalizer@v1.31.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v1.31.0"
+    },
+    {
+      "name": "symfony/polyfill-mbstring",
+      "purl": "pkg:composer/symfony/polyfill-mbstring@v1.31.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v1.31.0"
+    },
+    {
+      "name": "symfony/polyfill-php81",
+      "purl": "pkg:composer/symfony/polyfill-php81@v1.32.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v1.32.0"
+    },
+    {
+      "name": "symfony/polyfill-php83",
+      "purl": "pkg:composer/symfony/polyfill-php83@v1.32.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v1.32.0"
+    },
+    {
+      "name": "symfony/process",
+      "purl": "pkg:composer/symfony/process@v7.2.5",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.5"
+    },
+    {
+      "name": "symfony/psr-http-message-bridge",
+      "purl": "pkg:composer/symfony/psr-http-message-bridge@v7.2.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.0"
+    },
+    {
+      "name": "symfony/routing",
+      "purl": "pkg:composer/symfony/routing@v7.2.3",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.3"
+    },
+    {
+      "name": "symfony/serializer",
+      "purl": "pkg:composer/symfony/serializer@v7.2.6",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.6"
+    },
+    {
+      "name": "symfony/service-contracts",
+      "purl": "pkg:composer/symfony/service-contracts@v3.5.1",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v3.5.1"
+    },
+    {
+      "name": "symfony/string",
+      "purl": "pkg:composer/symfony/string@v7.2.6",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.6"
+    },
+    {
+      "name": "symfony/translation-contracts",
+      "purl": "pkg:composer/symfony/translation-contracts@v3.5.1",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v3.5.1"
+    },
+    {
+      "name": "symfony/validator",
+      "purl": "pkg:composer/symfony/validator@v7.2.6",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.6"
+    },
+    {
+      "name": "symfony/var-dumper",
+      "purl": "pkg:composer/symfony/var-dumper@v7.2.6",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.6"
+    },
+    {
+      "name": "symfony/var-exporter",
+      "purl": "pkg:composer/symfony/var-exporter@v7.2.6",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.6"
+    },
+    {
+      "name": "symfony/yaml",
+      "purl": "pkg:composer/symfony/yaml@v7.2.6",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v7.2.6"
+    },
+    {
+      "name": "twig/twig",
+      "purl": "pkg:composer/twig/twig@v3.19.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/vendor/composer/installed.json",
+      "version": "v3.19.0"
+    },
+    {
+      "name": "drupal/core",
+      "purl": "pkg:composer/drupal/core@9.8.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/web/core/modules/package_manager/tests/fixtures/fake_site/vendor/composer/installed.json",
+      "version": "9.8.0"
+    },
+    {
+      "name": "drupal/core-dev",
+      "purl": "pkg:composer/drupal/core-dev@9.8.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/web/core/modules/package_manager/tests/fixtures/fake_site/vendor/composer/installed.json",
+      "version": "9.8.0"
+    },
+    {
+      "name": "drupal/core-recommended",
+      "purl": "pkg:composer/drupal/core-recommended@9.8.0",
+      "type": "composer-vendor",
+      "target": "opt/drupal/web/core/modules/package_manager/tests/fixtures/fake_site/vendor/composer/installed.json",
+      "version": "9.8.0"
+    }
+  ],
+  "ecosystem_package_occurrences": 66,
+  "unique_ecosystem_purls": 66,
+  "distinct_ecosystem_targets": 2,
+  "report_counts": {
+    "finding_records": 399,
+    "unique_component_advisories": 399,
+    "distinct_advisory_ids": 271,
+    "inventory_records": 115,
+    "unique_components": 115,
+    "findings_without_target": 0,
+    "inventory_without_target": 0
+  },
+  "osv_purl_cache": [
+    {
+      "package": "pkg:composer/asm89/stack-cors@v2.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.557699+00"
+    },
+    {
+      "package": "pkg:composer/composer/installers@v2.3.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.571368+00"
+    },
+    {
+      "package": "pkg:composer/composer/semver@3.4.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.58484+00"
+    },
+    {
+      "package": "pkg:composer/doctrine/annotations@2.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.604718+00"
+    },
+    {
+      "package": "pkg:composer/doctrine/deprecations@1.1.5",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.61378+00"
+    },
+    {
+      "package": "pkg:composer/doctrine/lexer@2.1.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.648842+00"
+    },
+    {
+      "package": "pkg:composer/drupal/core@11.1.7",
+      "advisories": 27,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.675339+00"
+    },
+    {
+      "package": "pkg:composer/drupal/core-composer-scaffold@11.1.7",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.699887+00"
+    },
+    {
+      "package": "pkg:composer/drupal/core-project-message@11.1.7",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.715889+00"
+    },
+    {
+      "package": "pkg:composer/drupal/core-recommended@11.1.7",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.718638+00"
+    },
+    {
+      "package": "pkg:composer/egulias/email-validator@4.0.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.735779+00"
+    },
+    {
+      "package": "pkg:composer/guzzlehttp/guzzle@7.9.3",
+      "advisories": 9,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.749957+00"
+    },
+    {
+      "package": "pkg:composer/guzzlehttp/promises@2.0.4",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.758815+00"
+    },
+    {
+      "package": "pkg:composer/guzzlehttp/psr7@2.7.1",
+      "advisories": 4,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.790006+00"
+    },
+    {
+      "package": "pkg:composer/masterminds/html5@2.9.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.82192+00"
+    },
+    {
+      "package": "pkg:composer/mck89/peast@v1.16.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.827984+00"
+    },
+    {
+      "package": "pkg:composer/pear/archive_tar@1.5.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.846483+00"
+    },
+    {
+      "package": "pkg:composer/pear/console_getopt@v1.4.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.874075+00"
+    },
+    {
+      "package": "pkg:composer/pear/pear-core-minimal@v1.10.16",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.893784+00"
+    },
+    {
+      "package": "pkg:composer/pear/pear_exception@v1.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.902528+00"
+    },
+    {
+      "package": "pkg:composer/php-tuf/composer-stager@v2.0.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.915125+00"
+    },
+    {
+      "package": "pkg:composer/psr/cache@3.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.923731+00"
+    },
+    {
+      "package": "pkg:composer/psr/container@2.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.95908+00"
+    },
+    {
+      "package": "pkg:composer/psr/event-dispatcher@1.0.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:11.99884+00"
+    },
+    {
+      "package": "pkg:composer/psr/http-client@1.0.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.018908+00"
+    },
+    {
+      "package": "pkg:composer/psr/http-factory@1.1.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.039026+00"
+    },
+    {
+      "package": "pkg:composer/psr/http-message@2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.057787+00"
+    },
+    {
+      "package": "pkg:composer/psr/log@3.0.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.069797+00"
+    },
+    {
+      "package": "pkg:composer/ralouphie/getallheaders@3.0.3",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.078615+00"
+    },
+    {
+      "package": "pkg:composer/revolt/event-loop@v1.0.7",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.096135+00"
+    },
+    {
+      "package": "pkg:composer/sebastian/diff@5.1.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.099225+00"
+    },
+    {
+      "package": "pkg:composer/symfony/console@v7.2.6",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.118444+00"
+    },
+    {
+      "package": "pkg:composer/symfony/dependency-injection@v7.2.6",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.137384+00"
+    },
+    {
+      "package": "pkg:composer/symfony/deprecation-contracts@v3.5.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.15665+00"
+    },
+    {
+      "package": "pkg:composer/symfony/error-handler@v7.2.5",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.1756+00"
+    },
+    {
+      "package": "pkg:composer/symfony/event-dispatcher@v7.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.193625+00"
+    },
+    {
+      "package": "pkg:composer/symfony/event-dispatcher-contracts@v3.5.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.21382+00"
+    },
+    {
+      "package": "pkg:composer/symfony/filesystem@v7.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.235868+00"
+    },
+    {
+      "package": "pkg:composer/symfony/finder@v7.2.2",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.238183+00"
+    },
+    {
+      "package": "pkg:composer/symfony/http-foundation@v7.2.6",
+      "advisories": 3,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.256502+00"
+    },
+    {
+      "package": "pkg:composer/symfony/http-kernel@v7.2.6",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.259294+00"
+    },
+    {
+      "package": "pkg:composer/symfony/mailer@v7.2.6",
+      "advisories": 1,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.276881+00"
+    },
+    {
+      "package": "pkg:composer/symfony/mime@v7.2.6",
+      "advisories": 2,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.295749+00"
+    },
+    {
+      "package": "pkg:composer/symfony/polyfill-ctype@v1.31.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.299174+00"
+    },
+    {
+      "package": "pkg:composer/symfony/polyfill-iconv@v1.31.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.318687+00"
+    },
+    {
+      "package": "pkg:composer/symfony/polyfill-intl-grapheme@v1.31.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.338715+00"
+    },
+    {
+      "package": "pkg:composer/symfony/polyfill-intl-idn@v1.31.0",
+      "advisories": 1,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.357794+00"
+    },
+    {
+      "package": "pkg:composer/symfony/polyfill-intl-normalizer@v1.31.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.377687+00"
+    },
+    {
+      "package": "pkg:composer/symfony/polyfill-mbstring@v1.31.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.395989+00"
+    },
+    {
+      "package": "pkg:composer/symfony/polyfill-php81@v1.32.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.398786+00"
+    },
+    {
+      "package": "pkg:composer/symfony/polyfill-php83@v1.32.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.416657+00"
+    },
+    {
+      "package": "pkg:composer/symfony/process@v7.2.5",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.437522+00"
+    },
+    {
+      "package": "pkg:composer/symfony/psr-http-message-bridge@v7.2.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.473894+00"
+    },
+    {
+      "package": "pkg:composer/symfony/routing@v7.2.3",
+      "advisories": 2,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.523634+00"
+    },
+    {
+      "package": "pkg:composer/symfony/serializer@v7.2.6",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.561203+00"
+    },
+    {
+      "package": "pkg:composer/symfony/service-contracts@v3.5.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.577012+00"
+    },
+    {
+      "package": "pkg:composer/symfony/string@v7.2.6",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.582636+00"
+    },
+    {
+      "package": "pkg:composer/symfony/translation-contracts@v3.5.1",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.600061+00"
+    },
+    {
+      "package": "pkg:composer/symfony/validator@v7.2.6",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.602539+00"
+    },
+    {
+      "package": "pkg:composer/symfony/var-dumper@v7.2.6",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.639818+00"
+    },
+    {
+      "package": "pkg:composer/symfony/var-exporter@v7.2.6",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.642598+00"
+    },
+    {
+      "package": "pkg:composer/symfony/yaml@v7.2.6",
+      "advisories": 4,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.661437+00"
+    },
+    {
+      "package": "pkg:composer/twig/twig@v3.19.0",
+      "advisories": 14,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.674111+00"
+    },
+    {
+      "package": "pkg:composer/drupal/core@9.8.0",
+      "advisories": 46,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.682497+00"
+    },
+    {
+      "package": "pkg:composer/drupal/core-dev@9.8.0",
+      "advisories": 0,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.714042+00"
+    },
+    {
+      "package": "pkg:composer/drupal/core-recommended@9.8.0",
+      "advisories": 6,
+      "malware_advisories": 0,
+      "fresh": true,
+      "expires_at": "2026-11-21 00:23:12.740491+00"
+    }
+  ],
+  "public_osv_batch": true,
+  "physical_scans": 1,
+  "findings": 399,
+  "saved_result": {
+    "result_id": "2cb431fa-b6ee-4b6e-a9e6-cf106d174248",
+    "scanned_at": "2026-11-20 18:23:12.760621+00"
+  },
+  "policy_events_linked_to_result": 1,
+  "policy_events_with_inline_snapshot": 1,
+  "distinct_advisory_ids": 271,
+  "unique_component_advisories": 399,
+  "malware_findings": 0
+}

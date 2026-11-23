@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "retention_form_saved": true,
+  "original_restored": true,
+  "registration_panel": true,
+  "image_days": 30,
+  "reports_verified": [
+    {
+      "id": 3521,
+      "subject": "symfony/process",
+      "findings": 2,
+      "counts": {
+        "finding_records": 2,
+        "unique_component_advisories": 2,
+        "distinct_advisory_ids": 2,
+        "inventory_records": 1,
+        "unique_components": 1,
+        "findings_without_target": 2,
+        "inventory_without_target": 1
+      }
+    }
+  ]
+}

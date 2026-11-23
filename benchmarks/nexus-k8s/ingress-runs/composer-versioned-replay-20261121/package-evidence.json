@@ -1,0 +1,51 @@
+{
+  "pass": true,
+  "index_receipt": {
+    "url": "http://127.0.0.1:31550/repository/osa-composer-index-pilot/d98098cbe31e70c09f9b6ac543ec3eb31df45a6c78bc16ae682db39ab75fc058/packages.json",
+    "content_addressed": true,
+    "snapshot_digest": "d98098cbe31e70c09f9b6ac543ec3eb31df45a6c78bc16ae682db39ab75fc058",
+    "created": false,
+    "id": "3c4ab960-a104-2993-a395-042056e10d12",
+    "status": 200,
+    "sha256": "d98098cbe31e70c09f9b6ac543ec3eb31df45a6c78bc16ae682db39ab75fc058",
+    "bytes": 672,
+    "versions": 2
+  },
+  "unknown": null,
+  "kind": "composer",
+  "subject": "symfony/process",
+  "version": "4.4.1",
+  "repository": "osa-cross-composer",
+  "repository_created": false,
+  "scan_id": 3521,
+  "findings": 2,
+  "inventory_count": 1,
+  "ecosystem_packages": [
+    {
+      "name": "symfony/process",
+      "purl": "pkg:composer/symfony/process@4.4.1",
+      "type": "composer",
+      "version": "4.4.1"
+    }
+  ],
+  "purl_type": "composer",
+  "registrations": 2,
+  "receipts": [
+    {
+      "id": "391c8761-6bfa-bf32-10c9-cc46de56727a",
+      "bytes": 30788,
+      "sha256": "bf1bf43fa7b9c0c8d3c92132607caf68529a484934ca6c01a555535b8f88e24d"
+    },
+    {
+      "id": "54e115bf-b3ac-f876-6711-b5649c55dd9f",
+      "bytes": 30788,
+      "sha256": "bf1bf43fa7b9c0c8d3c92132607caf68529a484934ca6c01a555535b8f88e24d"
+    }
+  ],
+  "osv_cache": {
+    "fresh": true,
+    "advisories": 2
+  },
+  "standard_composer_client": false,
+  "protocol": "Approved Packagist metadata to GitHub codeload commit path; Nexus raw proxy; no PHP library code executed"
+}

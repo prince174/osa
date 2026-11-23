@@ -1,0 +1,14 @@
+{
+  "name": "symfony/process",
+  "version": "v4.4.0",
+  "version_normalized": "4.4.0.0",
+  "dist": {
+    "url": "https://api.github.com/repos/symfony/process/zipball/75ad33d9b6f25325ebc396d68ad86fd74bcfbb06",
+    "type": "zip",
+    "shasum": "",
+    "reference": "75ad33d9b6f25325ebc396d68ad86fd74bcfbb06"
+  },
+  "require": {
+    "php": "^7.1.3"
+  }
+}

@@ -1,0 +1,403 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: osa
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: osa-proxy
+  namespace: osa
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: osa-operations
+  namespace: osa
+rules:
+  - apiGroups: ["apps"]
+    resources: ["deployments/scale"]
+    resourceNames: ["osa-image-worker"]
+    verbs: ["get", "patch"]
+  - apiGroups: ["metrics.k8s.io"]
+    resources: ["pods"]
+    verbs: ["list"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: osa-operations
+  namespace: osa
+subjects:
+  - kind: ServiceAccount
+    name: osa-proxy
+    namespace: osa
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: osa-operations
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: osa-postgres
+  namespace: osa
+spec:
+  clusterIP: None
+  selector:
+    app: osa-postgres
+  ports:
+    - name: postgres
+      port: 5432
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: osa-postgres
+  namespace: osa
+spec:
+  serviceName: osa-postgres
+  replicas: 1
+  selector:
+    matchLabels:
+      app: osa-postgres
+  template:
+    metadata:
+      labels:
+        app: osa-postgres
+        app.kubernetes.io/part-of: osa
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsUser: 70
+        runAsGroup: 70
+        fsGroup: 70
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: postgres
+          image: postgres:17-alpine
+          env:
+            - name: POSTGRES_USER
+              value: osa
+            - name: POSTGRES_DB
+              value: osa
+            - name: PGDATA
+              value: /var/lib/postgresql/data/pgdata
+            - name: POSTGRES_PASSWORD
+              valueFrom:
+                secretKeyRef: {name: osa-secrets, key: POSTGRES_PASSWORD}
+          ports:
+            - {name: postgres, containerPort: 5432}
+          readinessProbe:
+            exec:
+              command: ["pg_isready", "-U", "osa", "-d", "osa"]
+            initialDelaySeconds: 2
+          resources:
+            requests: {cpu: 100m, memory: 256Mi}
+            limits: {memory: 1Gi}
+          volumeMounts:
+            - {name: data, mountPath: /var/lib/postgresql/data}
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities: {drop: ["ALL"]}
+  volumeClaimTemplates:
+    - metadata:
+        name: data
+      spec:
+        accessModes: ["ReadWriteOnce"]
+        resources:
+          requests: {storage: 10Gi}
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: osa-config
+  namespace: osa
+data:
+  MAVEN_UPSTREAM: https://repo.maven.apache.org/maven2
+  OSA_MAVEN_REPOSITORIES: '{}'
+  OSV_ENDPOINT: https://api.osv.dev/v1/query
+  OSV_BATCH_ENDPOINT: ''
+  NPM_UPSTREAM: https://registry.npmjs.org
+  NPM_PROXY_URL: http://osa-proxy:8080/npm
+  NPM_OSV_ENDPOINT: https://api.osv.dev/v1/query
+  PYPI_OSV_ENDPOINT: https://api.osv.dev/v1/query
+  GO_OSV_ENDPOINT: https://api.osv.dev/v1/query
+  GEM_OSV_ENDPOINT: https://api.osv.dev/v1/query
+  NUGET_OSV_ENDPOINT: https://api.osv.dev/v1/query
+  CARGO_OSV_ENDPOINT: https://api.osv.dev/v1/query
+  COMPOSER_OSV_ENDPOINT: "https://api.osv.dev/v1/query"
+  OSA_INGRESS_REPOSITORIES: '[]'
+  OSA_COMPOSER_DIST_BINDINGS: '[]'
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: osa-proxy
+  namespace: osa
+spec:
+  selector: {app: osa-proxy}
+  ports:
+    - {name: artifacts, port: 8080, targetPort: artifacts}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: osa-admin
+  namespace: osa
+spec:
+  selector: {app: osa-proxy}
+  ports:
+    - {name: admin, port: 8081, targetPort: admin}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: osa-proxy
+  namespace: osa
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: osa-proxy}
+  template:
+    metadata:
+      labels:
+        app: osa-proxy
+        app.kubernetes.io/part-of: osa
+    spec:
+      serviceAccountName: osa-proxy
+      terminationGracePeriodSeconds: 35
+      affinity:
+        podAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            - labelSelector:
+                matchLabels: {app: osa-postgres}
+              topologyKey: kubernetes.io/hostname
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        fsGroup: 10001
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: proxy
+          image: osa-proxy:local
+          imagePullPolicy: IfNotPresent
+          args: [proxy]
+          envFrom:
+            - configMapRef: {name: osa-config}
+          env:
+            - name: OSA_KUBERNETES
+              value: "1"
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef: {name: osa-secrets, key: DATABASE_URL}
+            - name: OSA_ADMIN_TOKEN
+              valueFrom:
+                secretKeyRef: {name: osa-secrets, key: OSA_ADMIN_TOKEN}
+            - name: OSA_INGRESS_TOKEN
+              valueFrom:
+                secretKeyRef: {name: osa-ingress-secret, key: token, optional: true}
+          ports:
+            - {name: artifacts, containerPort: 8080}
+            - {name: admin, containerPort: 8081}
+          startupProbe:
+            httpGet: {path: /healthz, port: artifacts}
+            periodSeconds: 2
+            failureThreshold: 90
+          readinessProbe:
+            httpGet: {path: /healthz, port: artifacts}
+            periodSeconds: 3
+          livenessProbe:
+            httpGet: {path: /healthz, port: artifacts}
+            initialDelaySeconds: 15
+          resources:
+            requests: {cpu: 100m, memory: 128Mi}
+            limits: {memory: 512Mi}
+          volumeMounts:
+            - {name: spool, mountPath: /var/lib/osa-spool}
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities: {drop: ["ALL"]}
+      volumes:
+        - name: spool
+          persistentVolumeClaim: {claimName: osa-spool}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: osa-maven-worker
+  namespace: osa
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: osa-maven-worker}
+  template:
+    metadata:
+      labels:
+        app: osa-maven-worker
+        app.kubernetes.io/part-of: osa
+    spec:
+      automountServiceAccountToken: false
+      affinity:
+        podAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            - labelSelector:
+                matchLabels: {app: osa-postgres}
+              topologyKey: kubernetes.io/hostname
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        fsGroup: 10001
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: worker
+          image: osa-proxy:local
+          imagePullPolicy: IfNotPresent
+          args: [maven-worker]
+          envFrom:
+            - configMapRef: {name: osa-config}
+          env:
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef: {name: osa-secrets, key: DATABASE_URL}
+          resources:
+            requests: {cpu: 50m, memory: 96Mi}
+            limits: {memory: 384Mi}
+          volumeMounts:
+            - {name: spool, mountPath: /var/lib/osa-spool}
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities: {drop: ["ALL"]}
+      volumes:
+        - name: spool
+          persistentVolumeClaim: {claimName: osa-spool}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: osa-image-worker
+  namespace: osa
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: osa-image-worker}
+  template:
+    metadata:
+      labels:
+        app: osa-image-worker
+        app.kubernetes.io/part-of: osa
+    spec:
+      automountServiceAccountToken: false
+      affinity:
+        podAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            - labelSelector:
+                matchLabels: {app: osa-postgres}
+              topologyKey: kubernetes.io/hostname
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        fsGroup: 10001
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: worker
+          image: osa-proxy:local
+          imagePullPolicy: IfNotPresent
+          args: [image-worker]
+          envFrom:
+            - configMapRef: {name: osa-config}
+          env:
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef: {name: osa-secrets, key: DATABASE_URL}
+            - name: TRIVY_CACHE_DIR
+              value: /scanner
+          volumeMounts:
+            - {name: spool, mountPath: /var/lib/osa-spool}
+            - {name: scanner, mountPath: /scanner}
+            - {name: database, mountPath: /trivy-db, readOnly: true}
+          resources:
+            requests: {cpu: 250m, memory: 256Mi, ephemeral-storage: 1Gi}
+            limits: {memory: 2Gi, ephemeral-storage: 8Gi}
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities: {drop: ["ALL"]}
+      volumes:
+        - name: spool
+          persistentVolumeClaim: {claimName: osa-spool}
+        - name: scanner
+          emptyDir: {sizeLimit: 6Gi}
+        - name: database
+          persistentVolumeClaim: {claimName: osa-trivy-db}
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: osa-trivy-db
+  namespace: osa
+spec:
+  accessModes: [ReadWriteOnce]
+  resources:
+    requests: {storage: 20Gi}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: osa-trivy-updater
+  namespace: osa
+spec:
+  replicas: 1
+  strategy: {type: Recreate}
+  selector:
+    matchLabels: {app: osa-trivy-updater}
+  template:
+    metadata:
+      labels:
+        app: osa-trivy-updater
+        app.kubernetes.io/part-of: osa
+    spec:
+      automountServiceAccountToken: false
+      affinity:
+        podAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            - labelSelector:
+                matchLabels: {app: osa-postgres}
+              topologyKey: kubernetes.io/hostname
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        fsGroup: 10001
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: updater
+          image: osa-proxy:local
+          imagePullPolicy: IfNotPresent
+          args: [db-updater]
+          env:
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef: {name: osa-secrets, key: DATABASE_URL}
+          volumeMounts:
+            - {name: spool, mountPath: /var/lib/osa-spool}
+            - {name: database, mountPath: /trivy-db}
+          resources:
+            requests: {cpu: 100m, memory: 128Mi}
+            limits: {memory: 1Gi}
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities: {drop: ["ALL"]}
+      volumes:
+        - name: spool
+          persistentVolumeClaim: {claimName: osa-spool}
+        - name: database
+          persistentVolumeClaim: {claimName: osa-trivy-db}
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: osa-spool
+  namespace: osa
+spec:
+  accessModes: [ReadWriteOnce]
+  resources:
+    requests: {storage: 10Gi}

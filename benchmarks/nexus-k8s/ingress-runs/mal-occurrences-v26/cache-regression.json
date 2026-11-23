@@ -1,0 +1,9 @@
+{
+  "pass": true,
+  "check": "osv-image-cache.py",
+  "pagination": true,
+  "empty_response_cache": true,
+  "fresh_offline_hits": true,
+  "selective_refresh": true,
+  "stale_preserved_on_failure": true
+}

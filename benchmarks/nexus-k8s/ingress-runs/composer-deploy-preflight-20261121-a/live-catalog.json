@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "read_only": true,
+  "valid_current_catalog_entries": 2,
+  "catalog_sha256": "f9d3a1946a8db101333c715197a8e9021388e394e9227d3ad542dac24ef34d1b",
+  "catalog_matches_previous_acceptance": true,
+  "consumer_images": {
+    "osa-image-worker": "osa-proxy:ingress-digest-v31-r3",
+    "osa-maven-worker": "osa-proxy:ingress-digest-v31-r3",
+    "osa-proxy": "osa-proxy:ingress-digest-v31-r3",
+    "osa-trivy-updater": "osa-proxy:ingress-digest-v31-r3"
+  },
+  "deployment_changed": false
+}

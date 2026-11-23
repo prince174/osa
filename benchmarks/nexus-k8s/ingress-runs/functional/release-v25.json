@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "image": "osa-proxy:ingress-digest-v25",
+  "manifest": "sha256:64219c4c75197ccc585ddb2ef5bd0a44be0407a4e2a51e5bbdca63d19a07f3f1",
+  "runtime_matches_workspace": true,
+  "runtime_hashes": {
+    "osa.py": "628e509cf054ce7df3f3f13b3ac603b5cd9c6b0ee6b2e96bae521142e168e169",
+    "operations.py": "f0a5272cae049989a054ab5c932f1a23d6b81bcbb931c5dfbe0351ec082ce457",
+    "image_store.py": "a3cd0a1f97b1b7e7e25c118da270cc6efd1a1c6f8bee94fd95e96cf9f5223322",
+    "ingress.py": "1f3e769fa671c2cb136e62c927780b23a100f6d0484668906cc8c646ac0c8273",
+    "durable_spool.py": "7bc68fee16fff9159539b59ef16deb269f7c24e05eeb3ed0b401e33ae128872b",
+    "db_logging.py": "b23d5107aece6a6be0f22eaa23001efe8e1468913fcca451701996ef59fee4f3",
+    "schema.sql": "170159f0aa5fa14daeff98814a5b38efc16905ce66cdff02b40d10823e2627c2",
+    "index.html": "142a7ea17eb0951b6c7bbcfcfc532398cf658e5dee38c46a402699bc8d1d4266",
+    "trivy_cache.py": "5a32aa53f74935d0ab40eef8a1649f253de0a47e9261740edf21523bb3540331",
+    "requirements.txt": "d4fe6e72adc093c9d2724caaec155bbd08b088f5eaed1295ccaecdb9c1dfbdb6"
+  },
+  "changes_from_v24": [
+    "osa.py",
+    "index.html"
+  ]
+}

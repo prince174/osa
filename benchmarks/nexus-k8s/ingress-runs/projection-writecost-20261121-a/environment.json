@@ -1,0 +1,8 @@
+{
+  "prototype_only": true,
+  "cpu_limit": 2.0,
+  "memory_limit_mib": 512.0,
+  "auto_remove": true,
+  "container_removed": true,
+  "kubernetes_changed": false
+}

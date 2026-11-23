@@ -1,0 +1,4 @@
+aiohttp==3.13.5
+asyncpg==0.31.0
+cvss==3.6
+packaging==26.3

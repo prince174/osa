@@ -1,0 +1,61 @@
+{
+  "pass": true,
+  "download_rows": [
+    {
+      "id": "d5717e2a-c839-4a67-8eab-5648b9c72c0b",
+      "subject": "symfony/process",
+      "version": "4.4.0",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3496,
+      "state": "done"
+    },
+    {
+      "id": "0dcc2ad1-19c2-5b13-0042-ed400517c64b",
+      "subject": "symfony/process",
+      "version": "4.4.0",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3496,
+      "state": "done"
+    },
+    {
+      "id": "b3800bb5-5024-d991-b62d-9a5f9fe36d87",
+      "subject": "symfony/process",
+      "version": "4.4.0",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3496,
+      "state": "done"
+    }
+  ],
+  "binding_snapshot": {
+    "symfony/process/legacy.zip/75ad33d9b6f25325ebc396d68ad86fd74bcfbb06": [
+      "symfony/process",
+      "4.4.0"
+    ]
+  },
+  "binding_audit_records": 1,
+  "cache": {
+    "ecosystem": "Packagist",
+    "total": 1,
+    "fresh": 1,
+    "expired": 0,
+    "backoff": 0,
+    "eligible": 0,
+    "oldest_expired_at": null,
+    "retry_at": null
+  },
+  "scheduler": {
+    "name": "osv-composer",
+    "state": "idle",
+    "started_at": "2026-11-20 22:09:58.855677+00",
+    "finished_at": "2026-11-20 22:09:58.870247+00",
+    "last_success_at": null,
+    "next_at": "2026-11-20 22:14:58.870247+00",
+    "detail": "\u041d\u0435\u0442 \u0430\u043a\u0442\u0438\u0432\u043d\u044b\u0445 \u043f\u0440\u043e\u0441\u0440\u043e\u0447\u0435\u043d\u043d\u044b\u0445 \u0437\u0430\u043f\u0438\u0441\u0435\u0439"
+  }
+}

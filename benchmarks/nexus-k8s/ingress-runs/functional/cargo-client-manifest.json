@@ -1,0 +1,19 @@
+{
+  "annotations": {
+    "com.docker.official-images.bashbrew.arch": "amd64",
+    "org.opencontainers.image.base.digest": "sha256:85f2b723e106c34644cd5851d7e81ee87da98ac54672b29947c052a45d31dc2f",
+    "org.opencontainers.image.base.name": "alpine:3.22",
+    "org.opencontainers.image.created": "2025-10-08T23:19:30Z",
+    "org.opencontainers.image.revision": "3aad80112be66bf796c202713029d7ba93dff7fa",
+    "org.opencontainers.image.source": "https://github.com/rust-lang/docker-rust.git#3aad80112be66bf796c202713029d7ba93dff7fa:stable/alpine3.22",
+    "org.opencontainers.image.url": "https://hub.docker.com/_/rust",
+    "org.opencontainers.image.version": "1-alpine3.22"
+  },
+  "digest": "sha256:ee9b9f2ebd8741e4ecf1ade08918e492d642c4e625be481bb7b7954b89e9d504",
+  "mediaType": "application/vnd.oci.image.manifest.v1+json",
+  "platform": {
+    "architecture": "amd64",
+    "os": "linux"
+  },
+  "size": 1544
+}

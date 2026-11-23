@@ -1,0 +1,46 @@
+{
+  "started_at_utc": "2026-11-17T16:17:55.860578+00:00",
+  "requests": 1000,
+  "client_peak_in_flight": 1000,
+  "upstream_peak_in_flight": 100,
+  "upstream_requests": 1000,
+  "osv_requests": 1000,
+  "status_counts": {
+    "200": 1000
+  },
+  "payload_bytes": 65794,
+  "payload_sha256": "1a3edfa47ee5e87f0a01459af5783183d285c1956dcbbdcf0ef4f4e1a5b4d8d3",
+  "matching_payloads": 1000,
+  "bytes_received": 65794000,
+  "http_seconds": 0.936,
+  "http_requests_per_second": 1068.6,
+  "launch_spread_ms": 314.456,
+  "latency_ms": {
+    "min": 520.472,
+    "p50": 566.028,
+    "p95": 615.751,
+    "p99": 620.172,
+    "max": 621.169
+  },
+  "test_delays_ms": {
+    "maven": 20.0,
+    "osv": 5.0
+  },
+  "max_stored_observed": 971,
+  "first_sample_all_persisted_seconds": 2.233,
+  "final_sample": {
+    "seconds": 38.156,
+    "total": 1000,
+    "stored": 0,
+    "processing": 0,
+    "success": 1000,
+    "failed": 0
+  },
+  "postgres_integrity": {
+    "event_count": 1000,
+    "distinct_scans": 1000,
+    "valid_histories": 1000,
+    "reused": 0
+  },
+  "pass": true
+}

@@ -1,0 +1,40 @@
+{
+  "run": "repository-load-20261121-a",
+  "release": "ingress-digest-v32",
+  "count": 10000,
+  "concurrency": 48,
+  "state": "complete",
+  "pass": true,
+  "avoid_deployment_until_terminal": false,
+  "previous_run": "repository-resilience-20261121-a",
+  "evidence": "ingress-runs/repository-load-20261121-a/REPORT-RU.md",
+  "last_control": {
+    "run": "repository-load-20261121-a",
+    "pass": true,
+    "evidence": "ingress-runs/repository-load-20261121-a/repository-latency.json"
+  },
+  "last_local_check": {
+    "run": "jvm-quarantine-purge-20261122-b",
+    "pass": true,
+    "real_downloads": 0,
+    "application_scans": 0,
+    "scope": "own PG synthetic payload purge/tombstone/restore-WAL and API410; default off, no live cleanup",
+    "evidence": "ingress-runs/jvm-quarantine-purge-20261122-b/REPORT-RU.md"
+  },
+  "last_digest_control": {
+    "run": "digest-final-20261121-a",
+    "pass": true,
+    "count": 1000,
+    "concurrency": 128,
+    "live_release": "ingress-digest-v32",
+    "evidence": "ingress-runs/digest-final-20261121-a/REPORT-RU.md",
+    "previous_million_live_reconciled": true
+  },
+  "last_format_check": {
+    "run": "java-war-20261121-a",
+    "pass": true,
+    "real_downloads": 4,
+    "gui_report": 3604,
+    "evidence": "ingress-runs/java-war-20261121-a/REPORT-RU.md"
+  }
+}

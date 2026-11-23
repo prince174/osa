@@ -1,0 +1,21 @@
+{
+  "finding": {
+    "id": "CVE-2026-107364",
+    "url": "https://avd.aquasec.com/nvd/cve-2026-107364",
+    "type": "vulnerability",
+    "fixed": "1.21.1-10.el9_9.2",
+    "title": "krb5: Unauthenticated KDC DoS based on ASN.1 decoder read overrun",
+    "source": "Trivy",
+    "target": "docker.io/library/almalinux@sha256:9e471b79649f4892cf7614652aefca33904523da2f2f4d34f8fdbe1c10ae43e4 (alma 9.9)",
+    "version": "1.21.1-10.el9_8.1",
+    "severity": "HIGH",
+    "component": "krb5-libs"
+  },
+  "inventory": {
+    "name": "krb5-libs",
+    "purl": "pkg:rpm/alma/krb5-libs@1.21.1-10.el9_8.1?arch=x86_64&distro=alma-9.9",
+    "type": "alma",
+    "target": "docker.io/library/almalinux@sha256:9e471b79649f4892cf7614652aefca33904523da2f2f4d34f8fdbe1c10ae43e4 (alma 9.9)",
+    "version": "1.21.1"
+  }
+}

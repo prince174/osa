@@ -1,0 +1,19 @@
+{
+  "annotations": {
+    "com.docker.official-images.bashbrew.arch": "amd64",
+    "org.opencontainers.image.base.digest": "sha256:0f49f331d9212aff11b932863be4eb01cdf962969aa86dab7d1ee21ac6f5f52b",
+    "org.opencontainers.image.base.name": "alpine:3.24",
+    "org.opencontainers.image.created": "2026-11-19T00:30:00Z",
+    "org.opencontainers.image.revision": "5987de907860fc09fa7161c88276e0744babf8c6",
+    "org.opencontainers.image.source": "https://github.com/docker-library/ruby.git#5987de907860fc09fa7161c88276e0744babf8c6:3.4/alpine3.24",
+    "org.opencontainers.image.url": "https://hub.docker.com/_/ruby",
+    "org.opencontainers.image.version": "3.4.13-alpine3.24"
+  },
+  "digest": "sha256:a9ec8f8f22bdcfff3747e9080fedce2b86f487bdec856ca56464ec63603e49c9",
+  "mediaType": "application/vnd.oci.image.manifest.v1+json",
+  "platform": {
+    "architecture": "amd64",
+    "os": "linux"
+  },
+  "size": 1726
+}

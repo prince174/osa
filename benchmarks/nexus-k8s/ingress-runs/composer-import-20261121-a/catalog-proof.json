@@ -1,0 +1,41 @@
+{
+  "bindings": {
+    "symfony/process/legacy.zip/51c0135ef3f44c5803b33dc60e96bf4f77752726": [
+      "symfony/process",
+      "4.4.1"
+    ],
+    "symfony/process/legacy.zip/75ad33d9b6f25325ebc396d68ad86fd74bcfbb06": [
+      "symfony/process",
+      "4.4.0"
+    ]
+  },
+  "audit": [
+    {
+      "id": 2971724,
+      "date": "2026-11-20 22:04:58.040516+00",
+      "operation": "INSERT",
+      "previous": null,
+      "current": "{\"key\": \"composer_dist_bindings\", \"value\": {\"symfony/process/legacy.zip/75ad33d9b6f25325ebc396d68ad86fd74bcfbb06\": [\"symfony/process\", \"4.4.0\"]}}"
+    },
+    {
+      "id": 2973542,
+      "date": "2026-11-21 00:30:02.136678+00",
+      "operation": "UPDATE",
+      "previous": "{\"key\": \"composer_dist_bindings\", \"value\": {\"symfony/process/legacy.zip/75ad33d9b6f25325ebc396d68ad86fd74bcfbb06\": [\"symfony/process\", \"4.4.0\"]}}",
+      "current": "{\"key\": \"composer_dist_bindings\", \"value\": {\"symfony/process/legacy.zip/51c0135ef3f44c5803b33dc60e96bf4f77752726\": [\"symfony/process\", \"4.4.1\"], \"symfony/process/legacy.zip/75ad33d9b6f25325ebc396d68ad86fd74bcfbb06\": [\"symfony/process\", \"4.4.0\"]}}"
+    }
+  ],
+  "old_unmapped": {
+    "id": "5d1b6e46-7649-361a-3dfe-c40c48d5f986",
+    "resolved": false,
+    "error": "composer_binding_missing"
+  },
+  "pass": true,
+  "consumer_checksums": {
+    "osa-image-worker": "f9d3a1946a8db101333c715197a8e9021388e394e9227d3ad542dac24ef34d1b",
+    "osa-maven-worker": "f9d3a1946a8db101333c715197a8e9021388e394e9227d3ad542dac24ef34d1b",
+    "osa-proxy": "f9d3a1946a8db101333c715197a8e9021388e394e9227d3ad542dac24ef34d1b",
+    "osa-trivy-updater": "f9d3a1946a8db101333c715197a8e9021388e394e9227d3ad542dac24ef34d1b"
+  },
+  "backfill_performed": false
+}

@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "isolated_version_cleanup": {
+    "images": 0,
+    "events": 0,
+    "image_versions": 1,
+    "service_logs": 0,
+    "audit_log": 0,
+    "download_attempts": 0
+  },
+  "isolated_attempt_cleanup": {
+    "images": 0,
+    "events": 0,
+    "image_versions": 0,
+    "service_logs": 0,
+    "audit_log": 0,
+    "download_attempts": 1
+  },
+  "empty_cleanup_changed": false,
+  "verification": "v5 image with working image_store.py read-only bind; isolated PostgreSQL, not deployed",
+  "before_fix": "AssertionError: changed=False despite deleting one expired image_result_versions row"
+}

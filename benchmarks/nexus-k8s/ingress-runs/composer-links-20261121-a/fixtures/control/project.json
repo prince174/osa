@@ -1,0 +1,1 @@
+{"name": "osa/solver-acceptance", "require": {"osa-fixture/root": "1.0.0", "osa-fixture/dep": "1.0.0"}, "repositories": [{"type": "composer", "url": "http://127.0.0.1:18080/control/"}, {"packagist.org": false}], "config": {"secure-http": false, "allow-plugins": false}}

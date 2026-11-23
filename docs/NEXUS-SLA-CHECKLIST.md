@@ -1,0 +1,56 @@
+# SLA Nexus: проблемы, проверки и результаты
+
+Обновлено: 23 ноября 2026. Корпоративный Nexus не изменяется. Все fault-тесты — только на изолированном стенде. Это рабочий TODO с доказательствами, не декларация production-ready.
+
+## Приоритет P0 — доступность
+
+- [x] P0.1 Проверить синхронную зависимость входного Nginx от OSA.
+  - Результат: в deploy/nginx-osa-ingress.conf.template используется auth_request перед proxy_pass в Nexus; error_page/fallback отсутствует. Connect timeout 5s, read timeout 15s. Вывод по конфигурации: OSA может блокировать скачивание даже при работающем Nexus. Fault-тест ещё требуется.
+- [x] P0.2 Воспроизвести отказ/зависание/500/503/TLS failure регистрации OSA настоящими запросами через Nginx. Зафиксировать статус и задержку.
+- [ ] P0.3 Подготовить availability-first режим: Nexus не должен синхронно ждать OSA. Предпочтительно локальный журнал Nginx + независимая доставка в OSA. При перегрузке/потере журнала явно учитывать пропуски, не объявлять полный аудит.
+- [ ] P0.4 Проверить второй путь зависимости: Nexus remote upstream через OSA. При отказе OSA холодный cache miss может перестать работать, даже если входной Nginx обходит регистрацию. Нужен проверенный прямой upstream/bypass или исключение OSA из data plane.
+- [ ] P0.5 Проверить fallback сохранения method/path/query/Authorization/Range и Docker token/service index. Не подменять 401/403 Nexus успешным ответом.
+- [ ] P0.6 Убедиться, что fallback не повторяет upload/POST/PUT и не выдаёт частичный артефакт как успешный. SHA и HTTP status обязательны.
+
+## Приоритет P1 — отказы и ресурсы
+
+- [ ] OSA process down / refused connection / reset mid-response.
+- [ ] OSA зависает до headers / после headers / при записи WAL.
+- [ ] Потеря сети между кластерами, DNS, TLS/CA/expiry.
+- [ ] PostgreSQL down/slow/pool exhausted: существующий proxy WAL и холодный startup проверить отдельно.
+- [ ] Feeds недоступны/медленны/дают ошибку/битый ответ: скачивание независимо, scan не считается clean при неполном результате.
+- [ ] Trivy завис/ошибка/OOM/не хватает cache DB: ограниченные таймауты, retry, отсутствие влияния на Nexus.
+- [ ] Очередь переполнена / WAL volume full/read-only / completion shipper down: явный degraded monitoring, отсутствие скрытых потерь.
+- [ ] CPU/RAM/IO exhaustion OSA не забирает ресурсы Nexus; requests/limits и отдельные узлы/кластеры проверить.
+- [ ] Nginx single point of failure, reload/DNS refresh/upstream failover: отдельная HA-приёмка, OSA bypass не решает отказ самого Nexus/Nginx.
+
+## Критерии приёмки
+
+До production нужны согласованные численные SLO: допустимые дополнительные p95/p99, timeout и error budget. Пока не заданы — нельзя объявить SLA соблюдённым.
+
+Для каждой fault-пробы: время, конфигурация/образ, исходный Nexus baseline, fault, HTTP статусы, SHA байт, p50/p95/p99/max, root cause, журнал и восстановление. Warm cache и cold miss проверяются отдельно. Maven/npm/OCI, HEAD/Range и аутентификация — отдельно. Нет обещания «доступен всегда».
+
+## Сопутствующие задачи и фиксация
+
+- [x] Общая автоматическая регрессия текущего Docker build: 21 изолированная PG-проверка прошла после исправления fixture admin token в runner; 4 parser/process проверки и static checks прошли. Это не SLA fault-тесты.
+- [ ] Добавить SLA-набор в tests и CI с отдельным безопасным fault stand.
+- [ ] Оформить логические commits и push только после прохождения относящихся к изменениям проверок. Сейчас push не выполнен: выявлен P0 availability risk.
+- [ ] Настроить аварийный runbook bypass/rollback, метрики bypass/missed audit, alert и периодическую drill-проверку.
+
+## Журнал результатов
+
+23.11.2026: начата SLA-проверка. P0.1 подтверждён чтением конфигурации, а не выполненным отказом. Production не менялась. Следующее действие: P0.2 — исполняемый fault-тест Nginx.
+
+23.11.2026 — P0.2: настоящий Nginx на изолированном stand, Nexus заменён HTTP-fixture. Baseline 200/SHA совпал. Синхронная auth_request: OSA 503 → клиент500 (1,03мс); OSA timeout →500 (200,9мс при тестовом read_timeout200ms); connection refused →500 (0,55мс). Прямая ветка без OSA: 200 и правильный SHA во всех трёх именованных сценариях, 0,67–1,06мс. Это одиночные запросы, не p95/p99 и не замер production-таймаутов 5/15s. Доказательства: test-results/nexus-sla-fault-a/result.json, nginx.log, tests/nexus_sla_faults.py. Свои контейнеры удалены.
+
+23.11.2026 — P0.3 начато: подготовлен отдельный deploy/nginx-nexus-availability.conf.template без синхронного OSA. Это draft альтернативы, не применённый конфиг. Лог best-effort buffer/flush=1s, без query/Authorization; полной долговечной доставки в OSA здесь пока нет. Исходный strict template не заменён. Нужны проверка шаблона реальным Nginx и auth/range/query/upload/Docker сценарии. Это выбор доступности ценой возможного пробела аудита, который должен отражаться метриками, а не называться полным SCA-контролем.
+
+Отдельный риск P0.4 остаётся: если remote URL Nexus направлен на OSA, прямая ветка перед Nexus не спасает cold cache miss. Сканы/фиды находятся в фоне, но data-plane регистрация и upstream proxy всё ещё могут быть зависимостью.
+
+23.11.2026 — P0.3 draft проверен настоящим Nginx: tests/nexus_sla_faults.py --availability-template загрузил deploy/nginx-nexus-availability.conf.template (порты изменены только для fixture). На package и Docker entrance сохранены 200/SHA и 401/403/WWW-Authenticate; query/Authorization, Range206/Content-Range, HEAD/Content-Length и POST201 с однократной выдачей проверены. Дополнительных обращений к OSA = 0. Доказательства: test-results/nexus-sla-availability-a/result.json. Это не реальный Nexus/token/cold-cache и не полный SLO-тест.
+
+P0.5/P0.6 частично выполнены на fixture. P0.4 остаётся открытым. Вариант availability-first НЕ отправляет журнал в OSA сам по себе: shipper/доставка/metrics backlog ещё нужны. Buffer flush1s допускает потерю последнего буфера при аварии, локальный filesystem stall может повлиять на сам Nginx. Нельзя одновременно объявить нулевую зависимость от журнала и гарантированный синхронный durable audit без оговорок.
+
+Рекомендованный целевой режим для критичного Nexus: существующий HA ingress/балансировщик и Nexus остаются data plane; OSA получает наблюдения асинхронно. Remote upstream Nexus также должен иметь независимый путь, иначе cold miss зависит от OSA. Bypass не должен выключать аутентификацию Nexus, ACL и TLS. При пропуске анализа результат unknown, не «безопасно».
+
+Commit/push не выполнен: условие «всё ок» пока не достигнуто по SLA. Рабочая конфигурация не подменялась. Следующие шаги — реальный test Nexus warm/cold fault matrix, PG/network/feed faults, согласованные SLO/error budget, затем отдельный проверенный commit набора availability changes.

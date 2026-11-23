@@ -1,0 +1,144 @@
+{
+  "logical_attempts": 1000000,
+  "peak_http_in_flight": 512,
+  "http_attempted": 1000000,
+  "statuses": {
+    "200": 999980,
+    "client_error": 20
+  },
+  "http_seconds": 346.32,
+  "http_requests_per_second": 2887.5,
+  "latency_ms_integer": {
+    "p50": 64,
+    "p95": 98,
+    "p99": 6561
+  },
+  "postgres": {
+    "events": 999980,
+    "stored": 999980,
+    "artifacts": 128
+  },
+  "milestones": [
+    {
+      "seconds": 15.003,
+      "started": 43352,
+      "responses": 42840
+    },
+    {
+      "seconds": 30.003,
+      "started": 87512,
+      "responses": 87000
+    },
+    {
+      "seconds": 45.003,
+      "started": 132823,
+      "responses": 132311
+    },
+    {
+      "seconds": 60.004,
+      "started": 177831,
+      "responses": 177319
+    },
+    {
+      "seconds": 75.005,
+      "started": 222182,
+      "responses": 221670
+    },
+    {
+      "seconds": 90.007,
+      "started": 267406,
+      "responses": 266894
+    },
+    {
+      "seconds": 105.007,
+      "started": 311668,
+      "responses": 311156
+    },
+    {
+      "seconds": 120.008,
+      "started": 357233,
+      "responses": 356721
+    },
+    {
+      "seconds": 135.009,
+      "started": 401364,
+      "responses": 400852
+    },
+    {
+      "seconds": 150.011,
+      "started": 445685,
+      "responses": 445173
+    },
+    {
+      "seconds": 165.012,
+      "started": 489850,
+      "responses": 489338
+    },
+    {
+      "seconds": 180.013,
+      "started": 535075,
+      "responses": 534563
+    },
+    {
+      "seconds": 195.016,
+      "started": 579251,
+      "responses": 578739
+    },
+    {
+      "seconds": 210.018,
+      "started": 623225,
+      "responses": 622713
+    },
+    {
+      "seconds": 225.02,
+      "started": 654967,
+      "responses": 654455
+    },
+    {
+      "seconds": 240.021,
+      "started": 693131,
+      "responses": 692619
+    },
+    {
+      "seconds": 255.022,
+      "started": 735971,
+      "responses": 735459
+    },
+    {
+      "seconds": 270.023,
+      "started": 779222,
+      "responses": 778710
+    },
+    {
+      "seconds": 285.023,
+      "started": 822386,
+      "responses": 821874
+    },
+    {
+      "seconds": 300.025,
+      "started": 864976,
+      "responses": 864464
+    },
+    {
+      "seconds": 315.026,
+      "started": 908946,
+      "responses": 908434
+    },
+    {
+      "seconds": 330.027,
+      "started": 953049,
+      "responses": 952537
+    },
+    {
+      "seconds": 345.029,
+      "started": 996258,
+      "responses": 995746
+    },
+    {
+      "seconds": 346.32,
+      "started": 1000000,
+      "responses": 1000000
+    }
+  ],
+  "all_preserved": false
+}

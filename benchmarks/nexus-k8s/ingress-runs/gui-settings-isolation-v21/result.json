@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "controls_render_ms": 108,
+  "no_counter_request_before_expansion": true,
+  "controls_available_during_pending_and_503": true,
+  "real_retry": {
+    "total": 2965633,
+    "resolved": 2965633,
+    "errors": 0,
+    "counts_as_of": "2026-11-20 15:57:26.025442+00"
+  },
+  "late_response_ignored": true,
+  "retention_values_not_modified": true
+}

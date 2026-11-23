@@ -1,0 +1,21 @@
+{
+  "pass": true,
+  "negative_checks": [
+    {
+      "flags": [
+        "--min-purls",
+        "10000"
+      ],
+      "rejected": true,
+      "expected_assertion": "Too few distinct package PURLs"
+    },
+    {
+      "flags": [
+        "--expected-downloads",
+        "3"
+      ],
+      "rejected": true,
+      "expected_assertion": "Run events lack matching immutable policy evidence"
+    }
+  ]
+}

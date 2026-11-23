@@ -1,0 +1,8 @@
+{
+  "pass": true,
+  "timeout_killed_reaped": true,
+  "stdout_stderr_bounds": true,
+  "cancellation_killed_reaped": true,
+  "nonzero_exit_refused": true,
+  "valid_parse_after_failures": true
+}

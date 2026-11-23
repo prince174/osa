@@ -1,0 +1,5 @@
+{
+  "pass": true,
+  "trivy_checks_delta": 1,
+  "openssf_checks_delta": 0
+}

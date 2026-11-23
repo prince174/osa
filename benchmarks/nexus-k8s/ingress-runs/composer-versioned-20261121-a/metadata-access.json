@@ -1,0 +1,8 @@
+{
+  "pass": true,
+  "metadata_gets": 2,
+  "lines": [
+    "10.244.0.1 - - [21/Nov/2026:01:58:59 +0000] \"GET /repository/osa-composer-index-pilot/d98098cbe31e70c09f9b6ac543ec3eb31df45a6c78bc16ae682db39ab75fc058/packages.json HTTP/1.1\" 200 672 \"-\" \"Composer/2.8.8 (Linux; 6.6.87.2-microsoft-standard-WSL2; PHP 8.4.7; cURL 8.12.1)\"",
+    "10.244.0.1 - - [21/Nov/2026:02:00:45 +0000] \"GET /repository/osa-composer-index-pilot/d98098cbe31e70c09f9b6ac543ec3eb31df45a6c78bc16ae682db39ab75fc058/packages.json HTTP/1.1\" 200 672 \"-\" \"Composer/2.8.8 (Linux; 6.6.87.2-microsoft-standard-WSL2; PHP 8.4.7; cURL 8.12.1)\""
+  ]
+}

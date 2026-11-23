@@ -1,0 +1,6 @@
+{
+  "confirmed_head_blocker": true,
+  "repeated_claim_errors": 2,
+  "following_valid_job": "stored",
+  "scope": "Own PG synthetic jobs only; baseline defect reproduction"
+}

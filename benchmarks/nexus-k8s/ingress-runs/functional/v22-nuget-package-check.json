@@ -1,0 +1,1 @@
+{"pass": true, "nuget_coordinates_and_normalization": true, "idempotent_migration_preserves_disabled_feed": true, "v2_content_registration": true, "v2_metadata_not_registered": true, "durable_replay": true, "osv_vulnerability_malware_fixture": true, "fresh_offline_cache": true, "stale_outage_rejected": true, "report_api": true}

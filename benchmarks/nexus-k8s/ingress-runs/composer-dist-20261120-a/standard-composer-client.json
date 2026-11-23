@@ -1,0 +1,57 @@
+{
+  "pass": true,
+  "standard_composer_client": true,
+  "image": "composer@sha256:ec31187cf6de8fbb71d2c493ec704f5b76955a3090b3295adf39f0fd5d1eb479",
+  "receipt": {
+    "lock": {
+      "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+      ],
+      "content-hash": "2126923b8ae418d693a68f547ddc040b",
+      "packages": [
+        {
+          "name": "symfony/process",
+          "version": "v4.4.0",
+          "dist": {
+            "type": "zip",
+            "url": "http://127.0.0.1:31550/repository/osa-cross-composer/symfony/process/legacy.zip/75ad33d9b6f25325ebc396d68ad86fd74bcfbb06",
+            "reference": "75ad33d9b6f25325ebc396d68ad86fd74bcfbb06",
+            "shasum": ""
+          },
+          "require": {
+            "php": "^7.1.3"
+          },
+          "type": "library"
+        }
+      ],
+      "packages-dev": [],
+      "aliases": [],
+      "minimum-stability": "stable",
+      "stability-flags": [],
+      "prefer-stable": false,
+      "prefer-lowest": false,
+      "platform": [],
+      "platform-dev": [],
+      "plugin-api-version": "2.6.0"
+    },
+    "archive_count": 1,
+    "archive_sha256": "797e3454383e4ab2b14dd8fee36bf248735505f77722bca3c2d516ed962b8528"
+  },
+  "database_rows": [
+    {
+      "id": "b3800bb5-5024-d991-b62d-9a5f9fe36d87",
+      "kind": "composer",
+      "subject": "symfony/process",
+      "version": "4.4.0",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3496,
+      "state": "done"
+    }
+  ],
+  "stderr": "Composer version 2.8.8 2025-04-04 16:56:46\nPHP version 8.4.7 (/usr/local/bin/php)\nRun the \"diagnose\" command to get more detailed diagnostics output.\nComposer could not detect the root package (osa/composer-acceptance) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version\nLoading composer repositories with package information\nUpdating dependencies\nLock file operations: 1 install, 0 updates, 0 removals\n  - Locking symfony/process (v4.4.0)\nWriting lock file\nInstalling dependencies from lock file (including require-dev)\nPackage operations: 1 install, 0 updates, 0 removals\n  - Downloading symfony/process (v4.4.0)\nWarning: Accessing 127.0.0.1 over http which is an insecure protocol.\n  - Installing symfony/process (v4.4.0): Extracting archive\n",
+  "scope": "One approved package metadata snapshot, Packagist disabled, temporary container project/cache, platform requirements ignored for download-only test, no scripts/plugins/autoload/library execution"
+}

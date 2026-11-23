@@ -1,0 +1,26 @@
+{
+  "runtime_hashes": {
+    "osa.py": "3628f2543b24c90c6fc1c758ad1addde1681570fedbc4a345d898b7f58be2f7e",
+    "operations.py": "c21505a6d76390f8da02a0d4ccc1e891c1242c0c1aa24fc704554e27d891a312",
+    "image_store.py": "a3cd0a1f97b1b7e7e25c118da270cc6efd1a1c6f8bee94fd95e96cf9f5223322",
+    "ingress.py": "ef8bf95883d2fcccd7cd25be0fc405c936d82d6068dd4c66580c3d6c2843306c",
+    "durable_spool.py": "7bc68fee16fff9159539b59ef16deb269f7c24e05eeb3ed0b401e33ae128872b",
+    "db_logging.py": "b23d5107aece6a6be0f22eaa23001efe8e1468913fcca451701996ef59fee4f3",
+    "schema.sql": "c60583cd5b1782ec8b37e88df04cedd7c07870b5e71132851ad7e77119ee1525",
+    "index.html": "92a830824e7a630a3d0a51425432be237d75ce7abfdffcbc8f612c3e826230b4",
+    "trivy_cache.py": "5a32aa53f74935d0ab40eef8a1649f253de0a47e9261740edf21523bb3540331"
+  },
+  "live_cleanup_api": {
+    "changed": false,
+    "detail": "{\"images\": 0, \"events\": 0, \"image_versions\": 0, \"service_logs\": 0, \"audit_log\": 0, \"download_attempts\": 0}"
+  },
+  "image": "osa-proxy:ingress-digest-v6",
+  "manifest": "sha256:b5cd8c6f97d0010ab860a5483df7a9d40ec59951094720d5e10101c26b7977ae",
+  "runtime_matches_workspace": true,
+  "pass": true,
+  "package_regression": "package-regression-053f2b64eff6458b",
+  "tls_san": [
+    "172.28.0.3"
+  ],
+  "node_address_recovery": "Kubernetes node InternalIP discovered; TLS SAN and Nexus source allowlist repaired after local address drift"
+}

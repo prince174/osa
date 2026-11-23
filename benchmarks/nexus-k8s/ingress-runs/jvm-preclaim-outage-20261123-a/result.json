@@ -1,0 +1,8 @@
+{
+  "pass": true,
+  "invalid_configurations_refused_before_pool": 11,
+  "disabled_gate_preserved": true,
+  "network_requests": 0,
+  "claims": 0,
+  "preclaim_unavailable_pool_deferred": true
+}

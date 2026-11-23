@@ -1,0 +1,1 @@
+{"pass": true, "pool_default_seconds": 15, "repository_timeout_seconds": 45, "real_query_seconds": 16.034, "cached_seconds": 0.0, "ttl_starts_after_completion": true, "timeout_503_retry_after": true, "retry_backoff_no_repeated_query": true, "exception_trace_retained": true, "recovery": true}

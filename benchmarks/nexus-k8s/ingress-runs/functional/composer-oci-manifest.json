@@ -1,0 +1,8 @@
+{
+  "name": "library/drupal",
+  "tag": "11.1.7-php8.3-fpm-alpine",
+  "digest": "sha256:8020a057a98adfef7be9909556e8968114c268b1946410305227c5028a351159",
+  "platform": "linux/amd64",
+  "compressed_layers_bytes": 55593717,
+  "layers": 16
+}

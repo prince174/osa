@@ -1,0 +1,40 @@
+{
+  "pass": true,
+  "retention_form_saved": true,
+  "original_restored": true,
+  "registration_panel": true,
+  "image_days": 30,
+  "reports_verified": [
+    {
+      "id": 3482,
+      "subject": "library/ubuntu",
+      "findings": 37,
+      "counts": {
+        "finding_records": 37,
+        "unique_component_advisories": 37,
+        "distinct_advisory_ids": 22,
+        "inventory_records": 101,
+        "unique_components": 101,
+        "findings_without_target": 0,
+        "inventory_without_target": 0
+      },
+      "image_malware_eligibility": {
+        "enabled": true,
+        "eligible_records": 0,
+        "eligible_unique_purls": 0,
+        "unsupported_records": 101,
+        "without_purl_records": 0,
+        "supported_purl_types": [
+          "cargo",
+          "composer",
+          "gem",
+          "golang",
+          "maven",
+          "npm",
+          "nuget",
+          "pypi"
+        ]
+      }
+    }
+  ]
+}

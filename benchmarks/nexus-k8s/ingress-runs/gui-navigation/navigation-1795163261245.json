@@ -1,0 +1,421 @@
+{
+  "outcome": "pass",
+  "trace": [
+    {
+      "event": "lifecycle",
+      "name": "commit",
+      "time": 294800.317275
+    },
+    {
+      "event": "lifecycle",
+      "name": "DOMContentLoaded",
+      "time": 294800.325669
+    },
+    {
+      "event": "lifecycle",
+      "name": "load",
+      "time": 294800.326611
+    },
+    {
+      "event": "lifecycle",
+      "name": "networkAlmostIdle",
+      "time": 294800.372132
+    },
+    {
+      "event": "lifecycle",
+      "name": "networkIdle",
+      "time": 294801.243737
+    },
+    {
+      "event": "lifecycle",
+      "name": "init",
+      "time": 294838.689957
+    },
+    {
+      "event": "lifecycle",
+      "name": "DOMContentLoaded",
+      "time": 294838.693311
+    },
+    {
+      "event": "lifecycle",
+      "name": "load",
+      "time": 294838.694408
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstMeaningfulPaintCandidate",
+      "time": 294838.725138
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstContentfulPaint",
+      "time": 294838.725138
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstPaint",
+      "time": 294838.725138
+    },
+    {
+      "event": "lifecycle",
+      "name": "init",
+      "time": 294838.825194
+    },
+    {
+      "event": "request",
+      "id": "39540.4068",
+      "path": "/api/feeds",
+      "time": 294838.828171
+    },
+    {
+      "event": "lifecycle",
+      "name": "DOMContentLoaded",
+      "time": 294838.828336
+    },
+    {
+      "event": "lifecycle",
+      "name": "load",
+      "time": 294838.829041
+    },
+    {
+      "event": "reload_return",
+      "old_document": false
+    },
+    {
+      "event": "response",
+      "id": "39540.4068",
+      "status": 200,
+      "ms": 7
+    },
+    {
+      "event": "request",
+      "id": "39540.4069",
+      "path": "/api/dashboard",
+      "time": 294838.835892
+    },
+    {
+      "event": "request",
+      "id": "39540.4070",
+      "path": "/api/events",
+      "time": 294838.836017
+    },
+    {
+      "event": "response",
+      "id": "39540.4070",
+      "status": 200,
+      "ms": 13
+    },
+    {
+      "event": "request",
+      "id": "39540.4071",
+      "path": "/api/policy",
+      "time": 294838.85503
+    },
+    {
+      "event": "request",
+      "id": "39540.4072",
+      "path": "/api/feeds",
+      "time": 294838.85515
+    },
+    {
+      "event": "request",
+      "id": "39540.4073",
+      "path": "/api/retention",
+      "time": 294838.855222
+    },
+    {
+      "event": "request",
+      "id": "39540.4074",
+      "path": "/api/downloads",
+      "time": 294838.855322
+    },
+    {
+      "event": "request",
+      "id": "39540.4075",
+      "path": "/api/image-results",
+      "time": 294838.855414
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstMeaningfulPaintCandidate",
+      "time": 294838.849824
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstContentfulPaint",
+      "time": 294838.849824
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstPaint",
+      "time": 294838.849824
+    },
+    {
+      "event": "response",
+      "id": "39540.4069",
+      "status": 200,
+      "ms": 26
+    },
+    {
+      "event": "response",
+      "id": "39540.4071",
+      "status": 200,
+      "ms": 16
+    },
+    {
+      "event": "response",
+      "id": "39540.4072",
+      "status": 200,
+      "ms": 16
+    },
+    {
+      "event": "response",
+      "id": "39540.4073",
+      "status": 200,
+      "ms": 16
+    },
+    {
+      "event": "response",
+      "id": "39540.4075",
+      "status": 200,
+      "ms": 16
+    },
+    {
+      "event": "response",
+      "id": "39540.4074",
+      "status": 200,
+      "ms": 323
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstMeaningfulPaintCandidate",
+      "time": 294839.189316
+    },
+    {
+      "event": "request",
+      "id": "39540.4076",
+      "path": "/api/retention",
+      "time": 294839.298004
+    },
+    {
+      "event": "response",
+      "id": "39540.4076",
+      "status": 200,
+      "ms": 5
+    },
+    {
+      "event": "request",
+      "id": "39540.4077",
+      "path": "/api/retention",
+      "time": 294839.305651
+    },
+    {
+      "event": "request",
+      "id": "39540.4078",
+      "path": "/api/retention",
+      "time": 294839.307899
+    },
+    {
+      "event": "response",
+      "id": "39540.4078",
+      "status": 200,
+      "ms": 5
+    },
+    {
+      "event": "response",
+      "id": "39540.4077",
+      "status": 200,
+      "ms": 7
+    },
+    {
+      "event": "request",
+      "id": "39540.4079",
+      "path": "/api/policy",
+      "time": 294839.313417
+    },
+    {
+      "event": "request",
+      "id": "39540.4080",
+      "path": "/api/feeds",
+      "time": 294839.313536
+    },
+    {
+      "event": "request",
+      "id": "39540.4081",
+      "path": "/api/retention",
+      "time": 294839.313622
+    },
+    {
+      "event": "request",
+      "id": "39540.4082",
+      "path": "/api/downloads",
+      "time": 294839.313726
+    },
+    {
+      "event": "request",
+      "id": "39540.4083",
+      "path": "/api/image-results",
+      "time": 294839.313814
+    },
+    {
+      "event": "response",
+      "id": "39540.4079",
+      "status": 200,
+      "ms": 6
+    },
+    {
+      "event": "response",
+      "id": "39540.4081",
+      "status": 200,
+      "ms": 6
+    },
+    {
+      "event": "response",
+      "id": "39540.4080",
+      "status": 200,
+      "ms": 6
+    },
+    {
+      "event": "response",
+      "id": "39540.4083",
+      "status": 200,
+      "ms": 9
+    },
+    {
+      "event": "request",
+      "id": "39540.4084",
+      "path": "/api/retention",
+      "time": 294839.417463
+    },
+    {
+      "event": "response",
+      "id": "39540.4084",
+      "status": 200,
+      "ms": 5
+    },
+    {
+      "event": "request",
+      "id": "39540.4085",
+      "path": "/api/retention",
+      "time": 294839.423836
+    },
+    {
+      "event": "response",
+      "id": "39540.4085",
+      "status": 200,
+      "ms": 5
+    },
+    {
+      "event": "request",
+      "id": "39540.4086",
+      "path": "/api/policy",
+      "time": 294839.429894
+    },
+    {
+      "event": "request",
+      "id": "39540.4087",
+      "path": "/api/feeds",
+      "time": 294839.43001
+    },
+    {
+      "event": "request",
+      "id": "39540.4088",
+      "path": "/api/retention",
+      "time": 294839.430091
+    },
+    {
+      "event": "request",
+      "id": "39540.4089",
+      "path": "/api/downloads",
+      "time": 294839.430186
+    },
+    {
+      "event": "request",
+      "id": "39540.4090",
+      "path": "/api/image-results",
+      "time": 294839.430355
+    },
+    {
+      "event": "response",
+      "id": "39540.4086",
+      "status": 200,
+      "ms": 5
+    },
+    {
+      "event": "response",
+      "id": "39540.4088",
+      "status": 200,
+      "ms": 5
+    },
+    {
+      "event": "response",
+      "id": "39540.4087",
+      "status": 200,
+      "ms": 6
+    },
+    {
+      "event": "response",
+      "id": "39540.4090",
+      "status": 200,
+      "ms": 7
+    },
+    {
+      "event": "response",
+      "id": "39540.4082",
+      "status": 200,
+      "ms": 328
+    },
+    {
+      "event": "response",
+      "id": "39540.4089",
+      "status": 200,
+      "ms": 532
+    },
+    {
+      "event": "lifecycle",
+      "name": "networkAlmostIdle",
+      "time": 294839.641862
+    },
+    {
+      "event": "lifecycle",
+      "name": "firstMeaningfulPaint",
+      "time": 294839.189316
+    },
+    {
+      "event": "request",
+      "id": "39540.4091",
+      "path": "/api/reports/2862",
+      "time": 294840.233492
+    },
+    {
+      "event": "response",
+      "id": "39540.4091",
+      "status": 200,
+      "ms": 20
+    },
+    {
+      "event": "request",
+      "id": "39540.4092",
+      "path": "/api/reports/2862",
+      "time": 294840.536514
+    },
+    {
+      "event": "response",
+      "id": "39540.4092",
+      "status": 200,
+      "ms": 15
+    },
+    {
+      "event": "request",
+      "id": "39540.4093",
+      "path": "/api/retention",
+      "time": 294840.964538
+    },
+    {
+      "event": "response",
+      "id": "39540.4093",
+      "status": 200,
+      "ms": 8
+    }
+  ]
+}

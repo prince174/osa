@@ -1,0 +1,38 @@
+{
+  "osa/osa-maven-worker-7f9685c9b9-sj8p2": {
+    "cpu_mcores": 115.57,
+    "ram_mib": 35.91
+  },
+  "osa/osa-postgres-0": {
+    "cpu_mcores": 66.25,
+    "ram_mib": 339.63
+  },
+  "osa/osa-proxy-6897dbc987-bxrzf": {
+    "cpu_mcores": 460.62,
+    "ram_mib": 40.41
+  },
+  "osa/osa-image-worker-b9468cc6b-bddsc": {
+    "cpu_mcores": 247.54,
+    "ram_mib": 76.12
+  },
+  "osa/osa-trivy-updater-85c847c684-vdvlt": {
+    "cpu_mcores": 110.99,
+    "ram_mib": 35.12
+  },
+  "osa/cross-osa-nginx-76598b6445-pljp8": {
+    "cpu_mcores": 25.84,
+    "ram_mib": 11.2
+  },
+  "nexus/benchmark-nexus-b4ffd89dc-frdmh": {
+    "cpu_mcores": 54.98,
+    "ram_mib": 3160.43
+  },
+  "nexus/osa-ingress-nginx-5b799c4bf-tj4j6": {
+    "cpu_mcores": 28.05,
+    "ram_mib": 21.85
+  },
+  "osa/osa-load-ubuntu-deb-20261120-a": {
+    "cpu_mcores": 31.64,
+    "ram_mib": 26.75
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "pass": true,
+  "cold_before": true,
+  "standard_pip_download": true,
+  "pip_output": "Looking in indexes: http://172.28.0.3:31550/repository/osa-cross-pypi/simple\nCollecting requests==2.31.0\n  Downloading requests-2.31.0-py3-none-any.whl (62 kB)\nSaved /tmp/tmpnkbwpiim/requests-2.31.0-py3-none-any.whl\nSuccessfully downloaded requests\n",
+  "registrations": 3,
+  "receipts": [
+    {
+      "id": "21a6c033-cf5f-aad0-9af5-92244f6192dd",
+      "filename": "requests-2.31.0-py3-none-any.whl",
+      "bytes": 62574,
+      "sha256": "58cd2187c01e70e6e26505bca751777aa9f2ee0b7f4300988b709f44e013003f"
+    },
+    {
+      "id": "87741b12-7853-dcd5-fdae-cfacb257c2b2",
+      "filename": "requests-2.31.0.tar.gz",
+      "bytes": 110794,
+      "sha256": "942c5a758f98d790eaed1a29cb6eefc7ffb0d1cf7af05c3d2791656dbd6ad1e1"
+    }
+  ],
+  "scan_id": 2878,
+  "subject": "requests",
+  "findings": 6,
+  "inventory_count": 1,
+  "ecosystem_packages": [
+    {
+      "name": "requests",
+      "purl": "pkg:pypi/requests@2.31.0",
+      "type": "pypi",
+      "version": "2.31.0"
+    }
+  ],
+  "purl_type": "pypi",
+  "kind": "pypi",
+  "version": "2.31.0",
+  "database_rows": [
+    {
+      "id": "2e24c0c5-2a59-1198-d673-335041bf93f2",
+      "uri": "/repository/osa-cross-pypi/packages/requests/2.31.0/requests-2.31.0-py3-none-any.whl",
+      "kind": "pypi",
+      "subject": "requests",
+      "version": "2.31.0",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 2878,
+      "state": "done"
+    },
+    {
+      "id": "21a6c033-cf5f-aad0-9af5-92244f6192dd",
+      "uri": "/repository/osa-cross-pypi/packages/requests/2.31.0/requests-2.31.0-py3-none-any.whl?osa_run=pypi-20261120-a&osa_attempt=0",
+      "kind": "pypi",
+      "subject": "requests",
+      "version": "2.31.0",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 2878,
+      "state": "done"
+    },
+    {
+      "id": "87741b12-7853-dcd5-fdae-cfacb257c2b2",
+      "uri": "/repository/osa-cross-pypi/packages/requests/2.31.0/requests-2.31.0.tar.gz?osa_run=pypi-20261120-a&osa_attempt=1",
+      "kind": "pypi",
+      "subject": "requests",
+      "version": "2.31.0",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 2878,
+      "state": "done"
+    }
+  ]
+}

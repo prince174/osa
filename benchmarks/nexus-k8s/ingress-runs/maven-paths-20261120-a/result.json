@@ -1,0 +1,227 @@
+{
+  "run": "maven-paths-20261120-a",
+  "started_utc": "2026-11-20T19:24:49.847727+00:00",
+  "count": 2,
+  "concurrency": 1,
+  "peak_in_flight": 1,
+  "full_oci_pulls": true,
+  "image": "library/maven@sha256:a38a48ef543af62f2a15c0c3445cea7ccf67555d3fe2ed404082c78eb3ea8f55",
+  "outcomes": {
+    "200": 2
+  },
+  "errors": [],
+  "download_seconds": 53.573,
+  "total_seconds": 53.579,
+  "http_requests": 24,
+  "verified_bytes": 361424516,
+  "latency_ms": {
+    "p50": 52212.879,
+    "p95": 52212.879,
+    "p99": 52212.879,
+    "max": 52212.879
+  },
+  "reconciliation": {
+    "missing": 0,
+    "missing_successful": 0,
+    "mismatched_ids": 0,
+    "duplicates": 0,
+    "pending": 0,
+    "wrong_digest": 0,
+    "missing_states": 0
+  },
+  "feeds_before": [
+    {
+      "feed": "trivy_vuln",
+      "checks": 35
+    },
+    {
+      "feed": "osv_nuget",
+      "checks": 8
+    },
+    {
+      "feed": "osv_vuln",
+      "checks": 237
+    },
+    {
+      "feed": "osv_npm",
+      "checks": 104
+    },
+    {
+      "feed": "openssf",
+      "checks": 409
+    },
+    {
+      "feed": "osv_pypi",
+      "checks": 15
+    },
+    {
+      "feed": "osv_go",
+      "checks": 8
+    },
+    {
+      "feed": "osv_gem",
+      "checks": 6
+    },
+    {
+      "feed": "osv_cargo",
+      "checks": 6
+    }
+  ],
+  "feeds_after": [
+    {
+      "feed": "osv_nuget",
+      "checks": 8
+    },
+    {
+      "feed": "osv_vuln",
+      "checks": 237
+    },
+    {
+      "feed": "osv_npm",
+      "checks": 104
+    },
+    {
+      "feed": "trivy_vuln",
+      "checks": 36
+    },
+    {
+      "feed": "openssf",
+      "checks": 410
+    },
+    {
+      "feed": "osv_pypi",
+      "checks": 15
+    },
+    {
+      "feed": "osv_go",
+      "checks": 8
+    },
+    {
+      "feed": "osv_gem",
+      "checks": 6
+    },
+    {
+      "feed": "osv_cargo",
+      "checks": 6
+    }
+  ],
+  "timeline": [
+    {
+      "seconds": 10.013,
+      "completed": 0,
+      "http_successes": 0,
+      "http_failures": 0,
+      "in_flight": 1,
+      "registered": 1,
+      "analyzed": 0,
+      "reused": 0,
+      "failed": 0,
+      "processing": 1,
+      "queued": 0
+    },
+    {
+      "seconds": 20.021,
+      "completed": 0,
+      "http_successes": 0,
+      "http_failures": 0,
+      "in_flight": 1,
+      "registered": 1,
+      "analyzed": 0,
+      "reused": 0,
+      "failed": 0,
+      "processing": 1,
+      "queued": 0
+    },
+    {
+      "seconds": 30.031,
+      "completed": 0,
+      "http_successes": 0,
+      "http_failures": 0,
+      "in_flight": 1,
+      "registered": 1,
+      "analyzed": 0,
+      "reused": 0,
+      "failed": 0,
+      "processing": 1,
+      "queued": 0
+    },
+    {
+      "seconds": 40.043,
+      "completed": 0,
+      "http_successes": 0,
+      "http_failures": 0,
+      "in_flight": 1,
+      "registered": 1,
+      "analyzed": 0,
+      "reused": 0,
+      "failed": 0,
+      "processing": 1,
+      "queued": 0
+    },
+    {
+      "seconds": 50.046,
+      "completed": 0,
+      "http_successes": 0,
+      "http_failures": 0,
+      "in_flight": 1,
+      "registered": 1,
+      "analyzed": 1,
+      "reused": 0,
+      "failed": 0,
+      "processing": 0,
+      "queued": 0
+    },
+    {
+      "seconds": 53.576,
+      "completed": 2,
+      "http_successes": 2,
+      "http_failures": 0,
+      "in_flight": 0,
+      "registered": 2,
+      "analyzed": 2,
+      "reused": 1,
+      "failed": 0,
+      "processing": 0,
+      "queued": 0
+    }
+  ],
+  "pass": true,
+  "resource_peaks": {
+    "osa/osa-trivy-updater-7484fb7674-b4vp6": {
+      "cpu_mcores": 108.67,
+      "ram_mib": 37.3
+    },
+    "osa/cross-osa-nginx-569d97566d-g467b": {
+      "cpu_mcores": 71.58,
+      "ram_mib": 11.69
+    },
+    "osa/osa-image-worker-bdb77d5b-fhld8": {
+      "cpu_mcores": 546.2,
+      "ram_mib": 75.91
+    },
+    "osa/osa-postgres-0": {
+      "cpu_mcores": 57.16,
+      "ram_mib": 343.66
+    },
+    "osa/osa-proxy-567479c59c-2srt5": {
+      "cpu_mcores": 405.2,
+      "ram_mib": 44.36
+    },
+    "osa/osa-maven-worker-648d45ffb7-g57ms": {
+      "cpu_mcores": 114.9,
+      "ram_mib": 39.74
+    },
+    "nexus/benchmark-nexus-b4ffd89dc-frdmh": {
+      "cpu_mcores": 144.48,
+      "ram_mib": 2673.31
+    },
+    "nexus/osa-ingress-nginx-c86fc5b9b-mszvf": {
+      "cpu_mcores": 131.74,
+      "ram_mib": 24.2
+    },
+    "osa/osa-load-maven-paths-20261120-a": {
+      "cpu_mcores": 58.5,
+      "ram_mib": 67.16
+    }
+  }
+}

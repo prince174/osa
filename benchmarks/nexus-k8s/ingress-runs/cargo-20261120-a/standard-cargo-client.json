@@ -1,0 +1,87 @@
+{
+  "pass": true,
+  "standard_cargo_fetch": true,
+  "image": "rust@sha256:ee9b9f2ebd8741e4ecf1ade08918e492d642c4e625be481bb7b7954b89e9d504",
+  "target": "x86_64-unknown-linux-musl",
+  "database_rows": [
+    {
+      "id": "4a441b28-2bc9-0bff-e8d3-0defc461f770",
+      "kind": "cargo",
+      "subject": "time",
+      "version": "0.1.44",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3446,
+      "state": "done"
+    },
+    {
+      "id": "895daddf-d386-9771-4f59-bb3ee1bca628",
+      "kind": "cargo",
+      "subject": "libc",
+      "version": "0.2.191",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3448,
+      "state": "done"
+    }
+  ],
+  "lock_packages": [
+    {
+      "name": "libc",
+      "version": "0.2.191",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
+    },
+    {
+      "name": "osa-cargo-acceptance",
+      "version": "0.1.0",
+      "dependencies": [
+        "time"
+      ]
+    },
+    {
+      "name": "time",
+      "version": "0.1.44",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "6db9e6914ab8b1ae1c260a4ae7a49b6c5611b40328a735b21862567685e73255",
+      "dependencies": [
+        "libc",
+        "wasi",
+        "winapi"
+      ]
+    },
+    {
+      "name": "wasi",
+      "version": "0.10.0+wasi-snapshot-preview1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "1a143597ca7c7793eff794def352d41792a93c481eb1042423ff7ff72ba2c31f"
+    },
+    {
+      "name": "winapi",
+      "version": "0.3.9",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "5c839a674fcd7a98952e593242ea400abe93992746761e38641405d28b00f419",
+      "dependencies": [
+        "winapi-i686-pc-windows-gnu",
+        "winapi-x86_64-pc-windows-gnu"
+      ]
+    },
+    {
+      "name": "winapi-i686-pc-windows-gnu",
+      "version": "0.4.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "ac3b87c63620426dd9b991e5ce0329eff545bccbbb34f3be09ff6fb6ab51b7b6"
+    },
+    {
+      "name": "winapi-x86_64-pc-windows-gnu",
+      "version": "0.4.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "checksum": "712e227841d057c1ee1cd2fb22fa7e5a5461ae8e48fa2ca79ec42cfc1931183f"
+    }
+  ],
+  "stderr": "cargo 1.90.0 (840b83a10 2025-07-30)\n    Updating `test-nexus` index\n     Locking 6 packages to latest compatible versions\n      Adding time v0.1.44 (available: v0.1.45)\n      Adding wasi v0.10.0+wasi-snapshot-preview1 (available: v0.10.2+wasi-snapshot-preview1)\n Downloading crates ...\n  Downloaded time v0.1.44 (registry `test-nexus`)\n  Downloaded libc v0.2.191 (registry `test-nexus`)\n",
+  "crate_code_executed": false,
+  "scope": "Temporary project/CARGO_HOME inside removed container; only fetch, no build/run, anonymous sparse raw fallback, not native Nexus Cargo"
+}

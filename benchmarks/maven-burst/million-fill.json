@@ -1,0 +1,9 @@
+{
+  "initial": 999980,
+  "additional_attempts": 20,
+  "statuses": {
+    "200": 20
+  },
+  "events": 1000000,
+  "stored": 1000000
+}

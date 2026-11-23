@@ -1,0 +1,46 @@
+apiVersion: v1
+kind: Namespace
+metadata: {name: osa}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: benchmark-nexus, namespace: osa}
+spec:
+  selector: {app: benchmark-nexus}
+  ports:
+    - {name: maven, port: 8081, targetPort: 8081}
+    - {name: docker, port: 5000, targetPort: 5000}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: benchmark-nexus, namespace: osa}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: benchmark-nexus}
+  template:
+    metadata:
+      labels: {app: benchmark-nexus}
+    spec:
+      automountServiceAccountToken: false
+      securityContext: {runAsUser: 200, fsGroup: 200}
+      containers:
+        - name: nexus
+          image: sonatype/nexus3:3.76.1
+          env:
+            - name: INSTALL4J_ADD_VM_PARAMS
+              value: "-Xms512m -Xmx2g -XX:MaxDirectMemorySize=1g -Djava.util.prefs.userRoot=/nexus-data/javaprefs"
+          volumeMounts:
+            - {name: test-data, mountPath: /nexus-data}
+          ports:
+            - {containerPort: 8081}
+            - {containerPort: 5000}
+          readinessProbe:
+            httpGet: {path: /service/rest/v1/status, port: 8081}
+            periodSeconds: 3
+          resources:
+            requests: {cpu: "1", memory: 1Gi}
+            limits: {memory: 4Gi}
+      volumes:
+        - name: test-data
+          emptyDir: {}

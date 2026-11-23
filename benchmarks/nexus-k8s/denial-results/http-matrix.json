@@ -1,0 +1,1 @@
+[{"decision":"TEST-MAVEN-1","baseline_status":200,"bytes":1745700,"denied":["GET","HEAD","Range","If-None-Match"]},{"decision":"TEST-NPM-1","baseline_status":200,"bytes":316680,"denied":["GET","HEAD","Range","If-None-Match"]}]

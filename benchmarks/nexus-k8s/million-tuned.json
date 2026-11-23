@@ -1,0 +1,40 @@
+{
+  "started_at_utc": "2026-11-17T18:58:09.811328+00:00",
+  "run_id": "tuned",
+  "count": 10000,
+  "http_attempted": 10000,
+  "peak_in_flight": 40,
+  "artifact_paths": 256,
+  "seconds": 14.941,
+  "attempts_per_second": 669.3,
+  "payload_bytes": 161,
+  "payload_sha256": "0572de10b235d09407e2b2147e9c955a42c6802341ab8fcb3f2e45feb678e0de",
+  "statuses": {
+    "200": 10000
+  },
+  "errors": {},
+  "latency_ms": {
+    "p50": 36,
+    "p95": 160,
+    "p99": 252
+  },
+  "audit": {
+    "audited": 10000,
+    "correlated_by_attempt_id": 0,
+    "duplicate_ids": 0,
+    "unexpected_ids": 0,
+    "missing_stored": 0,
+    "missing_success_ids": null,
+    "surplus_non_success_ids": null,
+    "mismatched_paths": 0,
+    "path_mismatch_examples": {}
+  },
+  "milestones": [
+    {
+      "seconds": 14.937,
+      "sent": 10000,
+      "finished": 10000,
+      "ok": 10000
+    }
+  ]
+}

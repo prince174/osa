@@ -1,0 +1,56 @@
+{
+  "pass": true,
+  "manual_downloads": 4,
+  "composer_downloads": 2,
+  "done": 6,
+  "rows": [
+    {
+      "id": "d8ab34b8-05cd-cbfa-6b80-bb473762e4c2",
+      "uri": "/repository/osa-cross-composer/symfony/process/legacy.zip/51c0135ef3f44c5803b33dc60e96bf4f77752726?osa_run=composer-versioned-20261121-a&osa_attempt=0",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3521
+    },
+    {
+      "id": "28274b01-46d3-9b2f-1dbd-efef5025438d",
+      "uri": "/repository/osa-cross-composer/symfony/process/legacy.zip/51c0135ef3f44c5803b33dc60e96bf4f77752726?osa_run=composer-versioned-20261121-a&osa_attempt=1",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3521
+    },
+    {
+      "id": "391c8761-6bfa-bf32-10c9-cc46de56727a",
+      "uri": "/repository/osa-cross-composer/symfony/process/legacy.zip/51c0135ef3f44c5803b33dc60e96bf4f77752726?osa_run=composer-versioned-replay-20261121&osa_attempt=0",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3521
+    },
+    {
+      "id": "54e115bf-b3ac-f876-6711-b5649c55dd9f",
+      "uri": "/repository/osa-cross-composer/symfony/process/legacy.zip/51c0135ef3f44c5803b33dc60e96bf4f77752726?osa_run=composer-versioned-replay-20261121&osa_attempt=1",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3521
+    },
+    {
+      "id": "7552d095-2b4a-0730-1f11-ec4b7a88e894",
+      "uri": "/repository/osa-cross-composer/symfony/process/legacy.zip/51c0135ef3f44c5803b33dc60e96bf4f77752726",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3521
+    },
+    {
+      "id": "c68347cd-4d09-395b-8195-0c6e913ba6a7",
+      "uri": "/repository/osa-cross-composer/symfony/process/legacy.zip/51c0135ef3f44c5803b33dc60e96bf4f77752726",
+      "resolved": true,
+      "phase": "done",
+      "success": true,
+      "scan_id": 3521
+    }
+  ]
+}

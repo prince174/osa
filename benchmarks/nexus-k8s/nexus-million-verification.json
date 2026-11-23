@@ -1,0 +1,13 @@
+{
+  "nexus_statuses": {
+    "200": 1000000
+  },
+  "nexus_unique_attempt_ids": 1000000,
+  "nexus_missing_attempt_ids": 0,
+  "nexus_duplicate_ids": 0,
+  "nexus_invalid_ids": 0,
+  "postgres_paths": 4096,
+  "postgres_events": 1000000,
+  "postgres_stored": 1000000,
+  "paths_mismatched": 0
+}

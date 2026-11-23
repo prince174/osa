@@ -1,0 +1,10 @@
+{
+  "prototype_only": true,
+  "postgres_image": "postgres:17-alpine",
+  "test_image": "osa-proxy:ingress-digest-v32",
+  "cpu_limit": 2,
+  "memory_limit_mib": 512,
+  "container_auto_remove": true,
+  "container_removed": true,
+  "kubernetes_changed": false
+}

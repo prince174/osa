@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "events": 1000000,
+    "reused": 1000000,
+    "done": 1000000,
+    "wrong_digest": 0,
+    "processing_events": 0
+  },
+  "cached_result": {
+    "digest": "sha256:d1a8d0a4eeb63aff09f5f34d4d80505e0ba81905f36158cc3970d8e07179e59e",
+    "result_id": "563cf03b-975a-4195-9a2f-000597b23818",
+    "scanned_at": "2026-11-19 10:40:01.500438+00",
+    "findings": 0,
+    "components": 0
+  },
+  "retention": {
+    "enabled": true,
+    "log_days": 30,
+    "audit_days": 90,
+    "event_days": 90,
+    "image_days": 30
+  },
+  "run": "million-20261120-c",
+  "count": 1000000,
+  "passed": true,
+  "processing_events_note": "Events that entered a scanner lease; not a count of successful Trivy processes"
+}

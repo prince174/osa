@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "retention_form_saved": true,
+  "original_restored": true,
+  "registration_panel": true,
+  "image_days": 30,
+  "reports_verified": [
+    {
+      "id": 3387,
+      "subject": "library/node",
+      "findings": 139,
+      "counts": {
+        "finding_records": 139,
+        "unique_component_advisories": 139,
+        "distinct_advisory_ids": 90,
+        "inventory_records": 221,
+        "unique_components": 210,
+        "findings_without_target": 0,
+        "inventory_without_target": 0
+      }
+    }
+  ]
+}

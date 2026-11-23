@@ -1,0 +1,12 @@
+{
+  "pass": true,
+  "repository": {
+    "type": "Python",
+    "subtype": "PyPI · входной Nginx/Nexus",
+    "name": "osa-cross-pypi",
+    "path": "/repository/osa-cross-pypi/",
+    "upstream": "https://pypi.org",
+    "downloads": 3,
+    "last": "2026-11-20 09:31:44.773891+00"
+  }
+}

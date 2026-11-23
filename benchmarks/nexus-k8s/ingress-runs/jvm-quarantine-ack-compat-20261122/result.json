@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "quarantine_gate_default_off": true,
+  "db_failure_preserves_wal": true,
+  "commit_before_ack": true,
+  "lost_ack_replay_once": true,
+  "raw_json_and_utf8_bytes_preserved": true,
+  "later_valid_job_stored": true,
+  "quarantine_rows": 3,
+  "normal_flow_wal_pending": 0,
+  "conflicting_identity_retained_pending": 1,
+  "tamper_detected": true,
+  "scope": "Own PG + temporary FULL WAL; synthetic malformed envelopes, no scans/live producer/API"
+}

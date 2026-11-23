@@ -1,0 +1,94 @@
+{
+  "pass": true,
+  "status": {
+    "name": "osv-image-purls",
+    "state": "idle",
+    "started_at": "2026-11-20 18:20:43.023729+00",
+    "finished_at": "2026-11-20 18:20:43.030479+00",
+    "last_success_at": "2026-11-20 14:30:42.110915+00",
+    "next_at": "2026-11-20 18:25:43.030479+00",
+    "detail": "Нет активных просроченных PURL"
+  },
+  "cache": [
+    {
+      "ecosystem": "Go",
+      "total": 1,
+      "fresh": 1,
+      "expired": 0,
+      "backoff": 0,
+      "eligible": 0,
+      "oldest_expired_at": null,
+      "retry_at": null
+    },
+    {
+      "ecosystem": "Maven",
+      "total": 182,
+      "fresh": 170,
+      "expired": 12,
+      "backoff": 0,
+      "eligible": 12,
+      "oldest_expired_at": "2026-11-20 18:16:11.912095+00",
+      "retry_at": null
+    },
+    {
+      "ecosystem": "NuGet",
+      "total": 1,
+      "fresh": 1,
+      "expired": 0,
+      "backoff": 0,
+      "eligible": 0,
+      "oldest_expired_at": null,
+      "retry_at": null
+    },
+    {
+      "ecosystem": "PURL",
+      "total": 366,
+      "fresh": 366,
+      "expired": 0,
+      "backoff": 0,
+      "eligible": 0,
+      "oldest_expired_at": null,
+      "retry_at": null
+    },
+    {
+      "ecosystem": "PyPI",
+      "total": 1,
+      "fresh": 1,
+      "expired": 0,
+      "backoff": 0,
+      "eligible": 0,
+      "oldest_expired_at": null,
+      "retry_at": null
+    },
+    {
+      "ecosystem": "RubyGems",
+      "total": 1,
+      "fresh": 1,
+      "expired": 0,
+      "backoff": 0,
+      "eligible": 0,
+      "oldest_expired_at": null,
+      "retry_at": null
+    },
+    {
+      "ecosystem": "crates.io",
+      "total": 2,
+      "fresh": 2,
+      "expired": 0,
+      "backoff": 0,
+      "eligible": 0,
+      "oldest_expired_at": null,
+      "retry_at": null
+    },
+    {
+      "ecosystem": "npm",
+      "total": 6,
+      "fresh": 6,
+      "expired": 0,
+      "backoff": 0,
+      "eligible": 0,
+      "oldest_expired_at": null,
+      "retry_at": null
+    }
+  ]
+}

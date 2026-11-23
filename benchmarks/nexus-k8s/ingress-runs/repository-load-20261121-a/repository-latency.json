@@ -1,0 +1,77 @@
+{
+  "pass": true,
+  "run": "repository-load-20261121-a",
+  "samples": [
+    {
+      "index": 0,
+      "started_utc": "2026-11-21T05:00:19.853340+00:00",
+      "status": 200,
+      "seconds": 3.89,
+      "events_before": 2968179,
+      "events_after": 2970227,
+      "progress_before": {
+        "registered": 1042,
+        "analyzed": 1042,
+        "reused": 1042
+      },
+      "progress_after": {
+        "registered": 3090,
+        "analyzed": 1042,
+        "reused": 1042
+      },
+      "route_sum": 2968179,
+      "counts_as_of": "2026-11-21T05:00:19.858632+00:00",
+      "cached_same_snapshot": false,
+      "fresh_during_request": true,
+      "within_observed_event_bounds": true
+    },
+    {
+      "index": 1,
+      "started_utc": "2026-11-21T05:00:46.386125+00:00",
+      "status": 200,
+      "seconds": 0.001,
+      "events_before": 2977137,
+      "events_after": 2977137,
+      "progress_before": {
+        "registered": 10000,
+        "analyzed": 10000,
+        "reused": 10000
+      },
+      "progress_after": {
+        "registered": 10000,
+        "analyzed": 10000,
+        "reused": 10000
+      },
+      "route_sum": 2968179,
+      "counts_as_of": "2026-11-21T05:00:19.858632+00:00",
+      "cached_same_snapshot": true,
+      "fresh_during_request": false,
+      "within_observed_event_bounds": false
+    },
+    {
+      "index": 2,
+      "started_utc": "2026-11-21T05:01:02.857874+00:00",
+      "status": 200,
+      "seconds": 16.697,
+      "events_before": 2977137,
+      "events_after": 2977137,
+      "progress_before": {
+        "registered": 10000,
+        "analyzed": 10000,
+        "reused": 10000
+      },
+      "progress_after": {
+        "registered": 10000,
+        "analyzed": 10000,
+        "reused": 10000
+      },
+      "route_sum": 2977137,
+      "counts_as_of": "2026-11-21T05:01:02.885757+00:00",
+      "cached_same_snapshot": false,
+      "fresh_during_request": true,
+      "within_observed_event_bounds": true
+    }
+  ],
+  "concurrent_ingestion_observed": true,
+  "interval_after_response_seconds": 16
+}

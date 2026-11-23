@@ -1,0 +1,6 @@
+npm error code E403
+npm error 403 403 Forbidden - GET http://osa-denial-nginx.osa.svc.cluster.local/repository/osa-cross-npm/lodash/-/lodash-4.17.20.tgz - OSA_DENIED component=lodash@4.17.20 reason=GHSA-35jh-r3h4-6jhm policy=TEST-deny-vulnerable decision=TEST-NPM-1
+npm error 403 In most cases, you or one of your dependencies are requesting
+npm error 403 a package version that is forbidden by your security policy, or
+npm error 403 on a server you do not have access to.
+npm error A complete log of this run can be found in: /tmp/npm-denial-cache/_logs/2026-11-19T04_24_37_751Z-debug-0.log

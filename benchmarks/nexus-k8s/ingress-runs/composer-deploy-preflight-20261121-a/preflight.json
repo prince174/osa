@@ -1,0 +1,1 @@
+{"pass": true, "valid_parser_cases": 4, "invalid_parser_cases": 16, "invalid_file_cases_before_kubectl": 20, "no_cluster_mutations": true, "startup_parser_parity": true, "idempotent_merge": true}

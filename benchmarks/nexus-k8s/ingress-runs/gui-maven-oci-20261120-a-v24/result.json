@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "retention_form_saved": true,
+  "original_restored": true,
+  "registration_panel": true,
+  "image_days": 30,
+  "reports_verified": [
+    {
+      "id": 3465,
+      "subject": "library/maven",
+      "findings": 292,
+      "counts": {
+        "finding_records": 292,
+        "unique_component_advisories": 292,
+        "distinct_advisory_ids": 155,
+        "inventory_records": 139,
+        "unique_components": 139,
+        "findings_without_target": 0,
+        "inventory_without_target": 0
+      }
+    }
+  ]
+}

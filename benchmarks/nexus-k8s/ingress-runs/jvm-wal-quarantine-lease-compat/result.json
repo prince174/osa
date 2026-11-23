@@ -1,0 +1,21 @@
+{
+  "pass": true,
+  "wal_enqueue_replay_once": true,
+  "concurrent_claim_once": true,
+  "stale_evidence_rolled_back": true,
+  "current_completion_atomic": true,
+  "renewal": true,
+  "retry_delay": true,
+  "exhausted_dead": true,
+  "wall_clock_fencing": true,
+  "primary_transitions": [
+    "stored",
+    "processing",
+    "processing",
+    "done"
+  ],
+  "job_rows": 3,
+  "snapshot_rows": 2,
+  "link_rows": 1,
+  "scope": "Own PG/synthetic local fixture; expiry simulated by SQL, no live worker or actual process restart"
+}

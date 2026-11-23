@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "scheduler": {
+    "name": "osv-cargo",
+    "state": "idle",
+    "started_at": "2026-11-20 17:23:59.087822+00",
+    "finished_at": "2026-11-20 17:23:59.102851+00",
+    "last_success_at": null,
+    "next_at": "2026-11-20 17:28:59.102851+00",
+    "detail": "\u041d\u0435\u0442 \u0430\u043a\u0442\u0438\u0432\u043d\u044b\u0445 \u043f\u0440\u043e\u0441\u0440\u043e\u0447\u0435\u043d\u043d\u044b\u0445 \u0437\u0430\u043f\u0438\u0441\u0435\u0439"
+  },
+  "cache": {
+    "ecosystem": "crates.io",
+    "total": 2,
+    "fresh": 2,
+    "expired": 0,
+    "backoff": 0,
+    "eligible": 0,
+    "oldest_expired_at": null,
+    "retry_at": null
+  }
+}

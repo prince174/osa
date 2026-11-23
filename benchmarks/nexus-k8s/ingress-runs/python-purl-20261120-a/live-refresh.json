@@ -1,0 +1,1 @@
+{"pass": true, "package": "pkg:pypi/pip@26.2.2", "simulated_expiration": true, "public_osv": true, "status": {"state": "success", "detail": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u043e PURL: 1", "next_at": "2026-11-20 06:30:19.00516+00"}, "new_expires_at": "2026-11-20 12:25:18.996382+00", "used_at_preserved": true, "image_result_unchanged": true}

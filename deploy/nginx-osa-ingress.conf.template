@@ -1,0 +1,168 @@
+# STRICT AUDIT-GATED MODE: OSA failure can stop downloads. See docs/NEXUS-SLA-CHECKLIST.md.
+# Place in /etc/nginx/templates/default.conf.template in the official Nginx image.
+# OSA_INGRESS_TOKEN is a separate secret. OSA_TLS_NAME must match the certificate.
+log_format osa_tag escape=json '{"request_id":"$osa_id","status":$status,"digest":"$upstream_http_docker_content_digest"}';
+map $time_iso8601 $osa_log_day {
+    "~^([0-9-]+)T" $1;
+}
+map "$osa_registration_status:$request_method:$uri" $osa_tag_response {
+    default 0;
+    "~^204:GET:/v2/[a-z0-9/_.-]+/manifests/sha256:[a-f0-9]{64}$" 0;
+    "~^204:GET:/v2/[a-z0-9/_.-]+/manifests/[A-Za-z0-9_.:-]+$" 1;
+}
+upstream osa_registration {
+    server ${OSA_INGRESS_HOST};
+    keepalive 64;
+}
+upstream nexus_packages {
+    server ${NEXUS_HOST}:8081;
+    keepalive 128;
+}
+upstream nexus_docker {
+    server ${NEXUS_DOCKER_HOST}:5501;
+    keepalive 128;
+}
+# $uri changes to /_osa_register inside auth_request; $request_uri keeps
+# the client's original repository path when these maps are evaluated lazily.
+map $request_uri $osa_kind {
+    default "";
+    ~^/repository/osa-cross-maven/ maven;
+    ~^/repository/osa-cross-npm/ npm;
+    ~^/repository/osa-cross-pypi/ pypi;
+    ~^/repository/osa-cross-go/ go;
+    ~^/repository/osa-cross-gem/ gem;
+    ~^/repository/osa-cross-nuget/ nuget;
+    ~^/repository/osa-cross-nuget-v2/ nuget;
+    ~^/repository/osa-cross-cargo/ cargo;
+    ~^/repository/osa-cross-composer/ composer;
+}
+map $request_uri $osa_source {
+    default "";
+    ~^/repository/osa-cross-maven/ https://repo.maven.apache.org/maven2;
+    ~^/repository/osa-cross-npm/ https://registry.npmjs.org;
+    ~^/repository/osa-cross-pypi/ https://pypi.org;
+    ~^/repository/osa-cross-go/ https://proxy.golang.org;
+    ~^/repository/osa-cross-gem/ https://rubygems.org;
+    ~^/repository/osa-cross-nuget/ https://api.nuget.org/v3/index.json;
+    ~^/repository/osa-cross-nuget-v2/ https://www.nuget.org/api/v2;
+    ~^/repository/osa-cross-cargo/ https://static.crates.io/crates;
+    ~^/repository/osa-cross-composer/ https://codeload.github.com;
+}
+map $request_uri $osa_repository {
+    default ingress;
+    ~^/repository/osa-cross-maven/ osa-cross-maven;
+    ~^/repository/osa-cross-npm/ osa-cross-npm;
+    ~^/repository/osa-cross-pypi/ osa-cross-pypi;
+    ~^/repository/osa-cross-go/ osa-cross-go;
+    ~^/repository/osa-cross-gem/ osa-cross-gem;
+    ~^/repository/osa-cross-nuget/ osa-cross-nuget;
+    ~^/repository/osa-cross-nuget-v2/ osa-cross-nuget-v2;
+    ~^/repository/osa-cross-cargo/ osa-cross-cargo;
+    ~^/repository/osa-cross-composer/ osa-cross-composer;
+}
+server {
+    listen 80;
+    # Anonymous sparse mirror on Nexus OSS without the native Cargo format.
+    # Keep crate content on this entrance; upstream config.json points to public CDN.
+    location = /repository/osa-cross-cargo-index/config.json {
+        if ($request_method !~ ^(GET|HEAD)$) { return 405; }
+        default_type application/json;
+        add_header Cache-Control "no-store";
+        return 200 '{"dl":"$scheme://$http_host/repository/osa-cross-cargo/{crate}/{crate}-{version}.crate","auth-required":false}';
+    }
+    # A cold RubyGems full index may exceed the usual upstream header timeout.
+    # These are metadata, not component downloads; no package scan is registered.
+    location ~ ^/repository/osa-cross-gem/(specs|latest_specs|prerelease_specs)\.4\.8\.gz$ {
+        proxy_pass http://nexus_packages;
+        proxy_http_version 1.1;
+        proxy_set_header Host $http_host;
+        proxy_set_header Connection "";
+        proxy_read_timeout 180s;
+        proxy_buffering off;
+    }
+    location / {
+        set $osa_id $request_id;
+        set $osa_method $request_method;
+        auth_request /_osa_register;
+        auth_request_set $osa_registration_status $upstream_status;
+        add_header X-OSA-Request-ID $osa_id always;
+        add_header X-OSA-Registration-Status $osa_registration_status always;
+        proxy_pass http://nexus_packages;
+        proxy_http_version 1.1;
+        proxy_set_header Host $http_host;
+        proxy_set_header Connection "";
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_buffering off;
+    }
+    location = /_osa_register {
+        internal;
+        proxy_pass https://osa_registration/internal/ingress;
+        proxy_http_version 1.1;
+        proxy_set_header Connection "";
+        proxy_method POST;
+        proxy_pass_request_body off;
+        proxy_set_header Content-Length "";
+        proxy_set_header Authorization "Bearer ${OSA_INGRESS_TOKEN}";
+        proxy_set_header X-OSA-Request-ID $osa_id;
+        proxy_set_header X-OSA-Method $osa_method;
+        proxy_set_header X-OSA-URI $request_uri;
+        proxy_set_header X-OSA-Kind $osa_kind;
+        proxy_set_header X-OSA-Source $osa_source;
+        proxy_set_header X-OSA-Repository $osa_repository;
+        proxy_ssl_verify on;
+        proxy_ssl_trusted_certificate /etc/nginx/osa-ca/ca.crt;
+        proxy_ssl_name ${OSA_TLS_NAME};
+        proxy_ssl_server_name on;
+        proxy_connect_timeout 5s;
+        proxy_read_timeout 15s;
+    }
+}
+server {
+    listen 5501;
+    root /usr/share/nginx/html;
+    access_log /var/lib/osa-ingress/tags-$osa_log_day.jsonl osa_tag if=$osa_tag_response;
+    access_log /var/log/nginx/access.log combined;
+    # Blobs belong to the registered manifest; they do not create component scans.
+    location ~ ^/v2/.+/blobs/ {
+        proxy_pass http://nexus_docker;
+        proxy_http_version 1.1;
+        proxy_set_header Host $http_host;
+        proxy_set_header Connection "";
+        proxy_buffering off;
+    }
+    location / {
+        set $osa_id $request_id;
+        set $osa_method $request_method;
+        auth_request /_osa_register;
+        auth_request_set $osa_registration_status $upstream_status;
+        add_header X-OSA-Request-ID $osa_id always;
+        add_header X-OSA-Registration-Status $osa_registration_status always;
+        proxy_pass http://nexus_docker;
+        proxy_http_version 1.1;
+        proxy_set_header Host $http_host;
+        proxy_set_header Connection "";
+        proxy_buffering off;
+    }
+    location = /_osa_register {
+        internal;
+        proxy_pass https://osa_registration/internal/ingress;
+        proxy_http_version 1.1;
+        proxy_set_header Connection "";
+        proxy_method POST;
+        proxy_pass_request_body off;
+        proxy_set_header Content-Length "";
+        proxy_set_header Authorization "Bearer ${OSA_INGRESS_TOKEN}";
+        proxy_set_header X-OSA-Request-ID $osa_id;
+        proxy_set_header X-OSA-Method $osa_method;
+        proxy_set_header X-OSA-URI $request_uri;
+        proxy_set_header X-OSA-Kind image;
+        proxy_set_header X-OSA-Source docker.io;
+        proxy_set_header X-OSA-Repository osa-cross-docker;
+        proxy_ssl_verify on;
+        proxy_ssl_trusted_certificate /etc/nginx/osa-ca/ca.crt;
+        proxy_ssl_name ${OSA_TLS_NAME};
+        proxy_ssl_server_name on;
+        proxy_connect_timeout 5s;
+        proxy_read_timeout 15s;
+    }
+}

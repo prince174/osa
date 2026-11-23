@@ -1,0 +1,38 @@
+{
+  "pass": true,
+  "renewal_beyond_initial_lease": true,
+  "actual_worker_sigkill_exit": 137,
+  "precommit_rollback": true,
+  "replacement_attempt": 2,
+  "automatic_failure_retry": true,
+  "final": {
+    "jobs": [
+      {
+        "id": "daeb34de-d39d-4603-9a81-d22329c34b81",
+        "state": "done",
+        "attempts": 2,
+        "live_lease": null
+      },
+      {
+        "id": "29361eb1-b7b5-4f76-b6b0-4dd82c7df7a8",
+        "state": "done",
+        "attempts": 2,
+        "live_lease": null
+      }
+    ],
+    "snapshots": 2,
+    "links": 2,
+    "states": [
+      "stored",
+      "processing",
+      "processing",
+      "done",
+      "stored",
+      "processing",
+      "stored",
+      "processing",
+      "done"
+    ]
+  },
+  "scope": "Actual own Docker worker kill/replacement; own PG/synthetic cached metadata, no whole-PG outage or live workloads"
+}

@@ -1,0 +1,1 @@
+{"pass": true, "synthetic_rows": 32, "per_row_equality": true, "reference_date_scan_repository_id_mutations": true, "phase_update_no_rewrite": true, "delete_and_truncate": true, "rollback_clean": true}

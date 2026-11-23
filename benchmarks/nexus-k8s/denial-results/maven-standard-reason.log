@@ -1,0 +1,23 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< example:osa-denial-test >-----------------------
+[INFO] Building osa-denial-test 1
+[INFO]   from denial-project.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from osa-denial-test: http://osa-denial-nginx.osa.svc.cluster.local/repository/osa-cross-maven/org/apache/logging/log4j/log4j-core/2.14.1/log4j-core-2.14.1.pom
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.364 s
+[INFO] Finished at: 2026-11-19T04:24:39Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal on project osa-denial-test: Could not collect dependencies for project example:osa-denial-test:jar:1
+[ERROR] Failed to read artifact descriptor for org.apache.logging.log4j:log4j-core:jar:2.14.1
+[ERROR] 	Caused by: The following artifacts could not be resolved: org.apache.logging.log4j:log4j-core:pom:2.14.1 (absent): Could not transfer artifact org.apache.logging.log4j:log4j-core:pom:2.14.1 from/to osa-denial-test (http://osa-denial-nginx.osa.svc.cluster.local/repository/osa-cross-maven/): status code: 403, reason phrase: Forbidden (403)
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/DependencyResolutionException

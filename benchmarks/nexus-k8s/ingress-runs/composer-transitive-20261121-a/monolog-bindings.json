@@ -1,0 +1,17 @@
+[
+  {
+    "path": "Seldaek/monolog/legacy.zip/904713c5929655dc9b97288b69cfeedad610c9a1",
+    "package": "monolog/monolog",
+    "version": "1.27.1"
+  },
+  {
+    "path": "symfony/process/legacy.zip/51c0135ef3f44c5803b33dc60e96bf4f77752726",
+    "package": "symfony/process",
+    "version": "4.4.1"
+  },
+  {
+    "path": "symfony/process/legacy.zip/75ad33d9b6f25325ebc396d68ad86fd74bcfbb06",
+    "package": "symfony/process",
+    "version": "4.4.0"
+  }
+]

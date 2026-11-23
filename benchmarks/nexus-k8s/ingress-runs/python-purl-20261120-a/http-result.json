@@ -1,0 +1,10 @@
+{
+  "count": 2,
+  "outcomes": {
+    "200": 2
+  },
+  "errors": [],
+  "download_seconds": 6.162271108012646,
+  "verified_bytes": 33884574,
+  "http_requests": 12
+}

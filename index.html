@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OSA Proxy</title>
+<style>
+:root{color-scheme:dark;--bg:#10151c;--panel:#192129;--line:#333f4c;--text:#edf2f7;--muted:#aab8c5;--green:#91e5b7;--amber:#ffc97d}
+*{box-sizing:border-box} [hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 "Inter",system-ui,sans-serif}
+main{max-width:1320px;margin:0 auto;padding:32px 24px} h1,h2,h3,p{margin:0} h1{font-size:34px;letter-spacing:-.04em} h2{font-size:20px} h3{font-size:16px}
+header,.bar,nav,form{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.bar{justify-content:space-between}
+.muted,small{color:var(--muted)} .mode{color:var(--green);border:1px solid #426851;border-radius:30px;padding:5px 13px}
+nav{margin:24px 0 15px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+nav button[aria-current]{background:#263d36;border-color:#648b77;color:var(--green)}
+.cards,.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:16px 0}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(350px,100%),1fr))}
+.card,section{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}
+.card strong{display:block;font-size:25px} section{margin:14px 0}
+form{align-items:end;margin-top:13px} label{display:flex;flex-direction:column;gap:5px}.check{flex-direction:row;align-items:center;min-height:38px}
+button,select,input:not([type=checkbox]){font:inherit;border:1px solid #536579;background:#212c38;color:inherit;border-radius:7px;padding:7px 12px}
+button{cursor:pointer}button.primary{background:var(--green);color:#101d18;font-weight:650;border-color:transparent}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+#login{max-width:530px} #token{width:min(280px,74vw)}
+.table{overflow:auto;margin:8px 0 0}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);white-space:nowrap}td{overflow-wrap:anywhere}td:first-child{min-width:125px}
+code{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.84em;overflow-wrap:anywhere}
+a{color:var(--green)}summary{cursor:pointer}.warn,#error{color:var(--amber)}#error{margin:12px 0}#error:empty{display:none}
+ul{padding-left:20px}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-width:480px}
+.samples{display:flex;gap:5px;align-items:end;height:130px;margin:15px 0 5px;border-bottom:1px solid var(--line)}
+.samples span{flex:1;min-width:0;background:var(--green);border-radius:3px 3px 0 0}
+@media(max-width:560px){main{padding:20px 12px}nav{gap:6px}nav button{padding:5px 8px}}
+</style>
+</head>
+<body>
+<main>
+<header><div><h1>OSA Proxy</h1><p class="muted">Maven, Gradle, npm и Docker</p></div><span class="mode">Режим наблюдения</span></header>
+<p id="error" role="alert"></p>
+<section id="login" aria-labelledby="login-title"><h2 id="login-title">Вход</h2>
+<form id="login-form"><label>Токен доступа <input id="token" type="password" required autocomplete="current-password"></label>
+<button class="primary">Войти</button></form></section>
+<div id="app" hidden>
+<nav aria-label="Разделы" id="nav"></nav>
+<div class="bar"><h2 id="title"></h2><div><button id="refresh" type="button">Обновить</button> <button id="logout" type="button">Выйти</button></div></div>
+<div id="content" aria-live="polite"></div>
+</div>
+</main>
+<script type="module">
+const byId = id => document.getElementById(id);
+const stateLabels = {queued:'В очереди',running:'В работе',done:'Завершено',error:'Ошибка',stored:'В очереди',processing:'В работе'};
+const tabs = {'Сканы': scans, 'Репозитории': repositories, 'Воркеры': workers, 'Статистика': statistics,
+  'Топ-10': top, 'Здоровье': health, 'Планировщики': schedulers, 'Журнал': journal, 'Без координат': unmappedDownloads, 'Настройки': settings};
+let active = 'Сканы';
+let token = sessionStorage.getItem('osa-token') || '';
+let refreshVersion = 0;
+let healthRole = 'proxy', healthMetric = 'cpu_mcores';
+const reportId = () => location.hash.match(/^#report-(\d{1,18})$/)?.[1];
+
+function el(tag, content, cls) {
+  const node = document.createElement(tag);
+  if (content instanceof Node) node.append(content);
+  else if (content !== undefined && content !== null) node.textContent = content;
+  if (cls) node.className = cls;
+  return node;
+}
+
+function componentLocation(value) {
+  const node = el('div', value.target || '—');
+  if (value.file_path) node.append(el('div', el('code', 'Файл: '+value.file_path)));
+  return node;
+}
+
+function formatDate(value) {
+  if (!value) return '—';
+  const date = new Date(value.replace(' ', 'T'));
+  return Number.isNaN(date.valueOf()) ? value : date.toLocaleString('ru-RU');
+}
+
+function table(headers, rows) {
+  if (!rows.length) return el('p', 'Данных пока нет', 'muted');
+  const wrapper = el('div', undefined, 'table');
+  const grid = el('table');
+  const head = el('tr');
+  head.append(...headers.map(name => el('th', name)));
+  const body = el('tbody');
+  for (const cells of rows) {
+    const row = el('tr');
+    row.append(...cells.map(content => el('td', content ?? '—')));
+    body.append(row);
+  }
+  grid.append(el('thead', head), body);
+  wrapper.append(grid);
+  return wrapper;
+}
+
+function section(title, ...nodes) {
+  const panel = el('section');
+  panel.append(el('h3', title), ...nodes);
+  return panel;
+}
+
+function cards(values) {
+  const group = el('div', undefined, 'cards');
+  for (const [label, value] of values) {
+    const card = el('div', undefined, 'card');
+    card.append(el('strong', value), el('small', label));
+    group.append(card);
+  }
+  return group;
+}
+
+async function api(path, method='GET', data) {
+  const response = await fetch('/api/' + path, {
+    method, headers:{Authorization:'Bearer ' + token, 'Content-Type':'application/json', 'X-OSA-Action':'policy'},
+    body: data === undefined ? undefined : JSON.stringify(data)
+  });
+  if (response.status === 401) {
+    logout();
+    throw new Error('Токен доступа отклонён');
+  }
+  if (!response.ok) throw new Error(await response.text() || 'HTTP ' + response.status);
+  return response.json();
+}
+
+function logout() {
+  token = '';
+  refreshVersion++;
+  sessionStorage.removeItem('osa-token');
+  byId('content').replaceChildren();
+  byId('login').hidden = false;
+  byId('app').hidden = true;
+}
+
+async function load() {
+  const version = ++refreshVersion;
+  byId('error').textContent = '';
+  const report = reportId();
+  byId('title').textContent = report ? 'Отчёт скана №' + report : active;
+  for (const button of byId('nav').children) {
+    if (button.textContent === active) button.setAttribute('aria-current','page');
+    else button.removeAttribute('aria-current');
+  }
+  try {
+    const result = report ? await scanReport(report) : await tabs[active]();
+    if (version === refreshVersion) byId('content').replaceChildren(...result);
+  } catch (error) {
+    if (version === refreshVersion || !token) byId('error').textContent = error.message;
+  }
+}
+
+function downloadError(value) {
+  return value==='composer_binding_missing'?'Нет привязки Composer: анализ не выполнялся':value;
+}
+
+async function unmappedDownloads(cursor=null) {
+  const data=await api('unmapped-downloads'+(cursor?'?before='+encodeURIComponent(cursor):''));
+  const panel=section('Composer: архивы без координат',
+    el('p','Попытки загрузки GitHub dist без доверенной привязки. Анализ не поставлен, отчёт скана не создавался. Выдача Nexus в режиме наблюдения не блокируется.'),
+    el('p','Показаны последние '+data.limit+' попыток'+(data.has_more?' — есть более старые записи.':'.')+' Срок хранения совпадает со сроком событий.','muted'),
+    table(['Дата','Репозиторий','Запрос','ID попытки','Причина'],data.items.map(d=>[
+      formatDate(d.date),d.repository,el('code',d.uri),el('code',d.id),downloadError(d.error)])));
+  const controls=el('div');
+  for(const [title,next] of [...(cursor?[['К последним',null]]:[]),...(data.next_cursor?[['Более старые',data.next_cursor]]:[])]){
+    const button=el('button',title);controls.append(button);
+    button.onclick=async()=>{
+      for(const b of controls.children)b.disabled=true;
+      try{
+        const [replacement]=await unmappedDownloads(next);
+        if(panel.isConnected)panel.replaceWith(replacement);
+      }catch(error){
+        if(panel.isConnected){byId('error').textContent=error.message;for(const b of controls.children)b.disabled=false;}
+      }
+    };
+  }
+  panel.append(controls);
+  return [panel];
+}
+
+function reportLink(id, name='Отчёт') {
+  const link=el('a',name);
+  link.href='#report-'+id;
+  return link;
+}
+
+function reference(finding) {
+  const aliases=Array.isArray(finding.aliases) ? finding.aliases.filter(alias => typeof alias==='string') : [];
+  const label=[finding.id,...aliases].join(' · ');
+  if (typeof finding.url !== 'string' || !/^https:\/\//i.test(finding.url)) return el('span',label);
+  const link=el('a',label);
+  link.href=finding.url;
+  link.target='_blank';
+  link.rel='noopener noreferrer';
+  return link;
+}
+
+async function scanReport(id) {
+  const scan=await api('reports/'+id);
+  const counts=scan.counts;
+  return [section(scan.subject,el('code',scan.version),
+    el('p',stateLabels[scan.state]+' · '+formatDate(scan.updated_at), 'muted'),
+    ...(counts ? [el('p','Находки: '+counts.finding_records+' записей · '+counts.unique_component_advisories+
+      ' уникальных сочетаний компонента и ID · '+counts.distinct_advisory_ids+' разных ID.'),
+      el('p','Инвентарь: '+counts.inventory_records+' записей · '+counts.unique_components+' уникальных компонентов.')] : []),
+    ...(counts && scan.kind==='image' && (counts.findings_without_target || counts.inventory_without_target)
+      ? [el('p','Target отсутствует: '+counts.findings_without_target+' записей находок, '+counts.inventory_without_target+
+          ' записей инвентаря. Для старых результатов места обнаружения могут быть неизвестны.','muted')] : []),
+    ...(scan.error ? [el('pre',scan.error,'warn')] : [])),
+    section('Сработавшие политики · редакция '+scan.revision,policyDetails(scan)),
+    ...(scan.feeds?.length ? [section('Настройки фидов при сканировании',table(['Фид','Настройка'],
+      scan.feeds.map(f => [f.label,f.enabled==null?'Нет данных':f.enabled?'Включён':'Отключён'])))] : []),
+    ...(scan.image_malware_eligibility ? [section('Применимость проверки известного ВПО',
+      el('p','OSV / OpenSSF при сканировании: '+(scan.image_malware_eligibility.enabled==null?'нет данных':scan.image_malware_eligibility.enabled?'включён':'отключён')+'.'),
+      el('p','По сохранённому инвентарю и поддерживаемым типам PURL: '+scan.image_malware_eligibility.eligible_unique_purls+
+        ' разных PURL ('+scan.image_malware_eligibility.eligible_records+' записей) применимы к источнику. Вне поддерживаемых типов: '+
+        scan.image_malware_eligibility.unsupported_records+' записей; без PURL: '+scan.image_malware_eligibility.without_purl_records+'.'),
+      el('p','Это применимость источника, а не число успешных запросов и не доказательство отсутствия ВПО. Уязвимости образа проверяются отдельно через Trivy.','muted'))] : []),
+    ...(scan.policy_history?.length ? [section('История оценки политик',table(
+      ['Дата','Событие','Редакция','Нарушений','Правила'],scan.policy_history.map(p =>
+        [formatDate(p.date),p.event_id,p.revision,p.violations,p.matched_policies.join(', ')])))] : []),
+    section('Находки',scan.state==='done' && !scan.findings.length
+      ? el('p','Находок в сохранённом результате: 0. Покрытие зависит от включённых фидов.')
+      : table(['Описание','Тип','Тяжесть','Компонент','Версия','Исправление','Источник','Место обнаружения (Target)'],
+      scan.findings.map(f => [reference(f),f.type==='malware'?'ВПО':'Уязвимость',f.severity,
+        f.component,f.version,f.fixed,f.source,componentLocation(f)]))),
+    section('Инвентарь',table(['Компонент','Версия','PURL','Место обнаружения (Target)'],
+      scan.inventory.map(p => [p.name,p.version,p.purl ? el('code',p.purl) : '—',componentLocation(p)])))];
+}
+
+function findingDetails(scan) {
+  if (!scan.error && !scan.findings.length)
+    return scan.state === 'done' ? 'Компонентов: ' + scan.packages : '—';
+  const details = el('details');
+  details.append(el('summary', scan.error ? 'Ошибка проверки' : 'Находок: ' + scan.findings_total));
+  if (scan.error) details.append(el('pre', scan.error, 'warn'));
+  if (scan.findings.length) {
+    const list = el('ul');
+    for (const f of scan.findings) {
+      const link = el('span', f.id);
+      if (typeof f.url === 'string' && /^https:\/\//i.test(f.url)) {
+        const anchor = el('a', f.id);
+        anchor.href = f.url;
+        anchor.rel = 'noreferrer';
+        link.replaceChildren(anchor);
+      }
+      const item = el('li', link);
+      item.append(document.createTextNode(' · ' + (f.type === 'malware' ? 'ВПО' : f.severity) +
+        ' · ' + f.component + ' · ' + f.source));
+      list.append(item);
+    }
+    details.append(list);
+  }
+  return details;
+}
+
+async function scans() {
+  const [data, events] = await Promise.all([api('dashboard'),api('events')]);
+  return [cards(Object.entries(data.totals).map(([key,value]) => [stateLabels[key],value])),
+    section('Результаты', table(['Артефакт','Версия / digest','Состояние','Нарушения','Находки','Отчёт'],
+      data.scans.map(s => [s.subject,el('code',s.version),stateLabels[s.state],policyDetails(s),findingDetails(s),reportLink(s.id)]))),
+    section('События загрузки', table(['Дата','Репозиторий','Артефакт','Путь / тег','История','Результат'],
+      events.map(e => [formatDate(e.date),e.repository,reportLink(e.scan_id,e.image || e.subject + '@' + e.version),
+        el('code',e.reference),(e.history || [e.phase]).join(' → '),
+        e.success == null ? '—' : e.success ? (e.reused ? 'Из сохранённого скана' : 'Готов') : e.error || 'Ошибка'])))];
+}
+
+async function repositories() {
+  const data = await api('repositories');
+  const group = Object.groupBy(data.routes, r => r.type + ' / ' + r.subtype);
+  return [el('p','Точный срез событий: '+formatDate(data.counts_as_of)+'; кэш '+data.cache_ttl_seconds+' с. Для обновления нажмите «Обновить».','muted'),...Object.entries(group).map(([name,routes]) => section(name,
+    table(['Репозиторий','Маршрут','Источник (узел)','Основание','События','Последнее'],routes.map(r => [r.name,(r.paths || [r.path]).filter(Boolean).join(' · ') || '—',r.upstream,(r.origins || []).map(o => ({proxy:'Маршрут OSA',configured:'Описание входа',observed:'События'}[o] || o)).join(' · '),r.downloads,formatDate(r.last)])))),
+    section('Docker Hub / OCI · репозитории образов',table(['Репозиторий','События','Последнее'],
+      data.images.map(r => [r.subject,r.downloads,formatDate(r.last)])))];
+}
+
+function submit(form, action) {
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const button = event.submitter;
+    button.disabled = true;
+    try { await action(); await load(); }
+    catch (error) { byId('error').textContent = error.message; }
+    finally { button.disabled = false; }
+  });
+}
+
+async function workers() {
+  const data = await api('workers');
+  const capacity = data.instances.filter(w => w.online).reduce((sum,w) => sum+w.slots,0);
+  const count = el('input');
+  count.type='number'; count.min='0'; count.max='8'; count.required=true;
+  count.value = data.desired ?? '';
+  const label = el('label','Воркеры образов'); label.append(count);
+  const form = el('form'); form.append(label,el('button','Применить','primary'));
+  form.hidden=data.autoscale.enabled;
+  if (data.scale_error) form.append(el('small','API Kubernetes недоступен','warn'));
+  submit(form, () => api('workers','PUT',{count:Number(count.value)}));
+  const [automatic,autoLabel] = checkbox('Автомасштабирование',data.autoscale.enabled);
+  const maximum=el('input');
+  maximum.type='number'; maximum.min='1'; maximum.max='8'; maximum.required=true; maximum.value=data.autoscale.max;
+  const autoForm=el('form');
+  autoForm.append(autoLabel,labeled('Максимум OCI-воркеров',maximum),el('button','Сохранить','primary'));
+  submit(autoForm,() => api('workers/autoscale','PUT',{enabled:automatic.checked,max:Number(maximum.value)}));
+  return [cards([
+    ['Цель для образов',data.desired ?? '—'],['Доступно для образов',capacity],
+    ['Занято сканированием',data.active.filter(w => w.kind === 'image').length],['В очереди',data.queue.stored || 0]
+  ]),section('Масштабирование',autoForm,form),
+    section('История масштаба',table(['Дата','Было','Стало','В очереди OCI','В работе OCI'],
+      data.scaling_history.map(s => [formatDate(s.date),s.previous,s.target,s.waiting,s.active]))),
+    section('Активные задания',table(['Воркер','Компонент','Версия / digest','Попытка'],
+      data.active.map(a => [a.worker,a.subject,el('code',a.version),a.attempts]))),
+    section('Экземпляры',table(['Экземпляр','Роль','Статус','Слоты OCI','Последний сигнал'],
+      data.instances.filter(w => w.role !== 'proxy').map(w => [w.worker,w.role,w.online ? 'В сети' : 'Нет сигнала',w.slots,formatDate(w.seen_at)])))];
+}
+
+const feedRows = feeds => feeds.map(f => [f.label,f.enabled?'Подключён':'Отключён',f.success==null?'—':f.success?'Успешно':'Ошибка',f.checks || 0,formatDate(f.checked_at)]);
+
+async function statistics() {
+  const [data,feeds,policies] = await Promise.all([api('statistics'),api('feeds'),api('policy/statistics')]);
+  const group = Object.groupBy(data, row => row.category);
+  const titles = {scans:'Сканы',events:'Очередь',findings:'Уязвимости и ВПО · исходные записи',
+    findings_unique:'Уникальные сочетания компонента и ID',advisory_ids:'Различные ID находок',
+    components:'Компоненты',images:'Образы по источникам'};
+  const panes = Object.entries(titles).map(([key,title]) => section(title,
+    table(['Категория','Количество'],(group[key] || []).map(r => [r.name,r.count]))));
+  const grid = el('div',undefined,'grid'); grid.append(...panes);
+  const activity = policies.rules.map(rule => {
+    const list=el('ul');
+    for (const item of rule.reports) {
+      const row=el('li',reportLink(item.id,item.subject+' @ '+item.version));
+      for (const hit of item.evidence) row.append(' · ',reference(hit));
+      list.append(row);
+    }
+    const details=el('details');
+    details.append(el('summary','Отчётов '+rule.reports.length),list);
+    return [rule.name,rule.enabled?'Включена':'Выключена',rule.count,rule.reports.length?details:'—'];
+  });
+  return [grid,el('p','Уникальные сочетания учитывают ID, тип, компонент, версию и источник среди сохранённых результатов. Группы тяжести считаются отдельно; ID-алиасы не объединяются.','muted'),section('Срабатывания политик · редакция '+policies.revision,
+    el('p','По последним '+policies.sample+' завершённым отчётам','muted'),
+    table(['Политика','Статус','Отчётов со срабатыванием','Отчёты и описания'],activity)),
+    section('Фиды',table(['Фид','Настройка','Последняя проверка','Проверок','Дата'],feedRows(feeds)))];
+}
+
+async function top() {
+  const data = await api('top');
+  const group = Object.groupBy(data.rankings, r => r.category);
+  const titles = {feeds:'Фиды',components:'Уязвимые компоненты',malware:'ВПО',vulnerabilities:'Уязвимости'};
+  const grid = el('div',undefined,'grid');
+  grid.append(...Object.entries(titles).map(([key,title]) => section(title,
+    table(['Позиция','Совпадений (записей)'],(group[key] || []).map(r => [r.url ? reference({id:r.name,url:r.url}) : r.name,r.count])))));
+  return [grid,section('Последние сканы',table(['Артефакт','Версия / digest','Состояние','Дата'],
+    data.latest.map(r => [reportLink(r.id,r.subject),el('code',r.version),stateLabels[r.state],formatDate(r.date)])))];
+}
+
+async function health() {
+  const data = await api('health');
+  const rows = data.instances.map(w => [w.worker,w.role,w.online?'В сети':'Нет сигнала',
+    w.cpu_mcores==null?'—':w.cpu_mcores + ' mCPU',
+    w.memory_bytes==null?'—':Math.round(w.memory_bytes/1048576) + ' MiB',formatDate(w.seen_at)]);
+  rows.push(['PostgreSQL','База данных',data.database?'Доступна':'Недоступна','—','—','—']);
+  const local = section('Состояние и ресурсы',table(['Компонент','Роль','Статус','CPU','RAM','Дата'],rows));
+  const proxyRows = data.instances.filter(w => w.role==='proxy').map(w => {
+    const status=w.status || {};
+    return [w.worker,w.online?'В сети':'Последний замер',status.buffered ?? '—',status.capacity ?? '—',
+      status.dropped ?? '—',status.write_failed ?? '—'];
+  });
+  const buffer = section('Буфер событий прокси',table(
+    ['Прокси','Статус','В буфере','Ёмкость','Переполнение','Запись не подтверждена'],proxyRows),
+    el('p','Счётчики ошибок накоплены с запуска процесса.','muted'));
+  const history=data.history || [];
+  const roles=Object.fromEntries([...new Set(history.map(p => p.role))].map(role => [role,role]));
+  const role=selectOptions(roles,roles[healthRole]?healthRole:Object.keys(roles)[0]);
+  const measure=selectOptions({cpu_mcores:'CPU · mCPU',memory_bytes:'RAM · MiB'},healthMetric);
+  const plot=el('div');
+  function draw() {
+    healthRole=role.value; healthMetric=measure.value;
+    const values=history.filter(p => p.role===role.value && p[measure.value]!=null);
+    const points=values.map(p => [formatDate(p.date), measure.value==='cpu_mcores'?p.cpu_mcores:Math.round(p.memory_bytes/1048576)]);
+    const max=Math.max(1,...points.map(p => p[1]));
+    const bars=el('div',null,'samples'); bars.setAttribute('aria-hidden','true');
+    for (const [time,value] of points) {
+      const bar=el('span');
+      bar.title=time+' · '+value;
+      bar.style.height=Math.max(1,value/max*100)+'%';
+      bars.append(bar);
+    }
+    const valuesTable=el('details');
+    valuesTable.append(el('summary','Замеры'),table(['Дата',measure.selectedOptions[0].textContent],points));
+    plot.replaceChildren(...(points.length?[bars,el('p','Пик за минуту · '+max,'muted'),valuesTable]:
+      [el('p','Ожидание первого замера','muted')]));
+  }
+  role.onchange=measure.onchange=draw; draw();
+  const timeline=section('CPU и RAM за последнюю минуту',labeled('Компонент',role),labeled('Метрика',measure),plot);
+  if (!data.cluster) return [timeline,local,buffer];
+  const clusterRows = (data.metrics || []).flatMap(p => p.containers.map(c =>
+    [p.name,c.name,c.usage.cpu,c.usage.memory,formatDate(p.timestamp)]));
+  return [timeline,local,buffer,section('Kubernetes Metrics API',data.metrics===null ?
+    el('p','Метрики кластера недоступны', 'warn') :
+    table(['Pod','Контейнер','CPU','RAM','Дата'],clusterRows))];
+}
+
+async function journal() {
+  const [logs,audit]=await Promise.all([api('logs'),api('audit')]);
+  const changes = value => {
+    const details=el('details');
+    details.append(el('summary','Изменение'),el('pre',JSON.stringify({before:value.previous,after:value.current},null,2)));
+    return details;
+  };
+  return [section('Логи OSA · последние 200 записей',table(
+    ['Дата','Модуль','Инстанс','Уровень','Сообщение'],
+    logs.map(row => [formatDate(row.date),row.role,row.instance,row.level,el('pre',row.message)]))),
+    section('Аудит · последние 200 изменений',table(
+      ['Дата','Таблица','Операция','Данные'],
+      audit.map(row => [formatDate(row.date),row.entity,row.operation,changes(row)])))];
+}
+
+async function schedulers() {
+  const [rows,cache]=await Promise.all([api('schedulers'),api('feeds/cache')]);
+  const names={'trivy-db':'Trivy · база уязвимостей','trivy-java-db':'Trivy · Java DB',
+    'osv-composer':'OSV / OpenSSF · кэш Composer','osv-cargo':'OSV / OpenSSF · кэш Cargo','osv-nuget':'OSV / OpenSSF · кэш NuGet','osv-gem':'OSV / OpenSSF · кэш RubyGems','osv-go':'OSV / OpenSSF · кэш Go modules','osv-pypi':'OSV / OpenSSF · кэш PyPI','osv-maven':'OSV / OpenSSF · кэш Maven','osv-npm':'OSV / OpenSSF · кэш npm',
+    'osv-image-purls':'OSV / OpenSSF · PURL компонентов образов'};
+  const states={running:'Выполняется',idle:'Обновление пока не нужно',success:'Обновлено',error:'Ошибка'};
+  return [section('Фоновые обновления',table(
+    ['Задача','Состояние','Старт','Завершение','Последнее обновление','Следующая проверка','Подробности'],
+    rows.map(s => [names[s.name] || s.name,states[s.state] || s.state,formatDate(s.started_at),
+      formatDate(s.finished_at),formatDate(s.last_success_at),formatDate(s.next_at),s.detail]))),
+    section('Кэш OSV в PostgreSQL',
+      el('p','Просроченные ответы сохраняются для диагностики. При анализе используются только свежие ответы; обновление зависит от включённых фидов.','muted'),
+      table(['Тип','Всего','Свежих','Просрочено','Пауза повторов','Активных к обновлению','Самый старый срок','Ближайший повтор'],
+        cache.map(c=>[c.ecosystem,c.total,c.fresh,c.expired,c.backoff,c.eligible,
+          formatDate(c.oldest_expired_at),formatDate(c.retry_at)])))];
+}
+
+function checkbox(text, checked) {
+  const input = el('input'); input.type='checkbox'; input.checked=checked;
+  const label=el('label',input,'check'); label.append(document.createTextNode(text));
+  return [input,label];
+}
+
+function policyDetails(scan) {
+  if (scan.state !== 'done') return '—';
+  if (!scan.matched_policies.length) return '0';
+  const details=el('details'), list=el('ul');
+  list.append(...scan.matched_policies.map(name => el('li',name)));
+  details.append(el('summary',scan.violations),list);
+  return details;
+}
+
+const severities={LOW:'Низкий',MEDIUM:'Средний',HIGH:'Высокий',CRITICAL:'Критический'};
+const policyTypes={severity:'Уязвимость',malware:'Известное ВПО',software:'Наличие ПО'};
+
+function selectOptions(options,value) {
+  const select=el('select');
+  for (const [key,label] of Object.entries(options)) {
+    const option=el('option',label); option.value=key; select.append(option);
+  }
+  select.value=value;
+  return select;
+}
+
+function labeled(text,input) {
+  const label=el('label',text);
+  label.append(input);
+  return label;
+}
+
+function policyForm(rule,save) {
+  const form=el('form');
+  const name=el('input');
+  name.required=true; name.maxLength=100; name.value=rule.name || '';
+  const kind=selectOptions(policyTypes,rule.kind || 'severity');
+  const severity=selectOptions(severities,rule.severity || 'HIGH');
+  const pkg=el('input');
+  pkg.maxLength=300; pkg.value=rule.package || ''; pkg.placeholder='Например, openssl';
+  const version=el('input');
+  version.maxLength=100; version.value=rule.version || '';
+  const threshold=labeled('Минимальная тяжесть',severity);
+  const packageLabel=labeled('Точное имя или PURL',pkg), versionLabel=labeled('Точная версия',version);
+  const [enabled,enabledLabel]=checkbox('Включена',rule.enabled ?? true);
+  function setFields() {
+    threshold.hidden=kind.value !== 'severity';
+    packageLabel.hidden=versionLabel.hidden=kind.value !== 'software';
+    pkg.required=kind.value === 'software';
+  }
+  kind.addEventListener('change',setFields);
+  setFields();
+  form.append(labeled('Название',name),labeled('Условие',kind),threshold,packageLabel,versionLabel,
+    enabledLabel,el('button',rule.name?'Сохранить политику':'Добавить политику','primary'));
+  submit(form,() => {
+    const data={name:name.value.trim(),kind:kind.value,enabled:enabled.checked};
+    if (kind.value==='severity') data.severity=severity.value;
+    if (kind.value==='software') { data.package=pkg.value.trim(); data.version=version.value.trim(); }
+    return save(data);
+  });
+  return form;
+}
+
+async function settings() {
+  const [data,feeds,retention,imageResults]=await Promise.all([api('policy'),api('feeds'),api('retention'),api('image-results')]);
+  const save=rules => api('policy','PUT',{revision:data.revision,rules});
+  const items=data.rules.map((rule,index) => {
+    const details=el('details');
+    const condition=rule.kind==='severity' ? ' · от ' + severities[rule.severity] :
+      rule.kind==='software' ? ' · ' + rule.package + (rule.version ? '@'+rule.version : '') : '';
+    details.append(el('summary',rule.name + ' · ' + policyTypes[rule.kind] + condition +
+      (rule.enabled?'':' · выключена')));
+    details.append(policyForm(rule,updated => save(data.rules.map((item,i) => i===index?updated:item))));
+    const remove=el('form');
+    remove.append(el('button','Удалить политику'));
+    submit(remove,() => save(data.rules.filter((_,i) => i!==index)));
+    details.append(remove);
+    return details;
+  });
+  const feedForm=el('form');
+  const inputs=feeds.map(f => { const [input,label]=checkbox(f.label,f.enabled); feedForm.append(label); return [f.id,input]; });
+  feedForm.append(el('button','Сохранить фиды','primary'));
+  submit(feedForm,() => api('feeds','PUT',Object.fromEntries(inputs.map(([key,input]) => [key,input.checked]))));
+  const retentionForm=el('form');
+  const [enabled,enabledLabel]=checkbox('Автоматическая очистка',retention.enabled);
+  retentionForm.append(enabledLabel);
+  const retentionInputs={};
+  for (const [key,title] of Object.entries({image_days:'Результаты образов по digest, дней',event_days:'События и история решений, дней',log_days:'Логи OSA и журнал тегов Nginx, дней',audit_days:'Аудит изменений, дней'})) {
+    const input=el('input'); input.type='number'; input.min='1'; input.max='3650'; input.required=true; input.value=retention[key];
+    retentionInputs[key]=input; retentionForm.append(labeled(title,input));
+  }
+  retentionForm.append(el('button','Сохранить сроки','primary'));
+  submit(retentionForm,() => api('retention','PUT',{enabled:enabled.checked,...Object.fromEntries(Object.entries(retentionInputs).map(([key,input]) => [key,Number(input.value)]))}));
+  const clean=el('form'); clean.append(el('button','Очистить просроченные записи'));
+  submit(clean,() => api('retention/cleanup','POST',{}));
+  const retained=section('Хранение и очистка',el('p','Результатов по digest: '+retention.images+'; просрочено: '+retention.expired),
+    el('p','Существующий результат используется без нового Trivy. По истечении срока образ будет проверен заново. Очистка работает порциями каждые пять минут. История и аудит имеют отдельные сроки хранения.','muted'),retentionForm,clean);
+  const cached=el('details'); cached.append(el('summary','Сохранённые результаты по digest · последние 100'),table(['Digest','Сканер','Сканирован','Истекает','Компонентов','Находок','Отчёт'],imageResults.map(r=>[el('code',r.digest),r.scanner,formatDate(r.scanned_at),formatDate(r.expires_at),r.packages,r.findings,r.scan_id?reportLink(r.scan_id):'—'])));
+  retained.append(cached);
+  const intakeDetails=el('details');
+  intakeDetails.append(el('summary','Статистика и последние загрузки'));
+  const intakeBody=el('div');intakeDetails.append(intakeBody);
+  let intakeLoading=false;
+  const loadIntake=async () => {
+    if(intakeLoading || !intakeDetails.open || !intakeDetails.isConnected)return;
+    const version=refreshVersion;
+    intakeLoading=true;
+    intakeBody.replaceChildren(el('p','Загрузка статистики…','muted'));
+    try {
+      const downloads=await api('downloads');
+      if(version!==refreshVersion || !intakeDetails.isConnected)return;
+      intakeBody.replaceChildren(cards([['Попытки загрузки',downloads.total],['Координаты определены',downloads.resolved],['Ошибки разрешения',downloads.errors]]),
+        el('p','Счётчики: точный срез на '+formatDate(downloads.counts_as_of)+'; обновление не чаще '+downloads.counts_max_age_seconds+' с. Последние события запрашиваются отдельно.','muted'),
+        table(['Дата','Тип','Компонент','Версия / digest','Состояние','Отчёт'],downloads.recent.map(d => [formatDate(d.date),d.kind,d.subject || d.uri,el('code',d.response_digest || d.version || '—'),downloadError(d.error) || (d.resolved?'Зарегистрирован':'Ожидание ответа Nexus'),d.scan_id ? reportLink(d.scan_id) : '—'])));
+    } catch(error) {
+      if(version!==refreshVersion || !intakeDetails.isConnected)return;
+      const message=el('p','Статистика временно недоступна: '+error.message,'warn');message.setAttribute('role','alert');
+      const retry=el('button','Повторить загрузку');retry.type='button';retry.onclick=loadIntake;
+      intakeBody.replaceChildren(message,retry);
+    } finally { intakeLoading=false; }
+  };
+  intakeDetails.addEventListener('toggle',() => { if(intakeDetails.open)loadIntake(); });
+  const intake=section('Регистрация перед Nexus',intakeDetails);
+  return [
+    section('Политики · редакция ' + data.revision,...(items.length ? items : [el('p','Политик пока нет','muted')])),
+    section('Новая политика',policyForm({},rule => save([...data.rules,rule]))),
+    section('Источники для новых сканов',feedForm),retained,intake];
+}
+
+async function enter() {
+  try {
+    await api('feeds');
+    sessionStorage.setItem('osa-token',token);
+    byId('token').value='';
+    byId('login').hidden=true;
+    byId('app').hidden=false;
+    await load();
+  } catch (error) { byId('error').textContent=error.message; }
+}
+
+for (const name of Object.keys(tabs)) {
+  const button=el('button',name);
+  button.onclick=() => {
+    active=name;
+    if (reportId()) history.replaceState(null,'',location.pathname+location.search);
+    byId('content').replaceChildren();
+    load();
+  };
+  byId('nav').append(button);
+}
+byId('refresh').onclick=load;
+byId('logout').onclick=() => { logout(); byId('error').textContent=''; };
+byId('login-form').onsubmit=event => { event.preventDefault(); token=byId('token').value.trim(); enter(); };
+if (token) enter();
+window.addEventListener('hashchange',() => { if (token && !byId('app').hidden) load(); });
+setInterval(() => {
+  if (['Здоровье','Планировщики'].includes(active) && !reportId() && token && !document.hidden &&
+      !byId('content').contains(document.activeElement)) load();
+},5000);
+</script>
+</body>
+</html>

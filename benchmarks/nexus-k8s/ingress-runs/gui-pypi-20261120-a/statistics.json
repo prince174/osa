@@ -1,0 +1,115 @@
+{
+  "pass": true,
+  "rows": [
+    {
+      "category": "events",
+      "name": "done",
+      "count": 1964816
+    },
+    {
+      "category": "scans",
+      "name": "maven / done",
+      "count": 182
+    },
+    {
+      "category": "scans",
+      "name": "pypi / done",
+      "count": 1
+    },
+    {
+      "category": "scans",
+      "name": "npm / done",
+      "count": 6
+    },
+    {
+      "category": "scans",
+      "name": "image / done",
+      "count": 24
+    },
+    {
+      "category": "images",
+      "name": "docker.io",
+      "count": 24
+    },
+    {
+      "category": "components",
+      "name": "alpine",
+      "count": 103
+    },
+    {
+      "category": "components",
+      "name": "gemspec",
+      "count": 86
+    },
+    {
+      "category": "components",
+      "name": "gobinary",
+      "count": 2
+    },
+    {
+      "category": "components",
+      "name": "maven",
+      "count": 182
+    },
+    {
+      "category": "components",
+      "name": "npm",
+      "count": 6
+    },
+    {
+      "category": "components",
+      "name": "pypi",
+      "count": 1
+    },
+    {
+      "category": "components",
+      "name": "python-pkg",
+      "count": 19
+    },
+    {
+      "category": "findings",
+      "name": "vulnerability / CRITICAL",
+      "count": 25
+    },
+    {
+      "category": "findings",
+      "name": "vulnerability / LOW",
+      "count": 451
+    },
+    {
+      "category": "findings",
+      "name": "vulnerability / MEDIUM",
+      "count": 897
+    },
+    {
+      "category": "findings",
+      "name": "vulnerability / HIGH",
+      "count": 792
+    },
+    {
+      "category": "findings_unique",
+      "name": "vulnerability / CRITICAL",
+      "count": 11
+    },
+    {
+      "category": "findings_unique",
+      "name": "vulnerability / HIGH",
+      "count": 138
+    },
+    {
+      "category": "findings_unique",
+      "name": "vulnerability / LOW",
+      "count": 160
+    },
+    {
+      "category": "findings_unique",
+      "name": "vulnerability / MEDIUM",
+      "count": 192
+    },
+    {
+      "category": "advisory_ids",
+      "name": "vulnerability",
+      "count": 160
+    }
+  ]
+}

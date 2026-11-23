@@ -1,0 +1,41 @@
+{
+  "pass": true,
+  "index_receipt": null,
+  "unknown": null,
+  "kind": "composer",
+  "subject": "psr/log",
+  "version": "1.1.4",
+  "repository": "osa-cross-composer",
+  "repository_created": false,
+  "scan_id": 3555,
+  "findings": 0,
+  "inventory_count": 1,
+  "ecosystem_packages": [
+    {
+      "name": "psr/log",
+      "purl": "pkg:composer/psr/log@1.1.4",
+      "type": "composer",
+      "version": "1.1.4"
+    }
+  ],
+  "purl_type": "composer",
+  "registrations": 2,
+  "receipts": [
+    {
+      "id": "949c3f86-6ae6-bd3d-27ab-e25115660467",
+      "bytes": 10957,
+      "sha256": "965685486b2439218c456e8ad399957891e508ec836f6cf56bbfee0606ae6069"
+    },
+    {
+      "id": "f252b1c9-330a-e5e0-ed25-df42b60e6799",
+      "bytes": 10957,
+      "sha256": "965685486b2439218c456e8ad399957891e508ec836f6cf56bbfee0606ae6069"
+    }
+  ],
+  "osv_cache": {
+    "fresh": true,
+    "advisories": 0
+  },
+  "standard_composer_client": false,
+  "protocol": "Approved Packagist metadata to GitHub codeload commit path; Nexus raw proxy; no PHP library code executed"
+}
