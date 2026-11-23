@@ -18,6 +18,8 @@ server {
         proxy_read_timeout 120s;
         proxy_next_upstream off;
         proxy_buffering off;
+        # Stream uploads instead of spooling artifact bodies on ingress disk.
+        proxy_request_buffering off;
         add_header X-OSA-Observation-Mode availability-first always;
         add_header X-OSA-Request-ID $request_id always;
     }
@@ -35,6 +37,8 @@ server {
         proxy_connect_timeout 5s;
         proxy_read_timeout 120s;
         proxy_buffering off;
+        # Stream uploads instead of spooling artifact bodies on ingress disk.
+        proxy_request_buffering off;
         add_header X-OSA-Observation-Mode availability-first always;
         add_header X-OSA-Request-ID $request_id always;
     }

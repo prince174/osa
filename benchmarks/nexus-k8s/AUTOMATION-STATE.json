@@ -5,7 +5,7 @@
   "pending": null,
   "deployment_changed": false,
   "evidence": "ingress-runs/jvm-restart-regression-20261123-a/REPORT-RU.md",
-  "last_improvement": "Availability alternative removes implicit Nginx1MiB upload limit (delegates to Nexus/outer ingress); both entrances pass2MiB POST exact bytes and all existing fault regression. Not deployed; actual Nexus/P0.4 remains open. CIc88b408 passed.",
+  "last_improvement": "Availability alternative streams upload bodies: proxy_request_buffering off. Both entrances receive headers after64KiB of2MiB upload, before remaining bytes; complete201 exact body. Full fixture regression passed. Not deployed; chunked/real Nexus/P0.4 still open. CIeaf20ab passed.",
   "next_priority": "Prioritize docs/NEXUS-SLA-CHECKLIST.md P0: actual test Nexus warm/cold OSA outage/network/PG/feed fault matrix, availability-first async observation and independent remote upstream path. Preserve corporate Nexus. Commit/push only after relevant gates pass; user authorized repo prince174/osa.",
   "known_issues": [
     {
