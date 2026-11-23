@@ -11,7 +11,19 @@ async def server():
   if request.path.endswith('/forbidden'):return web.Response(status=403)
   if request.path.endswith('/query'):return web.Response(body=request.query_string.encode())
   if request.path.endswith('/authorization'):return web.Response(body=request.headers.get('Authorization','').encode())
-  if request.method=='POST':calls['post']+=1;return web.Response(status=201,body=await request.read())
+  if request.method=='POST':
+   calls['post']+=1
+   body=await request.read()
+   if request.path.endswith('/upload-reset'):
+    request.transport.abort()
+    return web.Response(status=503)
+   return web.Response(status=201,body=body)
+  if request.path.endswith('/truncated'):
+   response=web.StreamResponse(headers={'Content-Length':'100'})
+   await response.prepare(request)
+   await response.write(b'partial')
+   request.transport.abort()
+   return response
   if request.headers.get('Range')=='bytes=0-6':return web.Response(status=206,body=b'fixture',headers={'Content-Range':'bytes 0-6/16'})
   return web.Response(body=b'fixture-artifact')
  async def osa(request):
@@ -52,8 +64,15 @@ def client():
   status,body,headers=request('/range',headers={'Range':'bytes=0-6'});assert status==206 and body==b'fixture' and headers['Content-Range']=='bytes 0-6/16'
   status,body,headers=request('/artifact',method='HEAD');assert status==200 and not body and headers['Content-Length']=='16'
   assert request('/upload',method='POST',data=b'upload-once')[:2]==(201,b'upload-once')
-  after=json.loads(request('/__stats')[1]);assert after['osa']==before and after['post']==1
-  extra={'actual_availability_template':True,'auth_401_403_preserved':True,'query_authorization_range_head_preserved':True,'post_forwarded_once':True,'additional_osa_calls':0}
+  # Lost upload response must not cause a second upstream execution.
+  assert request('/upload-reset',method='POST',data=b'upload-never-replay')[0]==502
+  import http.client
+  truncated_rejected=False
+  try:request('/truncated')
+  except http.client.IncompleteRead:truncated_rejected=True
+  assert truncated_rejected,'Partial artifact was accepted as complete'
+  after=json.loads(request('/__stats')[1]);assert after['osa']==before and after['post']==2
+  extra={'actual_availability_template':True,'auth_401_403_preserved':True,'query_authorization_range_head_preserved':True,'post_forwarded_once':True,'additional_osa_calls':0,'failed_post_not_replayed':True,'truncated_artifact_rejected':True}
  print(json.dumps({'pass':True,'results':results,**extra,'scope':'Synthetic Nexus fixture + actual Nginx; real Nexus/cold-cache/token flow not covered'}))
 def host():
  available='--availability-template' in sys.argv

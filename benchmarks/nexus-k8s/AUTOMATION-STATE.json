@@ -5,7 +5,7 @@
   "pending": null,
   "deployment_changed": false,
   "evidence": "ingress-runs/jvm-restart-regression-20261123-a/REPORT-RU.md",
-  "last_improvement": "Added and executed OSA registration TCP reset fault: strict500/direct200 SHA match. Actual availability template auth/range/query/HEAD/POST still passes; unique run directories preserve evidence. Synthetic Nexus only; P0.4 upstream independence unresolved. CI42bad6f passed.",
+  "last_improvement": "Executed failed POST response reset (502, one upstream execution) and truncated body rejection (IncompleteRead); prior availability fixture regression passes. Real Nexus/client matrix and P0.4 remain open. CI1f319ef passed.",
   "next_priority": "Prioritize docs/NEXUS-SLA-CHECKLIST.md P0: actual test Nexus warm/cold OSA outage/network/PG/feed fault matrix, availability-first async observation and independent remote upstream path. Preserve corporate Nexus. Commit/push only after relevant gates pass; user authorized repo prince174/osa.",
   "known_issues": [
     {
