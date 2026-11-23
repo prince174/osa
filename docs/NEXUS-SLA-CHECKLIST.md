@@ -33,7 +33,7 @@
 ## Сопутствующие задачи и фиксация
 
 - [x] Общая автоматическая регрессия текущего Docker build: 21 изолированная PG-проверка прошла после исправления fixture admin token в runner; 4 parser/process проверки и static checks прошли. Это не SLA fault-тесты.
-- [ ] Добавить SLA-набор в tests и CI с отдельным безопасным fault stand.
+- [x] Добавить SLA-набор в tests и CI с отдельным безопасным fault stand.
 - [ ] Оформить логические commits и push только после прохождения относящихся к изменениям проверок. Сейчас push не выполнен: выявлен P0 availability risk.
 - [ ] Настроить аварийный runbook bypass/rollback, метрики bypass/missed audit, alert и периодическую drill-проверку.
 
@@ -56,3 +56,7 @@ P0.5/P0.6 частично выполнены на fixture. P0.4 остаётс�
 Commit/push не выполнен: условие «всё ок» пока не достигнуто по SLA. Рабочая конфигурация не подменялась. Следующие шаги — реальный test Nexus warm/cold fault matrix, PG/network/feed faults, согласованные SLO/error budget, затем отдельный проверенный commit набора availability changes.
 
 23.11.2026 — по явному указанию пользователя текущая версия с открытыми рисками зафиксирована и отправлена: 34c111f (initial import). Это отменяет предыдущую отметку «push не выполнен», но не означает прохождение SLA-gates. Добавляется отдельный CI gate для availability-first fixture, static и parser/process checks.
+
+23.11.2026 — CI для 30dc7d9 завершился success (run 45150011510): static, четыре parser/process проверки, 21 PG integration check и availability-template Nginx fixture. Текущая версия опубликована; это не production SLA approval.
+
+23.11.2026 — read-only аудит remote upstream реального локального Nexus: REST вернул 403 для Maven/npm/Docker. Топология не подтверждена, P0.4 остаётся открытым. tests/nexus_topology_audit.py сохраняет только обезличенный результат и возвращает exit 2 при неполной проверке; пароль не сохраняется. Корпоративные ресурсы и конфигурация стенда не менялись.
