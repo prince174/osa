@@ -12,28 +12,26 @@ node=json.loads(subprocess.check_output(osa+['get','node','osa-cross-control-pla
 osa_ip=next(a['address'] for a in node['status']['addresses'] if a['type']=='InternalIP')
 pod=subprocess.check_output(nexus+['get','pods','-l','app=benchmark-nexus','-o','jsonpath={.items[0].metadata.name}'],text=True)
 secret=subprocess.run(nexus+['exec',pod,'--','cat','/nexus-data/admin.password'],capture_output=True,text=True,check=True).stdout.strip()
-proxy=subprocess.check_output(osa+['get','pods','-l','app=osa-proxy','-o','jsonpath={.items[0].metadata.name}'],text=True)
-script='''import asyncio,aiohttp,json,urllib.parse
-CONFIG=PAYLOAD
-async def main():
- rows=[]
- async with aiohttp.ClientSession(auth=aiohttp.BasicAuth('admin',CONFIG['password']),timeout=aiohttp.ClientTimeout(total=30)) as client:
-  for kind,name in [('maven','osa-cross-maven'),('npm','osa-cross-npm'),('docker','osa-cross-docker')]:
-   async with client.get('http://'+CONFIG['ip']+':31550/service/rest/v1/repositories/'+kind+'/proxy/'+name) as r:
-    if r.status!=200:
-     rows.append({'repository':name,'kind':kind,'http_status':r.status});continue
-    data=await r.json()
-   url=urllib.parse.urlsplit(data['proxy']['remoteUrl'])
-   rows.append({'repository':name,'kind':kind,'upstream_points_to_osa':url.hostname==CONFIG['osa_ip'],'remote_scheme':url.scheme,'remote_path':url.path})
- print(json.dumps({'read_only':True,'repositories':rows,'scope':'Local kind test clusters only; topology, not fault injection'}))
-asyncio.run(main())
-'''
-script=script.replace('PAYLOAD',repr({'password':secret,'ip':ip,'osa_ip':osa_ip}))
-result=subprocess.run(osa+['exec','-i',proxy,'--','python','-'],input=script,text=True,capture_output=True,timeout=120)
-if result.returncode:raise RuntimeError('Topology read failed; secret-bearing output suppressed')
-proof=json.loads(result.stdout)
-proof['complete']=all('http_status' not in row for row in proof['repositories'])
-out=root/'test-results/nexus-sla-topology';out.mkdir(parents=True,exist_ok=True)
+# Query the owning Nexus process, bypassing the public artifact-only ingress.
+# curl configuration is passed over stdin: credentials never appear in argv.
+import base64, urllib.parse, datetime
+header='Authorization: Basic '+base64.b64encode(('admin:'+secret).encode()).decode()
+rows=[]
+for kind,name in [('maven','osa-cross-maven'),('npm','osa-cross-npm'),('docker','osa-cross-docker')]:
+    endpoint='http://127.0.0.1:8081/service/rest/v1/repositories/'+kind+'/proxy/'+name
+    config='silent\nshow-error\nmax-time = 30\nheader = '+json.dumps(header)+'\nurl = '+json.dumps(endpoint)+'\nwrite-out = "\\n%{http_code}"\n'
+    response=subprocess.run(nexus+['exec','-i',pod,'--','curl','--config','-'],input=config,text=True,capture_output=True,timeout=45)
+    if response.returncode:raise RuntimeError('Local Nexus read failed; credential-bearing output suppressed')
+    body,status=response.stdout.rsplit('\n',1)
+    if status!='200':
+        rows.append({'repository':name,'kind':kind,'http_status':int(status)});continue
+    data=json.loads(body)
+    url=urllib.parse.urlsplit(data['proxy']['remoteUrl'])
+    rows.append({'repository':name,'kind':kind,'upstream_points_to_osa':url.hostname==osa_ip,'remote_scheme':url.scheme,'remote_path':url.path})
+proof={'read_only':True,'repositories':rows,'complete':all('http_status' not in row for row in rows),
+       'scope':'Local kind test clusters only; localhost Nexus REST topology, not fault injection',
+       'checked_at':datetime.datetime.now(datetime.timezone.utc).isoformat()}
+out=root/'test-results'/('nexus-sla-topology-'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%d-%H%M%S-%f'));out.mkdir(parents=True,exist_ok=False)
 (out/'result.json').write_text(json.dumps(proof,indent=2)+'\n');print(json.dumps(proof))
 
 if not proof['complete']:raise SystemExit(2)

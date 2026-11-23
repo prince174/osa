@@ -1,0 +1,29 @@
+{
+  "read_only": true,
+  "repositories": [
+    {
+      "repository": "osa-cross-maven",
+      "kind": "maven",
+      "upstream_points_to_osa": true,
+      "remote_scheme": "https",
+      "remote_path": "/maven/"
+    },
+    {
+      "repository": "osa-cross-npm",
+      "kind": "npm",
+      "upstream_points_to_osa": true,
+      "remote_scheme": "https",
+      "remote_path": "/npm/"
+    },
+    {
+      "repository": "osa-cross-docker",
+      "kind": "docker",
+      "upstream_points_to_osa": true,
+      "remote_scheme": "https",
+      "remote_path": "/"
+    }
+  ],
+  "complete": true,
+  "scope": "Local kind test clusters only; localhost Nexus REST topology, not fault injection",
+  "checked_at": "2026-11-23T10:33:05.399424+00:00"
+}

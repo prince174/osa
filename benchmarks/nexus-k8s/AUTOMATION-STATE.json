@@ -5,7 +5,7 @@
   "pending": null,
   "deployment_changed": false,
   "evidence": "ingress-runs/jvm-restart-regression-20261123-a/REPORT-RU.md",
-  "last_improvement": "User-priority Nexus SLA audit: real isolated Nginx confirms strict auth_request blocks healthy upstream on OSA503/timeout/refused. Separate availability-first template passes fixture auth/range/query/HEAD/POST checks with zero OSA calls. Fresh-source25 automated checks pass. No production change/commit/push; SLA P0 upstream cold-miss dependency and broader failure matrix remain open.",
+  "last_improvement": "Read-only topology audit fixed: localhost Nexus REST bypasses artifact ingress403; Maven/npm/Docker remotes confirmed HTTPS to Anub'arak. No configuration/deployment changed. P0.4 independent cold upstream remains open. CI293646f passed.",
   "next_priority": "Prioritize docs/NEXUS-SLA-CHECKLIST.md P0: actual test Nexus warm/cold OSA outage/network/PG/feed fault matrix, availability-first async observation and independent remote upstream path. Preserve corporate Nexus. Commit/push only after relevant gates pass; user authorized repo prince174/osa.",
   "known_issues": [
     {
