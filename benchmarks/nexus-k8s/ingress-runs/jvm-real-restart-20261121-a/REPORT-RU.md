@@ -1,6 +1,6 @@
 # JVM-прототип: реальный kill/restart worker и автоматическое продление lease
 
-21 ноября 2026. Добавлен `prototypes/jvm_worker_runtime.py`: один claim с фоновой проверкой/renew lease, отменой workflow при утрате аренды и fail/backoff после исключения. Runtime выключен по умолчанию и не зарегистрирован как роль рабочего OSA v32. Для выполнения и renewal требуются отдельные соединения pool (минимум 2).
+21 ноября 2026. Добавлен `prototypes/jvm_worker_runtime.py`: один claim с фоновой проверкой/renew lease, отменой workflow при утрате аренды и fail/backoff после исключения. Runtime выключен по умолчанию и не зарегистрирован как роль рабочего Anub'arak v32. Для выполнения и renewal требуются отдельные соединения pool (минимум 2).
 
 Проверка `python benchmarks/nexus-k8s/jvm-restart-check.py` создала свои PostgreSQL и worker-контейнеры. Использованы синтетические metadata/ingress receipts и заранее записанный inventory/feed cache. Любые HTTP GET/POST запрещены тестовым session. Реальных Nexus/OSV-загрузок и рабочих событий в этом цикле не было.
 

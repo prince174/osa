@@ -1,4 +1,4 @@
-# Changelog OSA Proxy
+# Changelog Anub'arak
 
 ## 2026-11-23 — test: gate availability isolation and parser checks in CI
 
@@ -6,7 +6,7 @@
 
 ## 2026-11-23 — первоначальная фиксация текущей версии
 
-Импорт OSA Proxy v32 и экспериментального JVM-пути, схем, исторических доказательств, 21 PG + 4 изолированных проверок и CI runner. SLA-аудит выявил fail-closed зависимость auth_request; добавлены отдельный availability-first draft, fault tests и открытый чек-лист. Это фиксация состояния, не утверждение готовности к production.
+Импорт Anub'arak v32 и экспериментального JVM-пути, схем, исторических доказательств, 21 PG + 4 изолированных проверок и CI runner. SLA-аудит выявил fail-closed зависимость auth_request; добавлены отдельный availability-first draft, fault tests и открытый чек-лист. Это фиксация состояния, не утверждение готовности к production.
 
 До первоначального импорта 23 ноября 2026 каталог G:/code/osa не был Git-репозиторием. Поэтому список всех коммитов, их hashes, авторов и дат достоверно восстановить невозможно. Ниже — каталог изменений/проверок по сохранённым отчётам, **не вымышленные Git-коммиты**. Для настоящего commit changelog требуется исходная Git-история.
 
@@ -58,7 +58,7 @@ Attempts: 20000; successful complete OCI pulls: 20000; concurrency: 128.
 
 [Точное агрегирование репозиториев: read-only профиль](benchmarks/nexus-k8s/ingress-runs/repository-profile-io-20261121-a/REPORT-RU.md)
 
-Добавлен `repository-query-profile.py --run RUN [--io-timing]`. Он извлекает SQL из работающего OSA, выполняет два `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` в read-only транзакции, сохраняет план, параметры PostgreSQL, статистику events и дискретные CPU/RAM samples. На каждый SELECT установлен session-local statement_timeout 45 с; tool допускается только для kind-osa-cross. Никакие индексы, прикладные строки, VACUUM/ANALYZE таблицы или постоянные параметры не меняются.
+Добавлен `repository-query-profile.py --run RUN [--io-timing]`. Он извлекает SQL из работающего Anub'arak, выполняет два `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` в read-only транзакции, сохраняет план, параметры PostgreSQL, статистику events и дискретные CPU/RAM samples. На каждый SELECT установлен session-local statement_timeout 45 с; tool допускается только для kind-osa-cross. Никакие индексы, прикладные строки, VACUUM/ANALYZE таблицы или постоянные параметры не меняются.
 
 ## repository-load-20261121-a
 
@@ -88,7 +88,7 @@ Attempts: 20000; successful complete OCI pulls: 20000; concurrency: 128.
 
 [Readiness проекции: атомарная публикация и параллельная установка](benchmarks/nexus-k8s/ingress-runs/projection-readiness-20261121-a/REPORT-RU.md)
 
-Добавлен экспериментальный installer/readiness helper. Он пока **не импортируется работающим OSA, schema.sql или Dockerfile**. Проверка выполнена только в отдельной PostgreSQL с 2000 синтетических events, без Nginx/Nexus/скачиваний/сканеров. Тест, результат, среда и cleanup.
+Добавлен экспериментальный installer/readiness helper. Он пока **не импортируется работающим Anub'arak, schema.sql или Dockerfile**. Проверка выполнена только в отдельной PostgreSQL с 2000 синтетических events, без Nginx/Nexus/скачиваний/сканеров. Тест, результат, среда и cleanup.
 
 ## projection-migration-wal-20261121-a
 
@@ -130,7 +130,7 @@ Attempts: 1000; successful complete OCI pulls: 1000; concurrency: 48.
 
 [Повторный миллионный OCI-тест — v13](benchmarks/nexus-k8s/ingress-runs/million-20261120-c/REPORT-RU.md)
 
-Результат: **PASS**. Путь: клиент → входной Nginx → тестовый Nexus → OSA WAL → PostgreSQL. Корпоративный контур не изменялся.
+Результат: **PASS**. Путь: клиент → входной Nginx → тестовый Nexus → Anub'arak WAL → PostgreSQL. Корпоративный контур не изменялся.
 
 ## million-20261119-b
 
@@ -238,7 +238,7 @@ JVM prototype renew использует GREATEST текущего lease_until �
 
 [JVM-прототип: реальный kill/restart worker и автоматическое продление lease](benchmarks/nexus-k8s/ingress-runs/jvm-real-restart-20261121-a/REPORT-RU.md)
 
-21 ноября 2026. Добавлен `prototypes/jvm_worker_runtime.py`: один claim с фоновой проверкой/renew lease, отменой workflow при утрате аренды и fail/backoff после исключения. Runtime выключен по умолчанию и не зарегистрирован как роль рабочего OSA v32. Для выполнения и renewal требуются отдельные соединения pool (минимум 2).
+21 ноября 2026. Добавлен `prototypes/jvm_worker_runtime.py`: один claim с фоновой проверкой/renew lease, отменой workflow при утрате аренды и fail/backoff после исключения. Runtime выключен по умолчанию и не зарегистрирован как роль рабочего Anub'arak v32. Для выполнения и renewal требуются отдельные соединения pool (минимум 2).
 
 ## jvm-quarantine-review-20261122-b
 
@@ -280,7 +280,7 @@ JVM prototype renew использует GREATEST текущего lease_until �
 
 [JVM-прототип: загрузка по digest → разбор → PostgreSQL](benchmarks/nexus-k8s/ingress-runs/jvm-pipeline-20261121-b/REPORT-RU.md)
 
-21 ноября 2026. Соединены ранее проверенные локальные parser/store: новый `prototypes/jvm_inventory_pipeline.py`. Проверка: `python benchmarks/nexus-k8s/jvm-store-check.py --run NEW-RUN --pipeline`. Это отдельный эксперимент на собственной PostgreSQL, не интеграция в рабочие воркеры, события или отчёты OSA. Стенд остаётся v32, Kubernetes и корпоративный Nexus не менялись.
+21 ноября 2026. Соединены ранее проверенные локальные parser/store: новый `prototypes/jvm_inventory_pipeline.py`. Проверка: `python benchmarks/nexus-k8s/jvm-store-check.py --run NEW-RUN --pipeline`. Это отдельный эксперимент на собственной PostgreSQL, не интеграция в рабочие воркеры, события или отчёты Anub'arak. Стенд остаётся v32, Kubernetes и корпоративный Nexus не менялись.
 
 ## jvm-pg-outage-20261121-a
 
@@ -364,7 +364,7 @@ Limits теперь отклоняет отрицательные значени
 
 [Standalone Go modules — v16](benchmarks/nexus-k8s/ingress-runs/go-module-20261120-a/REPORT-RU.md)
 
-Добавлена регистрация ZIP-загрузок Go modules перед существующим Nexus. Nexus обслуживает Go proxy protocol, метаданные и архивы; OSA сохраняет попытку, разбирает module/version, проверяет OSV/OpenSSF и показывает результат в GUI. Прямой контентный Go proxy внутри OSA не реализован.
+Добавлена регистрация ZIP-загрузок Go modules перед существующим Nexus. Nexus обслуживает Go proxy protocol, метаданные и архивы; Anub'arak сохраняет попытку, разбирает module/version, проверяет OSV/OpenSSF и показывает результат в GUI. Прямой контентный Go proxy внутри Anub'arak не реализован.
 
 ## gem-20261120-a
 
@@ -382,7 +382,7 @@ Attempts: 1000; successful complete OCI pulls: 1000; concurrency: 128.
 
 [Хранение результатов образов по digest: контроль 21 ноября 2026](benchmarks/nexus-k8s/ingress-runs/digest-final-20261121-a/REPORT-RU.md)
 
-Изолированные Kubernetes-кластеры OSA и тестового Nexus; работающий релиз v32, режим наблюдения. Запрос проходит входной Nginx с регистрацией до кэша Nexus, затем WAL и PostgreSQL. Корпоративный Nexus не изменялся.
+Изолированные Kubernetes-кластеры Anub'arak и тестового Nexus; работающий релиз v32, режим наблюдения. Запрос проходит входной Nginx с регистрацией до кэша Nexus, затем WAL и PostgreSQL. Корпоративный Nexus не изменялся.
 
 ## digest-control-20261121-a
 
@@ -412,7 +412,7 @@ Attempts: 1000; successful complete OCI pulls: 1000; concurrency: 128.
 
 [Composer без привязки: сквозная приёмка v30](benchmarks/nexus-k8s/ingress-runs/composer-unmapped-20261121-a/REPORT-RU.md)
 
-Результат **PASS** на двух изолированных kind-кластерах. Путь: клиент → входной Nginx → тестовый Nexus → OSA WAL → PostgreSQL → GUI. Все четыре deployment OSA обновлены до v30; десять файлов приложения в работающем proxy совпадают с исходниками, доказательство сборки. Режим наблюдения сохранён.
+Результат **PASS** на двух изолированных kind-кластерах. Путь: клиент → входной Nginx → тестовый Nexus → Anub'arak WAL → PostgreSQL → GUI. Все четыре deployment Anub'arak обновлены до v30; десять файлов приложения в работающем proxy совпадают с исходниками, доказательство сборки. Режим наблюдения сохранён.
 
 ## composer-transitive-20261121-a
 
@@ -628,7 +628,7 @@ Attempts: 2; successful complete OCI pulls: 2; concurrency: 2.
 
 [Android AAR: сквозная приёмка Maven-маршрута](benchmarks/nexus-k8s/ingress-runs/android-aar-20261121-a/REPORT-RU.md)
 
-Добавлен повторяемый режим `package-ingress-check.py --aar`. Расширение `.aar` уже разрешалось парсером; в этом цикле подтверждена его реальная работа, а не добавлен новый движок анализа. Проверен артефакт **com.facebook.soloader:soloader:0.10.5** через клиент HTTP → входной Nginx → тестовый Nexus → OSA → PostgreSQL → OSV → GUI.
+Добавлен повторяемый режим `package-ingress-check.py --aar`. Расширение `.aar` уже разрешалось парсером; в этом цикле подтверждена его реальная работа, а не добавлен новый движок анализа. Проверен артефакт **com.facebook.soloader:soloader:0.10.5** через клиент HTTP → входной Nginx → тестовый Nexus → Anub'arak → PostgreSQL → OSV → GUI.
 
 ## almalinux-rpm-20261120-a
 
@@ -644,3 +644,7 @@ Attempts: 2; successful complete OCI pulls: 2; concurrency: 2.
 ### Разделение документации сервиса и испытаний
 
 README содержит устройство, запуск и интеграцию сервиса. Результаты пилотов, нагрузочных испытаний и SLA-проверок расположены отдельно. Полный прежний README сохранён как история реализации с исправленными относительными ссылками.
+
+### Название Anub'arak
+
+Обновлены название продукта в GUI, документации и схемах; ссылки на GitHub в документации преобразованы в обычный текст. Идентификаторы окружения, заголовки и ресурсы сохраняют совместимость. Технические endpoints Composer API/codeload и исходные машинные доказательства не изменены.

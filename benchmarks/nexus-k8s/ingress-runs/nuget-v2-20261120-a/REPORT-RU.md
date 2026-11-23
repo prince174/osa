@@ -2,7 +2,7 @@
 
 Добавлена совместимость компонентных загрузок NuGet V2 с существующим kind `nuget`, нормализацией и OSV-кэшем. На отдельном тестовом Nexus создан `osa-cross-nuget-v2`, remote `https://www.nuget.org/api/v2`, protocol V2. V3-репозиторий не перенастраивался.
 
-Пакетный URL получен из Atom `content/@src`, а не угадан: этот Nexus выдаёт `/repository/osa-cross-nuget-v2/Newtonsoft.Json/12.0.1`. Проверено, что URL ведёт через тот же входной Nginx. OSA теперь разбирает `ID/VERSION`, `package/ID/VERSION` и строго заданную OData-форму `Packages(Id='ID',Version='VERSION')/$value`; metadata без `$value` не создаёт компонентный скан.
+Пакетный URL получен из Atom `content/@src`, а не угадан: этот Nexus выдаёт `/repository/osa-cross-nuget-v2/Newtonsoft.Json/12.0.1`. Проверено, что URL ведёт через тот же входной Nginx. Anub'arak теперь разбирает `ID/VERSION`, `package/ID/VERSION` и строго заданную OData-форму `Packages(Id='ID',Version='VERSION')/$value`; metadata без `$value` не создаёт компонентный скан.
 
 Приёмка:
 

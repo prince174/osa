@@ -1,6 +1,6 @@
 # Readiness проекции: атомарная публикация и параллельная установка
 
-Добавлен экспериментальный [installer/readiness helper](../../projection_readiness_proto.py). Он пока **не импортируется работающим OSA, schema.sql или Dockerfile**. Проверка выполнена только в отдельной PostgreSQL с 2000 синтетических events, без Nginx/Nexus/скачиваний/сканеров. [Тест](../../projection-readiness-check.py), [результат](result.json), [среда и cleanup](environment.json).
+Добавлен экспериментальный [installer/readiness helper](../../projection_readiness_proto.py). Он пока **не импортируется работающим Anub'arak, schema.sql или Dockerfile**. Проверка выполнена только в отдельной PostgreSQL с 2000 синтетических events, без Nginx/Nexus/скачиваний/сканеров. [Тест](../../projection-readiness-check.py), [результат](result.json), [среда и cleanup](environment.json).
 
 ## Контракт
 

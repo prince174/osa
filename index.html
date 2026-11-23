@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OSA Proxy</title>
+<title>Anub&#39;arak</title>
 <style>
 :root{color-scheme:dark;--bg:#10151c;--panel:#192129;--line:#333f4c;--text:#edf2f7;--muted:#aab8c5;--green:#91e5b7;--amber:#ffc97d}
 *{box-sizing:border-box} [hidden]{display:none!important}
@@ -34,7 +34,7 @@ ul{padding-left:20px}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-width:4
 </head>
 <body>
 <main>
-<header><div><h1>OSA Proxy</h1><p class="muted">Maven, Gradle, npm и Docker</p></div><span class="mode">Режим наблюдения</span></header>
+<header><div><h1>Anub&#39;arak</h1><p class="muted">Maven, Gradle, npm и Docker</p></div><span class="mode">Режим наблюдения</span></header>
 <p id="error" role="alert"></p>
 <section id="login" aria-labelledby="login-title"><h2 id="login-title">Вход</h2>
 <form id="login-form"><label>Токен доступа <input id="token" type="password" required autocomplete="current-password"></label>
@@ -267,7 +267,7 @@ async function repositories() {
   const data = await api('repositories');
   const group = Object.groupBy(data.routes, r => r.type + ' / ' + r.subtype);
   return [el('p','Точный срез событий: '+formatDate(data.counts_as_of)+'; кэш '+data.cache_ttl_seconds+' с. Для обновления нажмите «Обновить».','muted'),...Object.entries(group).map(([name,routes]) => section(name,
-    table(['Репозиторий','Маршрут','Источник (узел)','Основание','События','Последнее'],routes.map(r => [r.name,(r.paths || [r.path]).filter(Boolean).join(' · ') || '—',r.upstream,(r.origins || []).map(o => ({proxy:'Маршрут OSA',configured:'Описание входа',observed:'События'}[o] || o)).join(' · '),r.downloads,formatDate(r.last)])))),
+    table(['Репозиторий','Маршрут','Источник (узел)','Основание','События','Последнее'],routes.map(r => [r.name,(r.paths || [r.path]).filter(Boolean).join(' · ') || '—',r.upstream,(r.origins || []).map(o => ({proxy:'Маршрут Anub\u0027arak',configured:'Описание входа',observed:'События'}[o] || o)).join(' · '),r.downloads,formatDate(r.last)])))),
     section('Docker Hub / OCI · репозитории образов',table(['Репозиторий','События','Последнее'],
       data.images.map(r => [r.subject,r.downloads,formatDate(r.last)])))];
 }
@@ -405,7 +405,7 @@ async function journal() {
     details.append(el('summary','Изменение'),el('pre',JSON.stringify({before:value.previous,after:value.current},null,2)));
     return details;
   };
-  return [section('Логи OSA · последние 200 записей',table(
+  return [section('Логи Anub\u0027arak · последние 200 записей',table(
     ['Дата','Модуль','Инстанс','Уровень','Сообщение'],
     logs.map(row => [formatDate(row.date),row.role,row.instance,row.level,el('pre',row.message)]))),
     section('Аудит · последние 200 изменений',table(
@@ -518,7 +518,7 @@ async function settings() {
   const [enabled,enabledLabel]=checkbox('Автоматическая очистка',retention.enabled);
   retentionForm.append(enabledLabel);
   const retentionInputs={};
-  for (const [key,title] of Object.entries({image_days:'Результаты образов по digest, дней',event_days:'События и история решений, дней',log_days:'Логи OSA и журнал тегов Nginx, дней',audit_days:'Аудит изменений, дней'})) {
+  for (const [key,title] of Object.entries({image_days:'Результаты образов по digest, дней',event_days:'События и история решений, дней',log_days:'Логи Anub\u0027arak и журнал тегов Nginx, дней',audit_days:'Аудит изменений, дней'})) {
     const input=el('input'); input.type='number'; input.min='1'; input.max='3650'; input.required=true; input.value=retention[key];
     retentionInputs[key]=input; retentionForm.append(labeled(title,input));
   }

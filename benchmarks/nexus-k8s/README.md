@@ -1,4 +1,4 @@
-# Сквозной стресс-тест OSA Proxy через Nexus в Kubernetes
+# Сквозной стресс-тест Anub'arak через Nexus в Kubernetes
 
 [Волна из 1 000 000 Maven-попыток](MILLION.md) с диагностикой клиентских ошибок и сверкой PostgreSQL по путям.
 
@@ -15,7 +15,7 @@
 | Завершились `stored → processing → done` | 6 за 24,987 с от старта |
 | Компоненты / находки | 45 / 272 |
 | Пик Nexus CPU / RAM, cgroup v2 | 2 571 mCPU / 2 237,69 MiB |
-| Пик OSA Proxy CPU / RAM, cgroup v2 | 151 mCPU / 42,25 MiB |
+| Пик Anub'arak CPU / RAM, cgroup v2 | 151 mCPU / 42,25 MiB |
 | Пик PostgreSQL CPU / RAM, cgroup v2 | 300 mCPU / 69,19 MiB |
 | Пик OCI-подов CPU / RAM, агрегаты по 5 секунд | 251 mCPU / 228,27 MiB |
 
@@ -53,7 +53,7 @@ CPU в mCPU, RAM в MiB. Пики рассчитаны отдельно для C
 | Компонент | Maven CPU / RAM | Docker с готовой БД CPU / RAM | Docker с холодной БД CPU / RAM |
 | --- | ---: | ---: | ---: |
 | Nexus | 14 076 / 2 379 | 766 / 2 330 | 1 980 / 2 381 |
-| OSA Proxy | 507 / 32 | 157 / 38 | 115 / 38 |
+| Anub'arak | 507 / 32 | 157 / 38 | 115 / 38 |
 | PostgreSQL | 1 169 / 46 | 143 / 64 | 213 / 53 |
 | Maven-воркер | 246 / 31 | 7 / 31 | 13 / 31 |
 | OCI-воркеры, оба пода | 20 / 61 | 917 / 2 619 | 727 / 135 |
@@ -74,13 +74,13 @@ CPU в mCPU, RAM в MiB. Пики рассчитаны отдельно для C
 - [Интерактивная карта](../../docs/osa-proxy-map.html) переключает три сквозных прогона и показывает ресурсы выбранного компонента.
 - [Nexus](nexus.yaml) и [нагрузочный клиент с заглушками](runner.yaml) предназначены для отдельного тестового namespace или кластера. Версия Nexus OSS выбрана для локального теста без прохождения onboarding современных CE-версий.
 
-В тестовом кластере Nexus доступен через локальный port-forward на `http://127.0.0.1:18182/`, Docker-коннектор — на `127.0.0.1:18183`, GUI OSA — на `http://127.0.0.1:18181/`. Kubeconfig хранится в `$env:TEMP\osa-nexus-e2e.yaml`.
+В тестовом кластере Nexus доступен через локальный port-forward на `http://127.0.0.1:18182/`, Docker-коннектор — на `127.0.0.1:18183`, GUI Anub'arak — на `http://127.0.0.1:18181/`. Kubeconfig хранится в `$env:TEMP\osa-nexus-e2e.yaml`.
 
 Для входа в Nexus используйте `admin` и пароль, сгенерированный самим Nexus. Посмотреть его можно локально командой `kubectl --kubeconfig "$env:TEMP\osa-nexus-e2e.yaml" -n osa exec deploy/benchmark-nexus -- cat /nexus-data/admin.password`.
 
 ## Повтор
 
-1. В отдельном kind-кластере загрузите образ `osa-proxy:local`, примените [манифест OSA](../../k8s.yaml) и создайте Secret `osa-secrets` по [инструкции](../../README.md). В `osa-config` задайте `MAVEN_UPSTREAM=http://benchmark-fixture:8090/maven2` и `OSV_ENDPOINT=http://benchmark-fixture:8090/v1/query`. Примените `kubectl rollout restart` для трёх OSA Deployment после изменения ConfigMap.
+1. В отдельном kind-кластере загрузите образ `osa-proxy:local`, примените [манифест Anub'arak](../../k8s.yaml) и создайте Secret `osa-secrets` по [инструкции](../../README.md). В `osa-config` задайте `MAVEN_UPSTREAM=http://benchmark-fixture:8090/maven2` и `OSV_ENDPOINT=http://benchmark-fixture:8090/v1/query`. Примените `kubectl rollout restart` для трёх Anub'arak Deployment после изменения ConfigMap.
 2. Из корня проекта примените `benchmarks/nexus-k8s/nexus.yaml`, создайте ConfigMap командой `kubectl -n osa create configmap benchmark-scripts --from-file=benchmarks/nexus-k8s/benchmark.py` и примените `benchmarks/nexus-k8s/runner.yaml`. Для этого клиента нужен одноузловой Linux kind с cgroup v2. Под монтирует cgroup FS только для чтения.
 3. Запустите в `benchmark-client` команду `python /bench/benchmark.py configure`, подав пароль тестового Nexus в stdin. Для раздельных прогонов используйте команды `python /bench/benchmark.py maven --output /tmp/maven.json` и `python /bench/benchmark.py docker --output /tmp/docker.json`. Перед прогоном запишите в `/tmp/pods.json` JSON-массив пар [значение метки app, UID пода] для работающих компонентов. Клиент проверяет, что очередь выбранного типа пуста, и завершает прогон с ненулевым кодом при расхождении.
 4. Для эксперимента с готовой базой заранее подготовьте свежий Trivy DB в `/scanner/db` в каждом из двух OCI-подов. Поставьте Maven и Docker прогоны последовательно. Скопируйте файлы результатов из пода через `kubectl cp`.

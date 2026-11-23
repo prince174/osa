@@ -4,9 +4,9 @@
 
 ## Путь интеграции
 
-`pip / HTTP → входной Nginx → Nexus PyPI proxy → public PyPI`. Перед выдачей артефакта Nginx регистрирует попытку в OSA через auth_request: постоянный WAL → PostgreSQL → пакетный воркер → OSV/OpenSSF → политика → GUI.
+`pip / HTTP → входной Nginx → Nexus PyPI proxy → public PyPI`. Перед выдачей артефакта Nginx регистрирует попытку в Anub'arak через auth_request: постоянный WAL → PostgreSQL → пакетный воркер → OSV/OpenSSF → политика → GUI.
 
-Simple API, метаданные и переписывание download URL обслуживает Nexus. OSA принимает регистрации файлов wheel, .tar.gz и .zip sdist, определяет нормализованные имя/версию через packaging 26.3 и выполняет SCA по координатам. Прямой OSA content-route /pypi/ не добавлен. В этом тесте используется только новый локальный osa-cross-pypi; корпоративный Nexus не менялся.
+Simple API, метаданные и переписывание download URL обслуживает Nexus. Anub'arak принимает регистрации файлов wheel, .tar.gz и .zip sdist, определяет нормализованные имя/версию через packaging 26.3 и выполняет SCA по координатам. Прямой Anub'arak content-route /pypi/ не добавлен. В этом тесте используется только новый локальный osa-cross-pypi; корпоративный Nexus не менялся.
 
 ## Реальная приёмка
 

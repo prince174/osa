@@ -1,6 +1,6 @@
 # JVM-прототип: загрузка по digest → разбор → PostgreSQL
 
-21 ноября 2026. Соединены ранее проверенные локальные parser/store: новый `prototypes/jvm_inventory_pipeline.py`. Проверка: `python benchmarks/nexus-k8s/jvm-store-check.py --run NEW-RUN --pipeline`. Это отдельный эксперимент на собственной PostgreSQL, не интеграция в рабочие воркеры, события или отчёты OSA. Стенд остаётся v32, Kubernetes и корпоративный Nexus не менялись.
+21 ноября 2026. Соединены ранее проверенные локальные parser/store: новый `prototypes/jvm_inventory_pipeline.py`. Проверка: `python benchmarks/nexus-k8s/jvm-store-check.py --run NEW-RUN --pipeline`. Это отдельный эксперимент на собственной PostgreSQL, не интеграция в рабочие воркеры, события или отчёты Anub'arak. Стенд остаётся v32, Kubernetes и корпоративный Nexus не менялись.
 
 ## Поведение
 

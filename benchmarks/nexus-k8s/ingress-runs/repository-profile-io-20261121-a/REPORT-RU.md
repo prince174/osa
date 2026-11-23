@@ -1,6 +1,6 @@
 # Точное агрегирование репозиториев: read-only профиль
 
-Добавлен `repository-query-profile.py --run RUN [--io-timing]`. Он извлекает SQL из работающего OSA, выполняет два `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` в read-only транзакции, сохраняет план, параметры PostgreSQL, статистику events и дискретные CPU/RAM samples. На каждый SELECT установлен session-local statement_timeout 45 с; tool допускается только для kind-osa-cross. Никакие индексы, прикладные строки, VACUUM/ANALYZE таблицы или постоянные параметры не меняются.
+Добавлен `repository-query-profile.py --run RUN [--io-timing]`. Он извлекает SQL из работающего Anub'arak, выполняет два `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` в read-only транзакции, сохраняет план, параметры PostgreSQL, статистику events и дискретные CPU/RAM samples. На каждый SELECT установлен session-local statement_timeout 45 с; tool допускается только для kind-osa-cross. Никакие индексы, прикладные строки, VACUUM/ANALYZE таблицы или постоянные параметры не меняются.
 
 `--io-timing` включает track_io_timing только в текущей диагностической транзакции, если существующая роль superuser. Новые права не выдаются. После завершения проверяется восстановление прежнего значения. В этом прогоне `off → on → off`; отдельный [контроль после сессии](context.json) подтвердил off. При отсутствии соответствующих прав основной профиль остаётся доступен без включения I/O timing.
 

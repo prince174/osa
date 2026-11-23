@@ -1,10 +1,10 @@
 # Composer без привязки: сквозная приёмка v30
 
-Результат **PASS** на двух изолированных kind-кластерах. Путь: клиент → входной Nginx → тестовый Nexus → OSA WAL → PostgreSQL → GUI. Все четыре deployment OSA обновлены до v30; десять файлов приложения в работающем proxy совпадают с исходниками, [доказательство сборки](../functional/release-v30.json). Режим наблюдения сохранён.
+Результат **PASS** на двух изолированных kind-кластерах. Путь: клиент → входной Nginx → тестовый Nexus → Anub'arak WAL → PostgreSQL → GUI. Все четыре deployment Anub'arak обновлены до v30; десять файлов приложения в работающем proxy совпадают с исходниками, [доказательство сборки](../functional/release-v30.json). Режим наблюдения сохранён.
 
 ## Неописанный архив
 
-Из публичного Packagist прочитана версия `symfony/process v4.4.1`, GitHub reference `51c0135ef3f44c5803b33dc60e96bf4f77752726`. Привязка этой версии в OSA не добавлялась. GET через Nexus: HTTP 200, 30 788 байт; SHA-256 `bf1bf43fa7b9c0c8d3c92132607caf68529a484934ca6c01a555535b8f88e24d` совпал с публичным Codeload.
+Из публичного Packagist прочитана версия `symfony/process v4.4.1`, GitHub reference `51c0135ef3f44c5803b33dc60e96bf4f77752726`. Привязка этой версии в Anub'arak не добавлялась. GET через Nexus: HTTP 200, 30 788 байт; SHA-256 `bf1bf43fa7b9c0c8d3c92132607caf68529a484934ca6c01a555535b8f88e24d` совпал с публичным Codeload.
 
 UUID `734129a1-2f44-db15-29a0-6ab28f10763a` найден в PostgreSQL: `composer_binding_missing`, пустые subject/version, `resolved=false`; download_components и events отсутствуют. Фиктивный успешный анализ не создавался. Вкладка «Без координат» проверена в браузере: точные URI, UUID и русская причина, ссылок на несуществующий скан нет. [Данные и SHA](package-evidence.json), [GUI-проверка](gui-unmapped/result.json), [снимок](gui-unmapped/unmapped.png).
 
